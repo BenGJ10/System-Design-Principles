@@ -19,9 +19,9 @@ STATUS = {
 CHAPTERS = [
     ("Foundations", "Scalability · Availability · CAP", "Consistency · Estimation", "done"),
     ("Networking", "TCP/UDP · HTTP · TLS · DNS", "CDN · APIs · Real-time", "done"),
-    ("Load Balancing", "L4 vs L7 · Algorithms", "Health checks · Failover", "notes"),
-    ("Databases", "SQL vs NoSQL · Indexing", "Replication · Sharding", "notes"),
-    ("Caching", "Cache-aside · Write policies", "Eviction · Invalidation", "notes"),
+    ("Load Balancing", "L4 vs L7 · Algorithms", "Health checks · Global LB", "done"),
+    ("Databases", "SQL vs NoSQL · Indexing", "Replication · Sharding", "done"),
+    ("Caching", "Cache-aside · Write policies", "Eviction · Redis", "done"),
     ("Messaging", "Queues · Pub/Sub · Kafka", "Event-driven design", "notes"),
     ("Distributed Systems", "Consensus · Quorums", "Clocks · 2PC & Sagas", "planned"),
     ("Reliability Patterns", "Rate limiting · Breakers", "Disaster recovery", "planned"),

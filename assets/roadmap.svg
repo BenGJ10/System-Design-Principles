@@ -37,32 +37,32 @@
 <rect x="346.0" y="186" width="77" height="20" rx="10" fill="#10B981" fill-opacity="0.14"/>
 <text x="384.6" y="200" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0.6">REVAMPED</text>
 <rect x="618.0" y="84" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="618.0" y="84" width="6" height="132" rx="3" fill="#F59E0B"/>
-<circle cx="652.0" cy="118" r="17" fill="#F59E0B" fill-opacity="0.15"/>
-<text x="652.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F59E0B" text-anchor="middle" opacity="1" letter-spacing="0">3</text>
+<rect x="618.0" y="84" width="6" height="132" rx="3" fill="#10B981"/>
+<circle cx="652.0" cy="118" r="17" fill="#10B981" fill-opacity="0.15"/>
+<text x="652.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0">3</text>
 <text x="678.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Load Balancing</text>
 <text x="640.0" y="158" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">L4 vs L7 · Algorithms</text>
-<text x="640.0" y="177" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Health checks · Failover</text>
-<rect x="640.0" y="186" width="55" height="20" rx="10" fill="#F59E0B" fill-opacity="0.14"/>
-<text x="667.5" y="200" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#F59E0B" text-anchor="middle" opacity="1" letter-spacing="0.6">NOTES</text>
+<text x="640.0" y="177" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Health checks · Global LB</text>
+<rect x="640.0" y="186" width="77" height="20" rx="10" fill="#10B981" fill-opacity="0.14"/>
+<text x="678.6" y="200" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0.6">REVAMPED</text>
 <rect x="912.0" y="84" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="912.0" y="84" width="6" height="132" rx="3" fill="#F59E0B"/>
-<circle cx="946.0" cy="118" r="17" fill="#F59E0B" fill-opacity="0.15"/>
-<text x="946.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F59E0B" text-anchor="middle" opacity="1" letter-spacing="0">4</text>
+<rect x="912.0" y="84" width="6" height="132" rx="3" fill="#10B981"/>
+<circle cx="946.0" cy="118" r="17" fill="#10B981" fill-opacity="0.15"/>
+<text x="946.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0">4</text>
 <text x="972.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Databases</text>
 <text x="934.0" y="158" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">SQL vs NoSQL · Indexing</text>
 <text x="934.0" y="177" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Replication · Sharding</text>
-<rect x="934.0" y="186" width="55" height="20" rx="10" fill="#F59E0B" fill-opacity="0.14"/>
-<text x="961.5" y="200" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#F59E0B" text-anchor="middle" opacity="1" letter-spacing="0.6">NOTES</text>
+<rect x="934.0" y="186" width="77" height="20" rx="10" fill="#10B981" fill-opacity="0.14"/>
+<text x="972.6" y="200" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0.6">REVAMPED</text>
 <rect x="912.0" y="274" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="912.0" y="274" width="6" height="132" rx="3" fill="#F59E0B"/>
-<circle cx="946.0" cy="308" r="17" fill="#F59E0B" fill-opacity="0.15"/>
-<text x="946.0" y="314" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F59E0B" text-anchor="middle" opacity="1" letter-spacing="0">5</text>
+<rect x="912.0" y="274" width="6" height="132" rx="3" fill="#10B981"/>
+<circle cx="946.0" cy="308" r="17" fill="#10B981" fill-opacity="0.15"/>
+<text x="946.0" y="314" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0">5</text>
 <text x="972.0" y="314" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Caching</text>
 <text x="934.0" y="348" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Cache-aside · Write policies</text>
-<text x="934.0" y="367" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Eviction · Invalidation</text>
-<rect x="934.0" y="376" width="55" height="20" rx="10" fill="#F59E0B" fill-opacity="0.14"/>
-<text x="961.5" y="390" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#F59E0B" text-anchor="middle" opacity="1" letter-spacing="0.6">NOTES</text>
+<text x="934.0" y="367" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Eviction · Redis</text>
+<rect x="934.0" y="376" width="77" height="20" rx="10" fill="#10B981" fill-opacity="0.14"/>
+<text x="972.6" y="390" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0.6">REVAMPED</text>
 <rect x="618.0" y="274" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
 <rect x="618.0" y="274" width="6" height="132" rx="3" fill="#F59E0B"/>
 <circle cx="652.0" cy="308" r="17" fill="#F59E0B" fill-opacity="0.15"/>
