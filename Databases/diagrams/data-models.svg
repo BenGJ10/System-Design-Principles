@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="699" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The same idea stored five ways</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each database family organises data differently, and that decides which queries are easy.</text>
+<rect x="30" y="75" width="440" height="290" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Relational (SQL): tables + joins</text>
+<rect x="490" y="75" width="480" height="135" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="500" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Key-value: look up by key</text>
+<rect x="490" y="230" width="480" height="135" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="500" y="248" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Document: nested JSON per record</text>
+<rect x="30" y="385" width="470" height="285" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="403" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Wide-column: rows with many, sparse columns</text>
+<rect x="520" y="385" width="450" height="285" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="530" y="403" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Graph: nodes + relationships</text>
+<rect x="50" y="110" width="190" height="105" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="60" y="142.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">users</text>
+<text x="60" y="158.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">id | name | city</text>
+<text x="60" y="174.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">1  | Asha | Pune</text>
+<text x="60" y="190.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">2  | Ravi | Delhi</text>
+<rect x="260" y="225" width="190" height="105" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="270" y="257.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">orders</text>
+<text x="270" y="273.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">id  | user_id | total</text>
+<text x="270" y="289.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">901 | 1       | 1200</text>
+<text x="270" y="305.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">902 | 1       | 450</text>
+<rect x="510" y="110" width="440" height="85" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="520" y="140.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">key → value</text>
+<text x="520" y="156.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">session:8f2a     → {user_id: 1, cart: [7, 9]}</text>
+<text x="520" y="172.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">rate:49.36.10.7  → 17</text>
+<rect x="510" y="262" width="440" height="90" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="520" y="295.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">{ "_id": 1, "name": "Asha", "city": "Pune",</text>
+<text x="520" y="311.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">  "orders": [ {"id": 901, "total": 1200},</text>
+<text x="520" y="327.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">              {"id": 902, "total": 450} ] }</text>
+<rect x="50" y="420" width="430" height="130" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="60" y="465.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">row key | event columns (sorted by time) …</text>
+<text x="60" y="481.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">user:1  | 09:00 login | 09:02 view#7 | 09:05 buy#7</text>
+<text x="60" y="497.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">user:2  | 11:30 login</text>
+<text x="60" y="513.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">user:3  | 08:10 view#2 | 08:11 view#9</text>
+<rect x="560" y="430" width="100" height="40" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="610.0" y="454.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Asha</text>
+<rect x="800" y="430" width="100" height="40" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="850.0" y="454.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Ravi</text>
+<rect x="560" y="560" width="100" height="40" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="610.0" y="584.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Meera</text>
+<rect x="800" y="560" width="120" height="40" rx="7" fill="#ECFEFF" stroke="#67E8F9" stroke-width="1.4"/>
+<text x="860.0" y="584.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Product #7</text>
+<polyline points="355.0,222.0 355.0,245.0 243.0,201.0" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="258.8" y="213.0" width="80.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="299.0" y="228.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">foreign key</text>
+<polyline points="663.0,450.0 797.0,450.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="702.6" y="440.0" width="54.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="730.0" y="455.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">FOLLOWS</text>
+<polyline points="851.8,473.0 858.2,557.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="830.8" y="505.0" width="48.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="855.0" y="520.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">BOUGHT</text>
+<polyline points="610.0,557.0 610.0,473.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<rect x="576.2" y="505.0" width="67.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="610.0" y="520.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">FRIEND_OF</text>
+<polyline points="663.0,580.0 797.0,580.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="705.8" y="570.0" width="48.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="730.0" y="585.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">VIEWED</text>
+<text x="265" y="585" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle">Billions of rows; fast writes; query by row key (+ range)</text>
+<text x="265" y="605" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="middle">Cassandra, HBase, Bigtable, ScyllaDB</text>
+<text x="745" y="640" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="middle">"friends of friends who bought X": Neo4j, Neptune</text>
+</svg>
