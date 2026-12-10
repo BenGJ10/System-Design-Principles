@@ -12,11 +12,11 @@
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-F59E0B?style=flat-square)
 
 **[Start here](Introduction/README.md)** &nbsp;·&nbsp;
-**[Roadmap](#-roadmap)** &nbsp;·&nbsp;
-**[Chapters](#-chapters)** &nbsp;·&nbsp;
-**[Case studies](#-case-studies)** &nbsp;·&nbsp;
-**[LLD](#-low-level-design)** &nbsp;·&nbsp;
-**[Study plans](#-study-plans)**
+**[Roadmap](#roadmap)** &nbsp;·&nbsp;
+**[Chapters](#chapters)** &nbsp;·&nbsp;
+**[Case studies](High%20Level%20Designs/README.md)** &nbsp;·&nbsp;
+**[LLD](LLD_Roadmap.md)** &nbsp;·&nbsp;
+**[Study plans](#study-plans)**
 
 </div>
 
@@ -35,7 +35,7 @@ Start with **[Chapter 1: Foundations](Introduction/README.md)** and follow the c
 <td width="33%" valign="top">
 
 ### ⏱️ Interview in 2 weeks?
-Follow the **[fast track](#-study-plans)**: core concepts in week 1, a timed case study every day in week 2.
+Follow the **[study plan](#study-plans)**: core concepts in week 1, a timed case study every day in week 2.
 
 </td>
 <td width="33%" valign="top">
@@ -64,17 +64,17 @@ Every lesson opens with a **TL;DR** and ends with **Test yourself** questions wi
 | No | Chapter | What you'll learn | Status |
 |:-:|---|---|:-:|
 | 1 | **[Foundations](Introduction/README.md)** | Scalability, availability, reliability, consistency, CAP/PACELC, latency, idempotency, estimation | ✅ |
-| 2 | **[Networking](Networking/1.%20Networking%20Basics.md)** | TCP/IP, DNS, CDN, REST/gRPC/GraphQL/WebSockets, proxies, API gateway | 📝 |
-| 3 | **[Load Balancing](Load%20Balancing/1.%20Load%20Balancing%20Basics.md)** | L4 vs L7, algorithms, health checks, LB vs reverse proxy | 📝 |
-| 4 | **[Databases](Databases/1.%20Database%20Types.md)** | SQL vs NoSQL, replication, sharding, partitioning, (de)normalization | 📝 |
-| 5 | **[Caching](Caching/1.%20Introduction%20to%20Caching.md)** | Cache types, eviction, write strategies, invalidation | 📝 |
+| 2 | **[Networking](Networking/README.md)** | IP and NAT, TCP/UDP, HTTP and TLS, DNS, CDN, proxies, API gateway, REST/gRPC/GraphQL, real-time | ✅ |
+| 3 | **[Load Balancing](Load%20Balancing/README.md)** | L4 vs L7, algorithms, health checks and failover, sticky sessions, global load balancing | ✅ |
+| 4 | **[Databases](Databases/README.md)** | SQL vs NoSQL, transactions, indexing, normalization, replication, partitioning, sharding, storage types | ✅ |
+| 5 | **[Caching](Caching/README.md)** | Cache layers, read/write strategies, eviction, invalidation, common problems, Redis | ✅ |
 | 6 | **[Messaging](Messaging%20and%20Processing/1.%20Message%20Queues.md)** | Message queues, pub/sub, event-driven architecture | 📝 |
 | 7 | Distributed Systems | Consensus (Raft), leader election, quorums, clocks, 2PC and sagas | 🚧 |
 | 8 | Reliability Patterns | Rate limiting, circuit breakers, bulkheads, disaster recovery | 🚧 |
 | 9 | Architecture Patterns | CQRS, event sourcing, service discovery, sidecar, serverless | 🚧 |
 | 10 | Observability | Logs, metrics, traces, SLO alerting, deployment strategies | 🚧 |
 | 11 | Security | AuthN/AuthZ, OAuth 2.0, JWT, TLS, API security | 🚧 |
-| 12 | **[Case Studies](#-case-studies)** | End-to-end designs from URL shortener to YouTube | 📝 |
+| 12 | **[Case Studies](High%20Level%20Designs/README.md)** | End-to-end designs from URL shortener to YouTube | 📝 |
 
 All case studies will follow the same template: **requirements → estimation → API → data model → high-level design → deep dives → bottlenecks → trade-offs**.
 
@@ -110,8 +110,6 @@ All case studies will follow the same template: **requirements → estimation �
 ```
 
 Diagrams: open any `.drawio` file at [app.diagrams.net](https://app.diagrams.net) or with the VS Code *Draw.io Integration* extension. After editing, export it to SVG with the same name.
-
-</details>
 
 ---
 
