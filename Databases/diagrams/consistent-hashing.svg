@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="619" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Consistent hashing: adding a server moves only nearby keys</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Servers and keys are hashed onto a ring. Each key belongs to the first server clockwise from it.</text>
+<circle cx="360" cy="340" r="210" fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="521.3354503650407" y="255.17576990160956" width="72" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="557.3354503650407" y="272.1" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">k1 → B</text>
+<rect x="514.3246352776964" y="415.7498349655469" width="72" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="550.3246352776964" y="432.7" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">k2 → B</text>
+<rect x="252.17576990160956" y="524.3354503650407" width="72" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="288.17576990160956" y="541.3" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">k3 → C</text>
+<rect x="114.1279263259899" y="319.67110569247484" width="72" height="26" rx="7" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.4"/>
+<text x="150.1279263259899" y="336.6" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">k4 → D</text>
+<rect x="138.58100549962535" y="228.41097181496292" width="72" height="26" rx="7" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.4"/>
+<text x="174.58100549962535" y="245.4" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">k5 → D</text>
+<rect x="305.69729402299174" y="117.79911340073343" width="72" height="26" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="341.69729402299174" y="134.8" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">k6 → A</text>
+<rect x="640" y="120" width="330" height="170" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="650" y="158.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Example</text>
+<text x="650" y="175.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">k1, k2 → Server B (next clockwise)</text>
+<text x="650" y="192.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">k3 → Server C</text>
+<text x="650" y="209.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">k6 → Server A</text>
+<text x="650" y="226.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">When Server D is added at 330°, only</text>
+<text x="650" y="243.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">k4 and k5 (between C and D) move.</text>
+<text x="650" y="260.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Everything else stays put.</text>
+<rect x="640" y="320" width="330" height="130" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="650" y="357.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Virtual nodes</text>
+<text x="650" y="373.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Each server is placed at many points</text>
+<text x="650" y="389.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">(e.g. 100–200) on the ring, so load</text>
+<text x="650" y="405.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">stays even and a failed server's keys</text>
+<text x="650" y="421.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">spread across all the others.</text>
+<rect x="640" y="480" width="330" height="80" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="650" y="516.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">hash(key) % N: adding 1 server to 4</text>
+<text x="650" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">moves ~80% of keys. Ring: ~20%.</text>
+<polyline points="159.7,316.7 224.4,209.1" fill="none" stroke="#EA580C" stroke-width="2" marker-end="url(#arrg)"/>
+<polyline points="190.0,225.4 223.0,191.3" fill="none" stroke="#EA580C" stroke-width="2" marker-end="url(#arrg)"/>
+<svg x="405.82423009839044" y="116.66454963495926" width="52" height="52" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#EA580C"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M3 12m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M7 8l0 .01" />
+  <path d="M7 16l0 .01" /></g></svg>
+<text x="431.82423009839044" y="184.66454963495926" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Server A</text>
+<svg x="468.9853980341733" y="474.8693330549854" width="52" height="52" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#EA580C"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M3 12m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M7 8l0 .01" />
+  <path d="M7 16l0 .01" /></g></svg>
+<text x="494.9853980341733" y="542.8693330549854" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Server B</text>
+<svg x="136.66454963495926" y="385.82423009839044" width="52" height="52" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#EA580C"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M3 12m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M7 8l0 .01" />
+  <path d="M7 16l0 .01" /></g></svg>
+<text x="162.66454963495926" y="453.82423009839044" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Server C</text>
+<svg x="228.9999999999999" y="132.13466520526794" width="52" height="52" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#EA580C"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M15 20h-9a3 3 0 0 1 -3 -3v-2a3 3 0 0 1 3 -3h12" />
+  <path d="M7 8v.01" />
+  <path d="M7 16v.01" />
+  <path d="M20 15l-2 3h3l-2 3" /></g></svg>
+<text x="254.9999999999999" y="200.13466520526794" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">D (new)</text>
+<text x="360" y="334" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#94A3B8" text-anchor="middle">clockwise ↻</text>
+<text x="360" y="354" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#94A3B8" text-anchor="middle">hash space 0 … 2³²</text>
+</svg>
