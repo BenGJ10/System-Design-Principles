@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Denormalization: copy data to make hot reads cheap</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Showing a feed of 20 posts with author names and like counts.</text>
+<rect x="30" y="75" width="455" height="360" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Normalized: join and count on every read</text>
+<rect x="515" y="75" width="455" height="360" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="525" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Denormalized: answer stored ready to read</text>
+<rect x="50" y="110" width="190" height="70" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="60" y="141.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">posts</text>
+<text x="60" y="157.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">id | author_id | text</text>
+<rect x="270" y="110" width="195" height="70" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="280" y="141.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">users</text>
+<text x="280" y="157.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">id | name | avatar</text>
+<rect x="160" y="230" width="190" height="70" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="170" y="261.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">likes</text>
+<text x="170" y="277.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">post_id | user_id</text>
+<rect x="50" y="330" width="415" height="80" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="60" y="366.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">20 posts → JOIN users + COUNT likes per post</text>
+<text x="60" y="382.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">slow at millions of likes; heavy on every page view</text>
+<rect x="535" y="110" width="415" height="90" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="545" y="143.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">posts</text>
+<text x="545" y="159.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">id | author_id | author_name | author_avatar</text>
+<text x="545" y="175.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">   | text      | like_count</text>
+<rect x="535" y="230" width="415" height="80" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545" y="266.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">20 posts → one simple query on one table</text>
+<text x="545" y="282.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">fast reads; no joins</text>
+<rect x="535" y="330" width="415" height="80" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="545" y="366.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Cost: writes do more work</text>
+<text x="545" y="382.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">rename a user → update all their posts; like → increment counter</text>
+<polyline points="243.0,145.0 267.0,145.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="237.2" y="135.0" width="35.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="255.0" y="150.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">JOIN</text>
+<polyline points="220.2,227.0 179.8,183.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="169.4" y="195.0" width="61.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="200.0" y="210.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">COUNT(*)</text>
+</svg>
