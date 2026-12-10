@@ -1,3 +1,5 @@
 .DS_Store
 .vscode/
 .idea/
+tools/node_modules/
+__pycache__/

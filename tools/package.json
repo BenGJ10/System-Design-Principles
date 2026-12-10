@@ -1,0 +1,9 @@
+{
+  "name": "sdp-diagram-tools",
+  "private": true,
+  "description": "Icon sets used by tools/diagrams to build draw.io + SVG diagrams",
+  "dependencies": {
+    "@tabler/icons": "3.24.0",
+    "aws-icons": "3.3.0"
+  }
+}

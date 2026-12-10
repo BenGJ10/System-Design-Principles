@@ -1,0 +1,302 @@
+"""Generate paired draw.io (.drawio) + SVG diagrams from one layout spec.
+
+* AWS icons: the .drawio uses draw.io's built-in AWS shapes (editable, recolourable);
+  the .svg embeds the matching icon from the MIT-licensed `aws-icons` package.
+* Neutral icons (laptop, server, router, ...): a coloured tile with a white glyph from the
+  MIT-licensed Tabler icon set. The same tile is embedded in both files (as an image in draw.io).
+
+Setup once:  cd tools && npm install
+Build:       python3 tools/diagrams/build.py
+"""
+import base64
+import html
+import math
+import re
+import sys
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+TOOLS = Path(__file__).resolve().parent.parent
+ICON_DIR = TOOLS / "node_modules" / "aws-icons" / "icons"
+TABLER_DIR = TOOLS / "node_modules" / "@tabler" / "icons" / "icons" / "outline"
+
+AWS = "sketch=0;outlineConnect=0;fontColor=#232F3E;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;"
+
+def svc(res, color):
+    return AWS + f"gradientColor=none;fillColor={color};strokeColor=#ffffff;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.{res};"
+
+def gen(shape):
+    return AWS + f"fillColor=#232F3D;strokeColor=none;pointerEvents=1;shape=mxgraph.aws4.{shape};"
+
+ICONS = {
+    # key: (drawio style, svg file)
+    "ec2": (svc("ec2", "#ED7100"), "architecture-service/AmazonEC2.svg"),
+    "lambda": (svc("lambda", "#ED7100"), "architecture-service/AWSLambda.svg"),
+    "elb": (svc("elastic_load_balancing", "#8C4FFF"), "architecture-service/ElasticLoadBalancing.svg"),
+    "route53": (svc("route_53", "#8C4FFF"), "architecture-service/AmazonRoute53.svg"),
+    "cloudfront": (svc("cloudfront", "#8C4FFF"), "architecture-service/AmazonCloudFront.svg"),
+    "apigw": (svc("api_gateway", "#E7157B"), "architecture-service/AmazonAPIGateway.svg"),
+    "sqs": (svc("sqs", "#E7157B"), "architecture-service/AmazonSimpleQueueService.svg"),
+    "rds": (svc("rds", "#C925D1"), "architecture-service/AmazonRDS.svg"),
+    "dynamodb": (svc("dynamodb", "#C925D1"), "architecture-service/AmazonDynamoDB.svg"),
+    "elasticache": (svc("elasticache", "#C925D1"), "architecture-service/AmazonElastiCache.svg"),
+    "s3": (svc("s3", "#7AA116"), "architecture-service/AmazonSimpleStorageService.svg"),
+    "users": (gen("users"), "resource/Users.svg"),
+    "client": (gen("client"), "resource/Client.svg"),
+    "server": (gen("traditional_server"), "resource/Server.svg"),
+}
+
+# Neutral icons: key -> (tabler glyph, tile colour)
+TILES = {
+    "laptop": ("device-laptop", "#475569"),
+    "desktop": ("device-desktop", "#475569"),
+    "mobile": ("device-mobile", "#475569"),
+    "browser": ("browser", "#475569"),
+    "user": ("user", "#475569"),
+    "server": ("server", "#EA580C"),
+    "app": ("server-bolt", "#EA580C"),
+    "router": ("router", "#7C3AED"),
+    "internet": ("world", "#2563EB"),
+    "cloud": ("cloud", "#2563EB"),
+    "dns": ("world-www", "#2563EB"),
+    "db": ("database", "#C026D3"),
+    "cache": ("bolt", "#C026D3"),
+    "lock": ("lock", "#DC2626"),
+    "shield": ("shield-lock", "#DC2626"),
+    "cert": ("certificate", "#DC2626"),
+    "firewall": ("wall", "#DC2626"),
+    "edge": ("building-broadcast-tower", "#0891B2"),
+    "proxy": ("arrows-exchange", "#7C3AED"),
+    "lb": ("arrows-split-2", "#7C3AED"),
+    "gateway": ("api", "#DB2777"),
+    "queue": ("stack-2", "#DB2777"),
+    "webhook": ("webhook", "#DB2777"),
+    "container": ("box", "#0EA5E9"),
+    "vm": ("device-desktop-analytics", "#0EA5E9"),
+    "cpu": ("cpu", "#0F766E"),
+    "file": ("file-text", "#16A34A"),
+    "bell": ("bell", "#DB2777"),
+    "mail": ("mail", "#16A34A"),
+}
+
+
+def tile_svg(key, size=64):
+    glyph, color = TILES[key]
+    raw = (TABLER_DIR / f"{glyph}.svg").read_text()
+    inner = re.sub(r"^.*?<svg[^>]*>", "", raw, flags=re.S)
+    inner = re.sub(r"</svg>\s*$", "", inner).strip()
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="{size}" height="{size}">'
+            f'<rect width="64" height="64" rx="12" fill="{color}"/>'
+            f'<g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" '
+            f'stroke-linecap="round" stroke-linejoin="round">{inner}</g></svg>')
+
+
+def tile_style(key):
+    b64 = base64.b64encode(tile_svg(key).encode()).decode()
+    return ("shape=image;verticalLabelPosition=bottom;verticalAlign=top;labelBackgroundColor=none;html=1;"
+            "aspect=fixed;imageAspect=0;fontSize=12;fontColor=#232F3E;"
+            f"image=data:image/svg+xml,{b64};")
+
+
+GROUP_STYLES = {
+    # name: (stroke, fill, dashed, font color)
+    "region": ("#00A4A6", "#F2FBFB", True, "#007F80"),
+    "az": ("#147EBA", "#F3F8FC", True, "#147EBA"),
+    "asg": ("#ED7100", "#FFF8F1", True, "#C45C00"),
+    "panel": ("#545B64", "#FAFAFA", False, "#232F3E"),
+    "net": ("#7C3AED", "#F7F3FF", True, "#6D28D9"),
+    "internet": ("#2563EB", "#F3F7FF", True, "#1D4ED8"),
+    "secure": ("#DC2626", "#FFF5F5", True, "#B91C1C"),
+    "edge": ("#0891B2", "#F0FBFD", True, "#0E7490"),
+    "plain": ("#CBD5E1", "#FFFFFF", False, "#334155"),
+}
+
+FONT = "Helvetica, Arial, sans-serif"
+
+
+def _icon_svg(file, x, y, size, uid):
+    raw = (ICON_DIR / file).read_text()
+    vb = re.search(r'viewBox="([^"]+)"', raw).group(1)
+    inner = re.sub(r"^.*?<svg[^>]*>", "", raw, flags=re.S)
+    inner = re.sub(r"</svg>\s*$", "", inner)
+    inner = re.sub(r"<title>.*?</title>", "", inner, flags=re.S)
+    inner = re.sub(r'id="([^"]+)"', lambda m: f'id="{uid}-{m.group(1)}"', inner)
+    inner = re.sub(r'url\(#([^)]+)\)', lambda m: f'url(#{uid}-{m.group(1)})', inner)
+    return f'<svg x="{x}" y="{y}" width="{size}" height="{size}" viewBox="{vb}">{inner}</svg>'
+
+
+def _text_lines(x, y, text, size=12, weight="normal", color="#232F3E", anchor="middle", lh=15):
+    out = []
+    for i, line in enumerate(text.split("\n")):
+        out.append(
+            f'<text x="{x}" y="{y + i * lh}" font-family="{FONT}" font-size="{size}" '
+            f'font-weight="{weight}" fill="{color}" text-anchor="{anchor}">{escape(line)}</text>'
+        )
+    return "".join(out)
+
+
+def _ray_exit(ox, oy, l, t, r, b, dx, dy):
+    c = []
+    if dx > 0: c.append((r - ox) / dx)
+    if dx < 0: c.append((l - ox) / dx)
+    if dy > 0: c.append((b - oy) / dy)
+    if dy < 0: c.append((t - oy) / dy)
+    return min(c)
+
+
+def _clip(ox, oy, l, t, r, b, icon_bottom, tx, ty, pad=6):
+    """Where the ray from the icon centre toward (tx,ty) leaves the node (icon + label strip)."""
+    dx, dy = tx - ox, ty - oy
+    if dx == 0 and dy == 0:
+        return ox, oy
+    if icon_bottom is None:
+        s = _ray_exit(ox, oy, l - pad, t - pad, r + pad, b + pad, dx, dy)
+        return ox + dx * s, oy + dy * s
+    # Two stacked boxes: icon (narrow) on top, label strip (wide) below.
+    half = icon_bottom - oy  # icon half-size
+    s1 = _ray_exit(ox, oy, ox - half - pad, t - pad, ox + half + pad, icon_bottom, dx, dy)
+    y1 = oy + dy * s1
+    if y1 < icon_bottom - 1e-6:  # left the icon through its sides/top
+        return ox + dx * s1, y1
+    s2 = _ray_exit(ox, oy, l - pad, t - pad, r + pad, b + pad, dx, dy)
+    return ox + dx * s2, oy + dy * s2
+
+
+class Diagram:
+    def __init__(self, name, title, width, height, subtitle=None):
+        self.name, self.title, self.w, self.h, self.subtitle = name, title, width, height, subtitle
+        self.nodes, self.groups, self.edges, self.notes = {}, {}, [], []
+
+    def node(self, id, icon, x, y, label, size=56):
+        self.nodes[id] = dict(icon=icon, x=x, y=y, label=label, size=size)
+
+    def group(self, id, kind, x, y, w, h, label):
+        self.groups[id] = dict(kind=kind, x=x, y=y, w=w, h=h, label=label)
+
+    def edge(self, src, dst, label="", dashed=False, both=False, color="#545B64"):
+        self.edges.append(dict(src=src, dst=dst, label=label, dashed=dashed, both=both, color=color))
+
+    def note(self, x, y, text, size=12, color="#545B64", weight="normal", anchor="start"):
+        self.notes.append(dict(x=x, y=y, text=text, size=size, color=color, weight=weight, anchor=anchor))
+
+    # ---------- geometry helpers ----------
+    def _box(self, id):
+        """(origin_x, origin_y, left, top, right, bottom) - origin is the icon centre; box includes the label."""
+        if id in self.nodes:
+            n = self.nodes[id]
+            lines = n["label"].count("\n") + 1 if n["label"] else 0
+            cx, cy = n["x"] + n["size"] / 2, n["y"] + n["size"] / 2
+            bottom = n["y"] + n["size"] + lines * 15 + 4
+            # Below the icon the box is as wide as the label, so lines never cut through text.
+            lw = max((len(l) for l in n["label"].split("\n")), default=0) * 3.3
+            half = n["size"] / 2
+            if lw > half:
+                # Choose the side crossing on the label strip only when the ray goes downward past the icon.
+                return cx, cy, cx - lw, n["y"], cx + lw, bottom, n["y"] + n["size"]
+            return cx, cy, n["x"], n["y"], n["x"] + n["size"], bottom, None
+        g = self.groups[id]
+        return (g["x"] + g["w"] / 2, g["y"] + g["h"] / 2, g["x"], g["y"], g["x"] + g["w"], g["y"] + g["h"], None)
+
+    # ---------- SVG ----------
+    def svg(self):
+        p = [
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w}" height="{self.h}" '
+            f'viewBox="0 0 {self.w} {self.h}">',
+            '<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" '
+            'orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker>'
+            '<marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" '
+            'orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>',
+            f'<rect x="0.5" y="0.5" width="{self.w - 1}" height="{self.h - 1}" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>',
+            _text_lines(24, 34, self.title, size=18, weight="bold", anchor="start"),
+        ]
+        if self.subtitle:
+            p.append(_text_lines(24, 54, self.subtitle, size=12, color="#545B64", anchor="start"))
+        for gid, g in self.groups.items():
+            stroke, fill, dashed, fc = GROUP_STYLES[g["kind"]]
+            dash = ' stroke-dasharray="6 4"' if dashed else ""
+            p.append(f'<rect x="{g["x"]}" y="{g["y"]}" width="{g["w"]}" height="{g["h"]}" rx="6" '
+                     f'fill="{fill}" stroke="{stroke}" stroke-width="1.5"{dash}/>')
+            p.append(_text_lines(g["x"] + 10, g["y"] + 18, g["label"], size=12, weight="bold", color=fc, anchor="start"))
+        for e in self.edges:
+            S = self._box(e["src"])
+            T = self._box(e["dst"])
+            x1, y1 = _clip(*S, T[0], T[1], pad=4 if e["src"] in self.groups else 6)
+            x2, y2 = _clip(*T, S[0], S[1], pad=4 if e["dst"] in self.groups else 6)
+            dash = ' stroke-dasharray="6 4"' if e["dashed"] else ""
+            start = ' marker-start="url(#arrg)"' if e["both"] else ""
+            p.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{e["color"]}" '
+                     f'stroke-width="1.6"{dash} marker-end="url(#arrg)"{start}/>')
+            if e["label"]:
+                mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+                lines = e["label"].split("\n")
+                bw = max(len(l) for l in lines) * 6.4 + 10
+                bh = len(lines) * 14 + 6
+                p.append(f'<rect x="{mx - bw / 2:.1f}" y="{my - bh / 2:.1f}" width="{bw:.1f}" height="{bh}" '
+                         f'rx="3" fill="#FFFFFF" fill-opacity="0.92"/>')
+                p.append(_text_lines(mx, my - bh / 2 + 15, e["label"], size=11, color="#545B64", lh=14))
+        for i, (nid, n) in enumerate(self.nodes.items()):
+            if n["icon"] in ICONS:
+                _, file = ICONS[n["icon"]]
+                p.append(_icon_svg(file, n["x"], n["y"], n["size"], f"{self.name}-{i}"))
+            else:
+                inner = re.sub(r'^<svg[^>]*>', '', tile_svg(n["icon"]))[:-6]
+                p.append(f'<svg x="{n["x"]}" y="{n["y"]}" width="{n["size"]}" height="{n["size"]}" viewBox="0 0 64 64">{inner}</svg>')
+            p.append(_text_lines(n["x"] + n["size"] / 2, n["y"] + n["size"] + 16, n["label"], size=12))
+        for t in self.notes:
+            p.append(_text_lines(t["x"], t["y"], t["text"], size=t["size"], color=t["color"],
+                                 weight=t["weight"], anchor=t["anchor"]))
+        p.append("</svg>")
+        return "\n".join(p)
+
+    # ---------- draw.io ----------
+    def drawio(self):
+        cells = ['<mxCell id="0"/>', '<mxCell id="1" parent="0"/>']
+
+        def val(s):
+            return html.escape(s.replace("\n", "<br>"), quote=True)
+
+        cells.append(f'<mxCell id="title" value="{val(self.title)}" style="text;html=1;fontSize=18;fontStyle=1;'
+                     f'align=left;verticalAlign=middle;fontColor=#232F3E;" vertex="1" parent="1">'
+                     f'<mxGeometry x="20" y="16" width="{self.w - 40}" height="26" as="geometry"/></mxCell>')
+        if self.subtitle:
+            cells.append(f'<mxCell id="subtitle" value="{val(self.subtitle)}" style="text;html=1;fontSize=12;'
+                         f'align=left;verticalAlign=middle;fontColor=#545B64;" vertex="1" parent="1">'
+                         f'<mxGeometry x="20" y="42" width="{self.w - 40}" height="20" as="geometry"/></mxCell>')
+        for gid, g in self.groups.items():
+            stroke, fill, dashed, fc = GROUP_STYLES[g["kind"]]
+            style = (f"rounded=1;arcSize=2;html=1;whiteSpace=wrap;fillColor={fill};strokeColor={stroke};strokeWidth=1.5;"
+                     f"dashed={1 if dashed else 0};verticalAlign=top;align=left;spacingLeft=10;spacingTop=2;"
+                     f"fontStyle=1;fontSize=12;fontColor={fc};container=0;")
+            cells.append(f'<mxCell id="{gid}" value="{val(g["label"])}" style="{style}" vertex="1" parent="1">'
+                         f'<mxGeometry x="{g["x"]}" y="{g["y"]}" width="{g["w"]}" height="{g["h"]}" as="geometry"/></mxCell>')
+        for nid, n in self.nodes.items():
+            style = ICONS[n["icon"]][0] if n["icon"] in ICONS else tile_style(n["icon"])
+            cells.append(f'<mxCell id="{nid}" value="{val(n["label"])}" style="{style}" vertex="1" parent="1">'
+                         f'<mxGeometry x="{n["x"]}" y="{n["y"]}" width="{n["size"]}" height="{n["size"]}" as="geometry"/></mxCell>')
+        for i, e in enumerate(self.edges):
+            style = (f"endArrow=classic;html=1;rounded=0;strokeColor={e['color']};strokeWidth=1.6;fontSize=11;"
+                     f"fontColor=#545B64;labelBackgroundColor=#FFFFFF;"
+                     + ("dashed=1;" if e["dashed"] else "") + ("startArrow=classic;" if e["both"] else ""))
+            cells.append(f'<mxCell id="e{i}" value="{val(e["label"])}" style="{style}" edge="1" parent="1" '
+                         f'source="{e["src"]}" target="{e["dst"]}"><mxGeometry relative="1" as="geometry"/></mxCell>')
+        for i, t in enumerate(self.notes):
+            lines = t["text"].split("\n")
+            w = max(len(l) for l in lines) * t["size"] * 0.56 + 10
+            h = len(lines) * (t["size"] + 4) + 4
+            x = t["x"] - (w / 2 if t["anchor"] == "middle" else 0)
+            align = "center" if t["anchor"] == "middle" else "left"
+            cells.append(f'<mxCell id="n{i}" value="{val(t["text"])}" style="text;html=1;fontSize={t["size"]};'
+                         f'align={align};verticalAlign=top;fontColor={t["color"]};fontStyle={1 if t["weight"] == "bold" else 0};" '
+                         f'vertex="1" parent="1"><mxGeometry x="{x:.0f}" y="{t["y"] - t["size"]}" width="{w:.0f}" '
+                         f'height="{h}" as="geometry"/></mxCell>')
+        body = "".join(cells)
+        return (f'<mxfile host="Electron" type="device"><diagram id="{self.name}" name="{escape(self.title)}">'
+                f'<mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" '
+                f'arrows="1" fold="1" page="1" pageScale="1" pageWidth="{self.w}" pageHeight="{self.h}" '
+                f'background="#FFFFFF" math="0" shadow="0"><root>{body}</root></mxGraphModel></diagram></mxfile>\n')
+
+    def write(self, outdir):
+        outdir = Path(outdir)
+        outdir.mkdir(parents=True, exist_ok=True)
+        (outdir / f"{self.name}.svg").write_text(self.svg())
+        (outdir / f"{self.name}.drawio").write_text(self.drawio())
