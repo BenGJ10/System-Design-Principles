@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Partitioning one big table (inside one database)</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Horizontal splits rows; vertical splits columns. Queries that filter on the partition key touch less data.</text>
+<rect x="30" y="75" width="455" height="360" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Horizontal (by rows): range on created_at</text>
+<rect x="515" y="75" width="455" height="360" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="525" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Vertical (by columns)</text>
+<rect x="50" y="110" width="415" height="50" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="257.5" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">orders  (2 billion rows)</text>
+<rect x="50" y="210" width="125" height="60" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="60" y="236.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">orders_2026_01</text>
+<text x="60" y="252.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Jan rows</text>
+<rect x="195" y="210" width="125" height="60" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="205" y="236.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">orders_2026_02</text>
+<text x="205" y="252.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Feb rows</text>
+<rect x="340" y="210" width="125" height="60" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="350" y="236.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">orders_2026_03</text>
+<text x="350" y="252.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Mar rows</text>
+<rect x="50" y="300" width="415" height="105" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="60" y="340.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">WHERE created_at &gt;= '2026-03-01'</text>
+<text x="60" y="356.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">→ reads only orders_2026_03 (partition pruning)</text>
+<text x="60" y="372.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Drop old data instantly: DROP the oldest partition</text>
+<rect x="535" y="110" width="415" height="50" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="742.5" y="138.6" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="10" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">users: id | name | email | bio | avatar_blob | settings_json</text>
+<rect x="535" y="210" width="190" height="70" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="545" y="233.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">users_core</text>
+<text x="545" y="249.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">id | name | email</text>
+<text x="545" y="265.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">(hot, small)</text>
+<rect x="760" y="210" width="190" height="70" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="770" y="233.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">users_profile</text>
+<text x="770" y="249.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">id | bio | avatar | settings</text>
+<text x="770" y="265.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">(cold, large)</text>
+<rect x="535" y="300" width="415" height="105" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545" y="340.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Login and listings read only the small hot columns,</text>
+<text x="545" y="356.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">so more rows fit in memory.</text>
+<text x="545" y="372.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">The large rarely-read columns are fetched only when needed.</text>
+<polyline points="218.8,163.0 158.1,207.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="257.5,163.0 257.5,207.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="296.2,163.0 356.9,207.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="713.9,163.0 668.9,207.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="771.1,163.0 816.1,207.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+</svg>
