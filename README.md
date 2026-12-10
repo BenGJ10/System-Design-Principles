@@ -61,19 +61,23 @@ flowchart TB
 | 1.10 | [Idempotency & Statelessness](Introduction/10.%20Idempotency%20and%20Statelessness.md) | Idempotency keys, at-least-once + idempotent consumers, sessions, JWT trade-offs |
 | 1.11 | [Back-of-the-Envelope Estimation](Introduction/11.%20Back-of-the-Envelope%20Estimation.md) | QPS, storage, bandwidth, cache and server sizing (worked example) |
 
-### 2. Networking 📝
+### 2. Networking ✅
+*[Chapter overview & checklist →](Networking/README.md)*
 
-| # | Lesson |
-|---|---|
-| 2.1 | [Networking Basics](Networking/1.%20Networking%20Basics.md) |
-| 2.2 | [TCP/IP Model](Networking/2.%20OSI%20and%20TCP-IP%20Model.md) |
-| 2.3 | [Domain Name System (DNS)](Networking/5.%20Domain%20Name%20System.md) |
-| 2.4 | [Content Delivery Network (CDN)](Networking/6.%20Content%20Delivery%20Network.md) |
-| 2.5 | [API Communication: REST, GraphQL, gRPC, WebSockets, SOAP](Networking/9.%20API%20Communication%20Styles.md) |
-| 2.6 | [Forward Proxy vs Reverse Proxy](Networking/7.%20Forward%20and%20Reverse%20Proxy.md) |
-| 2.7 | [API Gateway](Networking/8.%20API%20Gateway.md) |
-| 2.8 | [RESTful APIs](Networking/10.%20RESTful%20API%20Design.md) |
-| 2.9 | [Virtualization vs Containerization](Networking/12.%20Virtualization%20vs%20Containerization.md) |
+| # | Lesson | Key ideas |
+|---|---|---|
+| 2.1 | [Networking Basics](Networking/1.%20Networking%20Basics.md) | Journey of a request, IPs, CIDR, NAT, VPC subnets |
+| 2.2 | [OSI and TCP/IP Model](Networking/2.%20OSI%20and%20TCP-IP%20Model.md) | Layers, encapsulation, L4 vs L7 |
+| 2.3 | [TCP vs UDP (and QUIC)](Networking/3.%20TCP%20vs%20UDP.md) | Handshakes, head-of-line blocking, when to use UDP |
+| 2.4 | [HTTP and HTTPS](Networking/4.%20HTTP%20and%20HTTPS.md) | Status codes, HTTP/1.1 vs 2 vs 3, TLS 1.3, TLS termination |
+| 2.5 | [Domain Name System (DNS)](Networking/5.%20Domain%20Name%20System.md) | Resolution, records, TTL, geo/latency routing |
+| 2.6 | [Content Delivery Network (CDN)](Networking/6.%20Content%20Delivery%20Network.md) | Edge caching, Cache-Control, invalidation |
+| 2.7 | [Forward Proxy vs Reverse Proxy](Networking/7.%20Forward%20and%20Reverse%20Proxy.md) | Egress proxies, reverse proxy duties, gotchas |
+| 2.8 | [API Gateway](Networking/8.%20API%20Gateway.md) | Cross-cutting concerns, aggregation, BFF |
+| 2.9 | [API Communication Styles](Networking/9.%20API%20Communication%20Styles.md) | REST vs gRPC vs GraphQL vs SOAP |
+| 2.10 | [RESTful API Design](Networking/10.%20RESTful%20API%20Design.md) | Pagination, versioning, errors, async jobs |
+| 2.11 | [Real-Time Communication](Networking/11.%20Real-Time%20Communication.md) | Polling, SSE, WebSockets, webhooks, scaling |
+| 2.12 | [Virtualization vs Containerization](Networking/12.%20Virtualization%20vs%20Containerization.md) | VMs, containers, Kubernetes, serverless |
 
 ### 3. Load Balancing 📝
 
