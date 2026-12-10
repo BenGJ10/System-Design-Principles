@@ -5,13 +5,13 @@
 <text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Cross-cutting concerns live in the gateway so services can focus on business logic.</text>
 <rect x="600" y="60" width="370" height="420" rx="6" fill="#F7F3FF" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="610" y="78" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6D28D9" text-anchor="start">Internal services</text>
-<line x1="112.0" y1="134.3" x2="324.0" y2="235.9" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="112.0" y1="257.8" x2="324.0" y2="256.3" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="112.0" y1="381.2" x2="324.0" y2="276.7" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="373.3" y1="214.0" x2="382.9" y2="158.0" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
-<line x1="408.0" y1="239.3" x2="654.0" y2="141.5" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="408.0" y1="257.6" x2="654.0" y2="266.7" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="408.0" y1="275.8" x2="654.0" y2="392.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="112.0,134.3 324.0,235.9" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="112.0,257.8 324.0,256.3" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="112.0,381.2 324.0,276.7" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="373.3,214.0 382.9,158.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="408.0,239.3 654.0,141.5" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="408.0,257.6 654.0,266.7" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="408.0,275.8 654.0,392.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <svg x="50" y="90" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#475569"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
   <path d="M4 8h16" />
   <path d="M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z" />

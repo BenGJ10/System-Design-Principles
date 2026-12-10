@@ -7,15 +7,15 @@
 <text x="40" y="128" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Your home network</text>
 <rect x="600" y="110" width="370" height="230" rx="6" fill="#F7F3FF" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="610" y="128" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6D28D9" text-anchor="start">Data centre / cloud</text>
-<line x1="282.0" y1="201.0" x2="434.0" y2="125.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="282.0,201.0 434.0,125.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <rect x="301.8" y="153.0" width="112.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="358.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">① DNS: name → IP</text>
-<line x1="132.0" y1="218.0" x2="214.0" y2="218.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="282.0" y1="227.3" x2="434.0" y2="268.7" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="502.0" y1="268.3" x2="644.0" y2="227.7" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="132.0,218.0 214.0,218.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="282.0,227.3 434.0,268.7" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="502.0,268.3 644.0,227.7" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <rect x="504.0" y="238.0" width="138.0" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="573.0" y="253.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">② TCP  ③ TLS  ④ HTTP</text>
-<line x1="712.0" y1="218.0" x2="834.0" y2="218.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="712.0,218.0 834.0,218.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <svg x="70" y="190" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#475569"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
   <path d="M3 19l18 0" />
   <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /></g></svg>

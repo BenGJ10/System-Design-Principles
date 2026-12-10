@@ -7,16 +7,16 @@
 <text x="170" y="128" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1D4ED8" text-anchor="start">Public internet</text>
 <rect x="590" y="90" width="340" height="270" rx="6" fill="#F7F3FF" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="600" y="108" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6D28D9" text-anchor="start">Private network (VPC)</text>
-<line x1="112.0" y1="218.0" x2="236.0" y2="218.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="112.0,218.0 236.0,218.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <rect x="153.0" y="208.0" width="42.0" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="174.0" y="223.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">HTTPS</text>
-<line x1="304.0" y1="218.0" x2="454.0" y2="218.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="489.0" y1="160.0" x2="488.6" y2="184.0" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
-<line x1="522.0" y1="208.7" x2="674.0" y2="167.3" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="304.0,218.0 454.0,218.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="489.0,160.0 488.6,184.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="522.0,208.7 674.0,167.3" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <rect x="554.6" y="171.0" width="86.8" height="34" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="598.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">HTTP or</text><text x="598.0" y="200.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">re-encrypted</text>
-<line x1="522.0" y1="227.3" x2="674.0" y2="268.7" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="522.0" y1="218.0" x2="834.0" y2="218.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="522.0,227.3 674.0,268.7" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="522.0,218.0 834.0,218.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <svg x="50" y="190" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#475569"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
   <path d="M3 19l18 0" />
   <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /></g></svg>

@@ -76,6 +76,22 @@ TILES = {
     "file": ("file-text", "#16A34A"),
     "bell": ("bell", "#DB2777"),
     "mail": ("mail", "#16A34A"),
+    "server-down": ("server-off", "#94A3B8"),
+    "db-replica": ("database", "#A855F7"),
+    "db-down": ("database-off", "#94A3B8"),
+    "cookie": ("cookie", "#B45309"),
+    "hash": ("hash", "#0F766E"),
+    "router-svc": ("arrows-shuffle", "#0F766E"),
+    "health": ("heartbeat", "#16A34A"),
+    "disk": ("device-floppy", "#0369A1"),
+    "folder": ("folders", "#0369A1"),
+    "bucket": ("bucket", "#16A34A"),
+    "worker": ("server-cog", "#EA580C"),
+    "log": ("list-numbers", "#475569"),
+    "flame": ("flame", "#DC2626"),
+    "clock": ("clock", "#475569"),
+    "analytics": ("chart-line", "#0891B2"),
+    "trash": ("trash", "#DC2626"),
 }
 
 
@@ -165,6 +181,7 @@ class Diagram:
     def __init__(self, name, title, width, height, subtitle=None):
         self.name, self.title, self.w, self.h, self.subtitle = name, title, width, height, subtitle
         self.nodes, self.groups, self.edges, self.notes = {}, {}, [], []
+        self.boxes, self.rings = {}, []
 
     def node(self, id, icon, x, y, label, size=56):
         self.nodes[id] = dict(icon=icon, x=x, y=y, label=label, size=size)
@@ -172,8 +189,19 @@ class Diagram:
     def group(self, id, kind, x, y, w, h, label):
         self.groups[id] = dict(kind=kind, x=x, y=y, w=w, h=h, label=label)
 
-    def edge(self, src, dst, label="", dashed=False, both=False, color="#545B64"):
-        self.edges.append(dict(src=src, dst=dst, label=label, dashed=dashed, both=both, color=color))
+    def edge(self, src, dst, label="", dashed=False, both=False, color="#545B64", points=(), arrow=True, width=1.6):
+        """points: optional waypoints [(x, y), ...] for bent edges. arrow=False draws a plain line."""
+        self.edges.append(dict(src=src, dst=dst, label=label, dashed=dashed, both=both, color=color,
+                               points=list(points), arrow=arrow, width=width))
+
+    def box(self, id, x, y, w, h, text, fill="#F8FAFC", stroke="#94A3B8", color="#1E293B", size=12,
+            align="center", header=False, mono=False, dashed=False):
+        """A rounded rectangle with text. header=True makes the first line bold (good for tables/records)."""
+        self.boxes[id] = dict(x=x, y=y, w=w, h=h, text=text, fill=fill, stroke=stroke, color=color, size=size,
+                              align=align, header=header, mono=mono, dashed=dashed)
+
+    def ring(self, cx, cy, r, stroke="#94A3B8", dashed=True, width=2):
+        self.rings.append(dict(cx=cx, cy=cy, r=r, stroke=stroke, dashed=dashed, width=width))
 
     def note(self, x, y, text, size=12, color="#545B64", weight="normal", anchor="start"):
         self.notes.append(dict(x=x, y=y, text=text, size=size, color=color, weight=weight, anchor=anchor))
@@ -193,8 +221,20 @@ class Diagram:
                 # Choose the side crossing on the label strip only when the ray goes downward past the icon.
                 return cx, cy, cx - lw, n["y"], cx + lw, bottom, n["y"] + n["size"]
             return cx, cy, n["x"], n["y"], n["x"] + n["size"], bottom, None
-        g = self.groups[id]
+        g = self.boxes.get(id) or self.groups[id]
         return (g["x"] + g["w"] / 2, g["y"] + g["h"] / 2, g["x"], g["y"], g["x"] + g["w"], g["y"] + g["h"], None)
+
+    def _route(self, e):
+        """Return the list of points for an edge, clipped at both ends."""
+        S, T = self._box(e["src"]), self._box(e["dst"])
+        pts = e["points"]
+        first = pts[0] if pts else (T[0], T[1])
+        last = pts[-1] if pts else (S[0], S[1])
+        pad_s = 3 if (e["src"] in self.groups or e["src"] in self.boxes) else 6
+        pad_t = 3 if (e["dst"] in self.groups or e["dst"] in self.boxes) else 6
+        a = _clip(*S, first[0], first[1], pad=pad_s)
+        b = _clip(*T, last[0], last[1], pad=pad_t)
+        return [a, *pts, b]
 
     # ---------- SVG ----------
     def svg(self):
@@ -216,16 +256,39 @@ class Diagram:
             p.append(f'<rect x="{g["x"]}" y="{g["y"]}" width="{g["w"]}" height="{g["h"]}" rx="6" '
                      f'fill="{fill}" stroke="{stroke}" stroke-width="1.5"{dash}/>')
             p.append(_text_lines(g["x"] + 10, g["y"] + 18, g["label"], size=12, weight="bold", color=fc, anchor="start"))
+        for r in self.rings:
+            dash = ' stroke-dasharray="8 6"' if r["dashed"] else ""
+            p.append(f'<circle cx="{r["cx"]}" cy="{r["cy"]}" r="{r["r"]}" fill="none" stroke="{r["stroke"]}" '
+                     f'stroke-width="{r["width"]}"{dash}/>')
+        for bid, b in self.boxes.items():
+            dash = ' stroke-dasharray="6 4"' if b["dashed"] else ""
+            p.append(f'<rect x="{b["x"]}" y="{b["y"]}" width="{b["w"]}" height="{b["h"]}" rx="7" fill="{b["fill"]}" '
+                     f'stroke="{b["stroke"]}" stroke-width="1.4"{dash}/>')
+            lines = b["text"].split("\n")
+            lh = b["size"] + 5
+            y0 = b["y"] + b["h"] / 2 - (len(lines) - 1) * lh / 2 + b["size"] * 0.36
+            fam = "Menlo, Consolas, 'Courier New', monospace" if b["mono"] else FONT
+            for i, line in enumerate(lines):
+                bold = b["header"] and i == 0
+                if b["align"] == "left":
+                    x, anchor = b["x"] + 10, "start"
+                else:
+                    x, anchor = b["x"] + b["w"] / 2, "middle"
+                p.append(f'<text x="{x}" y="{y0 + i * lh:.1f}" font-family="{FONT if bold else fam}" '
+                         f'font-size="{b["size"]}" font-weight="{"bold" if bold else "normal"}" fill="{b["color"]}" '
+                         f'text-anchor="{anchor}">{escape(line)}</text>')
         for e in self.edges:
-            S = self._box(e["src"])
-            T = self._box(e["dst"])
-            x1, y1 = _clip(*S, T[0], T[1], pad=4 if e["src"] in self.groups else 6)
-            x2, y2 = _clip(*T, S[0], S[1], pad=4 if e["dst"] in self.groups else 6)
+            pts = self._route(e)
             dash = ' stroke-dasharray="6 4"' if e["dashed"] else ""
             start = ' marker-start="url(#arrg)"' if e["both"] else ""
-            p.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{e["color"]}" '
-                     f'stroke-width="1.6"{dash} marker-end="url(#arrg)"{start}/>')
+            end = ' marker-end="url(#arrg)"' if e["arrow"] else ""
+            pl = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+            p.append(f'<polyline points="{pl}" fill="none" stroke="{e["color"]}" stroke-width="{e["width"]}"'
+                     f'{dash}{end}{start}/>')
             if e["label"]:
+                # label sits on the longest segment
+                segs = list(zip(pts, pts[1:]))
+                (x1, y1), (x2, y2) = max(segs, key=lambda sg: math.dist(*sg))
                 mx, my = (x1 + x2) / 2, (y1 + y2) / 2
                 lines = e["label"].split("\n")
                 bw = max(len(l) for l in lines) * 6.4 + 10
@@ -268,16 +331,35 @@ class Diagram:
                      f"fontStyle=1;fontSize=12;fontColor={fc};container=0;")
             cells.append(f'<mxCell id="{gid}" value="{val(g["label"])}" style="{style}" vertex="1" parent="1">'
                          f'<mxGeometry x="{g["x"]}" y="{g["y"]}" width="{g["w"]}" height="{g["h"]}" as="geometry"/></mxCell>')
+        for i, r in enumerate(self.rings):
+            cells.append(f'<mxCell id="ring{i}" value="" style="ellipse;html=1;fillColor=none;strokeColor={r["stroke"]};'
+                         f'strokeWidth={r["width"]};dashed={1 if r["dashed"] else 0};" vertex="1" parent="1">'
+                         f'<mxGeometry x="{r["cx"] - r["r"]}" y="{r["cy"] - r["r"]}" width="{2 * r["r"]}" '
+                         f'height="{2 * r["r"]}" as="geometry"/></mxCell>')
+        for bid, b in self.boxes.items():
+            lines = [html.escape(l) for l in b["text"].split("\n")]
+            if b["header"] and lines:
+                lines[0] = f"<b>{lines[0]}</b>"
+            value = html.escape("<br>".join(lines), quote=True)
+            fam = "fontFamily=Courier New;" if b["mono"] else ""
+            style = (f"rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor={b['fill']};strokeColor={b['stroke']};"
+                     f"fontColor={b['color']};fontSize={b['size']};align={b['align']};spacingLeft=8;"
+                     f"dashed={1 if b['dashed'] else 0};{fam}")
+            cells.append(f'<mxCell id="{bid}" value="{value}" style="{style}" vertex="1" parent="1">'
+                         f'<mxGeometry x="{b["x"]}" y="{b["y"]}" width="{b["w"]}" height="{b["h"]}" as="geometry"/></mxCell>')
         for nid, n in self.nodes.items():
             style = ICONS[n["icon"]][0] if n["icon"] in ICONS else tile_style(n["icon"])
             cells.append(f'<mxCell id="{nid}" value="{val(n["label"])}" style="{style}" vertex="1" parent="1">'
                          f'<mxGeometry x="{n["x"]}" y="{n["y"]}" width="{n["size"]}" height="{n["size"]}" as="geometry"/></mxCell>')
         for i, e in enumerate(self.edges):
-            style = (f"endArrow=classic;html=1;rounded=0;strokeColor={e['color']};strokeWidth=1.6;fontSize=11;"
+            style = (f"endArrow={'classic' if e['arrow'] else 'none'};html=1;rounded=0;strokeColor={e['color']};"
+                     f"strokeWidth={e['width']};fontSize=11;"
                      f"fontColor=#545B64;labelBackgroundColor=#FFFFFF;"
                      + ("dashed=1;" if e["dashed"] else "") + ("startArrow=classic;" if e["both"] else ""))
             cells.append(f'<mxCell id="e{i}" value="{val(e["label"])}" style="{style}" edge="1" parent="1" '
-                         f'source="{e["src"]}" target="{e["dst"]}"><mxGeometry relative="1" as="geometry"/></mxCell>')
+                         f'source="{e["src"]}" target="{e["dst"]}"><mxGeometry relative="1" as="geometry">'
+                         + ("<Array as=\"points\">" + "".join(f'<mxPoint x="{x}" y="{y}"/>' for x, y in e["points"])
+                            + "</Array>" if e["points"] else "") + '</mxGeometry></mxCell>')
         for i, t in enumerate(self.notes):
             lines = t["text"].split("\n")
             w = max(len(l) for l in lines) * t["size"] * 0.56 + 10

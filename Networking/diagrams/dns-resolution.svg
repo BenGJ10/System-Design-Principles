@@ -3,16 +3,16 @@
 <rect x="0.5" y="0.5" width="959" height="499" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
 <text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">How DNS resolves www.example.com</text>
 <text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The recursive resolver does the legwork and caches every answer for its TTL.</text>
-<line x1="112.0" y1="248.0" x2="324.0" y2="248.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="112.0,248.0 324.0,248.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
 <rect x="161.8" y="224.0" width="112.4" height="48" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="218.0" y="239.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">① where is</text><text x="218.0" y="253.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">www.example.com?</text><text x="218.0" y="267.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">⑤ 93.184.215.14</text>
-<line x1="392.0" y1="235.1" x2="694.0" y2="120.9" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="392.0,235.1 694.0,120.9" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
 <rect x="499.6" y="168.0" width="86.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="543.0" y="183.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">② → ask .com</text>
-<line x1="392.0" y1="248.0" x2="694.0" y2="248.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="392.0,248.0 694.0,248.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
 <rect x="464.4" y="238.0" width="157.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="543.0" y="253.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">③ → ask ns1.example.com</text>
-<line x1="392.0" y1="260.9" x2="694.0" y2="375.1" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="392.0,260.9 694.0,375.1" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
 <rect x="477.2" y="308.0" width="131.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="543.0" y="323.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">④ → A 93.184.215.14</text>
 <svg x="50" y="220" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#475569"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>

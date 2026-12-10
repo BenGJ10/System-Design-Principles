@@ -5,17 +5,17 @@
 <text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each user is connected to ONE gateway server, so messages are fanned out through a broker.</text>
 <rect x="400" y="60" width="200" height="420" rx="6" fill="#F7F3FF" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="410" y="78" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6D28D9" text-anchor="start">WebSocket gateways</text>
-<line x1="112.0" y1="146.3" x2="224.0" y2="239.7" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
-<line x1="112.0" y1="268.0" x2="224.0" y2="268.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
-<line x1="112.0" y1="389.7" x2="199.2" y2="317.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
-<line x1="292.0" y1="249.7" x2="466.0" y2="156.3" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
-<line x1="292.0" y1="280.6" x2="466.0" y2="345.4" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
-<line x1="534.0" y1="154.4" x2="694.0" y2="231.6" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="112.0,146.3 224.0,239.7" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="112.0,268.0 224.0,268.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="112.0,389.7 199.2,317.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="292.0,249.7 466.0,156.3" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="292.0,280.6 466.0,345.4" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="534.0,154.4 694.0,231.6" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
 <rect x="580.2" y="176.0" width="67.6" height="34" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="614.0" y="191.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">publish /</text><text x="614.0" y="205.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">subscribe</text>
-<line x1="534.0" y1="341.6" x2="694.0" y2="264.4" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
-<line x1="762.0" y1="229.1" x2="874.0" y2="166.9" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
-<line x1="908.0" y1="201.0" x2="908.0" y2="324.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="534.0,341.6 694.0,264.4" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="762.0,229.1 874.0,166.9" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<polyline points="908.0,201.0 908.0,324.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <svg x="50" y="90" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#475569"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
   <path d="M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14z" />
   <path d="M11 4h2" />

@@ -9,17 +9,17 @@
 <text x="70" y="318" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#147EBA" text-anchor="start">Availability Zone A</text>
 <rect x="490" y="300" width="370" height="290" rx="6" fill="#F3F8FC" stroke="#147EBA" stroke-width="1.5" stroke-dasharray="6 4"/>
 <text x="500" y="318" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#147EBA" text-anchor="start">Availability Zone B</text>
-<line x1="460.0" y1="151.0" x2="460.0" y2="189.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="426.0" y1="238.8" x2="182.0" y2="352.2" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="404.5" y1="284.0" x2="359.0" y2="334.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="515.3" y1="291.0" x2="550.3" y2="334.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="494.0" y1="239.5" x2="724.0" y2="351.5" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="179.8" y1="421.0" x2="217.6" y2="484.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="296.2" y1="421.0" x2="258.4" y2="484.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<line x1="486.0" y1="476.6" x2="272.0" y2="512.3" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
-<rect x="354.8" y="484.4" width="48.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
-<text x="379.0" y="499.4462242562929" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">writes</text>
-<line x1="272.0" y1="518.0" x2="634.0" y2="518.0" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="460.0,151.0 460.0,189.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="426.0,238.8 182.0,352.2" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="404.5,284.0 359.0,334.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="515.3,291.0 550.3,334.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="494.0,239.5 724.0,351.5" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="179.8,421.0 217.6,484.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="296.2,421.0 258.4,484.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="487.0,476.4 272.0,512.3" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="355.3" y="484.4" width="48.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="379.5" y="499.362700228833" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">writes</text>
+<polyline points="272.0,518.0 634.0,518.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
 <rect x="396.8" y="501.0" width="112.4" height="34" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="453.0" y="516.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">sync replication</text><text x="453.0" y="530.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">(auto failover)</text>
 <svg x="432" y="70" width="56" height="56" viewBox="0 0 48 48"><path fill="#242f3e" fill-rule="evenodd" d="M28.639 9.286c0-2.915 2.413-5.286 5.38-5.286s5.378 2.371 5.378 5.286-2.412 5.286-5.378 5.286-5.38-2.371-5.38-5.286m11.524 7.048a11.7 11.7 0 0 0-2.035-1.001c1.97-1.31 3.269-3.531 3.269-6.047 0-4.017-3.31-7.286-7.378-7.286-4.069 0-7.38 3.269-7.38 7.286 0 2.51 1.293 4.728 3.256 6.039a11.9 11.9 0 0 0-3.546 2.1l1.303 1.518A9.77 9.77 0 0 1 34 16.572c1.802 0 3.569.505 5.109 1.461 2.74 1.702 4.538 4.692 4.844 7.967H34v2h11a1 1 0 0 0 1-1c0-4.343-2.236-8.43-5.837-10.666M8.639 9.286C8.639 6.371 11.052 4 14.019 4s5.378 2.371 5.378 5.286-2.412 5.286-5.378 5.286-5.38-2.371-5.38-5.286M14 26H4.046C4.53 20.717 8.81 16.572 14 16.572c1.802 0 3.569.505 5.109 1.461.432.269.849.575 1.24.91l1.303-1.517a11.71 11.71 0 0 0-3.524-2.093c1.97-1.31 3.269-3.531 3.269-6.047 0-4.017-3.31-7.286-7.378-7.286-4.069 0-7.38 3.269-7.38 7.286 0 2.515 1.298 4.737 3.268 6.046C5.302 17.071 2 21.638 2 27a1 1 0 0 0 1 1h11zm.046 18c.484-5.283 4.764-9.428 9.954-9.428 1.802 0 3.569.505 5.109 1.461 2.74 1.702 4.538 4.692 4.844 7.967zm4.593-16.714c0-2.915 2.413-5.286 5.38-5.286s5.378 2.371 5.378 5.286-2.412 5.286-5.378 5.286-5.38-2.371-5.38-5.286m11.524 7.048a11.7 11.7 0 0 0-2.035-1.001c1.97-1.31 3.269-3.531 3.269-6.047 0-4.017-3.31-7.286-7.378-7.286-4.069 0-7.38 3.269-7.38 7.286 0 2.515 1.298 4.737 3.268 6.046C15.302 35.071 12 39.638 12 45a1 1 0 0 0 1 1h22a1 1 0 0 0 1-1c0-4.343-2.236-8.43-5.837-10.666"/></svg>

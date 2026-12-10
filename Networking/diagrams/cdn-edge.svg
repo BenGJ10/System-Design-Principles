@@ -7,19 +7,19 @@
 <text x="230" y="90" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E7490" text-anchor="start">CDN edge locations (PoPs)</text>
 <rect x="640" y="160" width="310" height="250" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
 <text x="650" y="178" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Origin</text>
-<line x1="112.0" y1="138.0" x2="312.0" y2="138.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="112.0,138.0 312.0,138.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <rect x="187.8" y="128.0" width="48.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="212.0" y="143.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">~10 ms</text>
-<line x1="112.0" y1="278.0" x2="312.0" y2="278.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="112.0,278.0 312.0,278.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <rect x="187.8" y="268.0" width="48.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="212.0" y="283.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">~10 ms</text>
-<line x1="112.0" y1="418.0" x2="312.0" y2="418.0" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="112.0,418.0 312.0,418.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <rect x="187.8" y="408.0" width="48.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="212.0" y="423.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">~15 ms</text>
-<line x1="380.0" y1="149.1" x2="636.0" y2="232.9" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
-<rect x="445.4" y="181.0" width="125.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
-<text x="508.0" y="196.0378619153675" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">cache MISS → fetch</text>
-<line x1="380.0" y1="407.9" x2="636.0" y2="332.1" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="380.0,149.1 637.0,233.3" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="445.9" y="181.2" width="125.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="508.5" y="196.20155902004456" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">cache MISS → fetch</text>
+<polyline points="380.0,407.9 637.0,331.8" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
 <svg x="50" y="110" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#475569"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
   <path d="M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14z" />
   <path d="M11 4h2" />
