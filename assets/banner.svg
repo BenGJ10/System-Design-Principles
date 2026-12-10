@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="0.55" stop-color="#172554"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#818CF8"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#FFFFFF" stroke-opacity="0.05"/></pattern></defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<text x="64" y="92" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#67E8F9" text-anchor="start" opacity="1" letter-spacing="3">OPEN-SOURCE STUDY GUIDE</text>
+<text x="64" y="152" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#FFFFFF" text-anchor="start" opacity="1" letter-spacing="0">System Design Principles</text>
+<rect x="64" y="172" width="120" height="5" rx="2.5" fill="url(#acc)"/>
+<text x="64" y="214" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#CBD5E1" text-anchor="start" opacity="1" letter-spacing="0">From first principles to real-world architectures.</text>
+<rect x="64" y="238" width="167" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="147.7" y="258" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">High-Level Design</text>
+<rect x="241.39999999999998" y="238" width="159" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="321.0" y="258" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">Low-Level Design</text>
+<rect x="410.59999999999997" y="238" width="143" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="481.99999999999994" y="258" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">Interview prep</text>
+<rect x="563.4" y="238" width="94" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+<text x="610.1999999999999" y="258" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">Diagrams</text>
+<path d="M800 150 L870 150" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
+<path d="M950 150 L1005 85" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
+<path d="M950 150 L1005 150" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
+<path d="M950 150 L1005 215" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
+<path d="M1075 85 L1120 130" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
+<path d="M1075 150 L1120 150" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
+<path d="M1075 215 L1120 170" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
+<path d="M1040 108 L1040 127" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6" stroke-dasharray="5 5"/>
+<circle cx="782" cy="150" r="20" fill="#22D3EE" fill-opacity="0.18" stroke="#22D3EE" stroke-width="1.6"/>
+<circle cx="782" cy="144" r="5" fill="#E2E8F0"/>
+<path d="M773 161 a9 8 0 0 1 18 0 z" fill="#E2E8F0"/>
+<rect x="870.0" y="130.0" width="80" height="40" rx="9" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-width="1.6"/><text x="910" y="155" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">LB</text>
+<rect x="1005.0" y="66.0" width="70" height="38" rx="9" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1.6"/><text x="1040" y="90" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">app</text>
+<rect x="1005.0" y="131.0" width="70" height="38" rx="9" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1.6"/><text x="1040" y="155" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">app</text>
+<rect x="1005.0" y="196.0" width="70" height="38" rx="9" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1.6"/><text x="1040" y="220" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">app</text>
+<path d="M1123 124 v52 a32 10 0 0 0 64 0 v-52" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-width="1.6"/>
+<ellipse cx="1155" cy="124" rx="32" ry="10" fill="#0F2A3F" stroke="#34D399" stroke-width="1.6"/>
+<text x="1155" y="162" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">DB</text>
+<text x="960" y="272" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="middle" opacity="1" letter-spacing="0">client → load balancer → stateless apps → data</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+<rect width="1200" height="150" rx="18" fill="#F8FAFC" stroke="#E2E8F0"/>
+<path d="M24.0 30 L196.0 30 L216.0 75.0 L196.0 120 L24.0 120 Z" fill="#4F46E5" stroke="#F8FAFC" stroke-width="3"/>
+<text x="116.0" y="58" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E0E7FF" text-anchor="middle" opacity="1" letter-spacing="1.5">STEP 1</text>
+<text x="116.0" y="82" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle" opacity="1" letter-spacing="0">Clarify</text>
+<text x="116.0" y="102" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#E0F2FE" text-anchor="middle" opacity="1" letter-spacing="0">requirements</text>
+<text x="116.0" y="142" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#64748B" text-anchor="middle" opacity="1" letter-spacing="0">~5 min</text>
+<path d="M216.0 30 L388.0 30 L408.0 75.0 L388.0 120 L216.0 120 L236.0 75.0 Z" fill="#4361EE" stroke="#F8FAFC" stroke-width="3"/>
+<text x="318.0" y="58" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E0E7FF" text-anchor="middle" opacity="1" letter-spacing="1.5">STEP 2</text>
+<text x="318.0" y="82" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle" opacity="1" letter-spacing="0">Estimate</text>
+<text x="318.0" y="102" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#E0F2FE" text-anchor="middle" opacity="1" letter-spacing="0">scale</text>
+<text x="318.0" y="142" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#64748B" text-anchor="middle" opacity="1" letter-spacing="0">~5 min</text>
+<path d="M408.0 30 L580.0 30 L600.0 75.0 L580.0 120 L408.0 120 L428.0 75.0 Z" fill="#3B76EF" stroke="#F8FAFC" stroke-width="3"/>
+<text x="510.0" y="58" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E0E7FF" text-anchor="middle" opacity="1" letter-spacing="1.5">STEP 3</text>
+<text x="510.0" y="82" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle" opacity="1" letter-spacing="0">Define</text>
+<text x="510.0" y="102" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#E0F2FE" text-anchor="middle" opacity="1" letter-spacing="0">API &amp; data model</text>
+<text x="510.0" y="142" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#64748B" text-anchor="middle" opacity="1" letter-spacing="0">~5 min</text>
+<path d="M600.0 30 L772.0 30 L792.0 75.0 L772.0 120 L600.0 120 L620.0 75.0 Z" fill="#2D8BE8" stroke="#F8FAFC" stroke-width="3"/>
+<text x="702.0" y="58" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E0E7FF" text-anchor="middle" opacity="1" letter-spacing="1.5">STEP 4</text>
+<text x="702.0" y="82" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle" opacity="1" letter-spacing="0">Draw</text>
+<text x="702.0" y="102" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#E0F2FE" text-anchor="middle" opacity="1" letter-spacing="0">high-level design</text>
+<text x="702.0" y="142" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#64748B" text-anchor="middle" opacity="1" letter-spacing="0">~10 min</text>
+<path d="M792.0 30 L964.0 30 L984.0 75.0 L964.0 120 L792.0 120 L812.0 75.0 Z" fill="#1AA0DB" stroke="#F8FAFC" stroke-width="3"/>
+<text x="894.0" y="58" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E0E7FF" text-anchor="middle" opacity="1" letter-spacing="1.5">STEP 5</text>
+<text x="894.0" y="82" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle" opacity="1" letter-spacing="0">Deep-dive</text>
+<text x="894.0" y="102" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#E0F2FE" text-anchor="middle" opacity="1" letter-spacing="0">bottlenecks &amp; failures</text>
+<text x="894.0" y="142" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#64748B" text-anchor="middle" opacity="1" letter-spacing="0">~15 min</text>
+<path d="M984.0 30 L1156.0 30 L1176.0 75.0 L1156.0 120 L984.0 120 L1004.0 75.0 Z" fill="#06B6D4" stroke="#F8FAFC" stroke-width="3"/>
+<text x="1086.0" y="58" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#E0E7FF" text-anchor="middle" opacity="1" letter-spacing="1.5">STEP 6</text>
+<text x="1086.0" y="82" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle" opacity="1" letter-spacing="0">Wrap up</text>
+<text x="1086.0" y="102" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#E0F2FE" text-anchor="middle" opacity="1" letter-spacing="0">trade-offs</text>
+<text x="1086.0" y="142" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#64748B" text-anchor="middle" opacity="1" letter-spacing="0">~5 min</text>
+</svg>
