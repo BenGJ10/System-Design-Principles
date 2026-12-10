@@ -8,11 +8,11 @@
 <rect x="520" y="75" width="450" height="340" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
 <text x="530" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Weighted: weights 3 : 1 : 1</text>
 <rect x="50" y="205" width="90" height="60" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4"/>
-<text x="95.0" y="230.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">requests</text>
-<text x="95.0" y="247.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle">1 2 3 4 5 6</text>
+<text x="95.0" y="230.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">requests</text>
+<text x="95.0" y="247.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1 2 3 4 5 6</text>
 <rect x="540" y="205" width="90" height="60" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4"/>
-<text x="585.0" y="230.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle">requests</text>
-<text x="585.0" y="247.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle">1 2 3 4 5</text>
+<text x="585.0" y="230.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">requests</text>
+<text x="585.0" y="247.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">1 2 3 4 5</text>
 <polyline points="143.0,234.2 184.0,233.6" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <polyline points="252.0,214.2 374.0,146.8" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <polyline points="252.0,233.9 374.0,237.1" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>

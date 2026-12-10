@@ -4,13 +4,13 @@
 <text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Least connections (and least response time)</text>
 <text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The LB tracks live load and sends each new request to the least busy server.</text>
 <rect x="40" y="190" width="110" height="50" rx="7" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.4"/>
-<text x="95.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle">new request</text>
+<text x="95.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">new request</text>
 <rect x="640" y="95" width="260" height="46" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
-<text x="770.0" y="122.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle">12 active  (long uploads)</text>
+<text x="770.0" y="122.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">12 active  (long uploads)</text>
 <rect x="640" y="210" width="260" height="46" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
-<text x="770.0" y="237.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">3 active  ← chosen</text>
+<text x="770.0" y="237.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">3 active  ← chosen</text>
 <rect x="640" y="325" width="260" height="46" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
-<text x="770.0" y="352.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#92400E" text-anchor="middle">9 active</text>
+<text x="770.0" y="352.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#92400E" text-anchor="middle" xml:space="preserve">9 active</text>
 <polyline points="153.0,214.3 224.0,213.4" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <polyline points="292.0,201.9 514.0,129.1" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
 <polyline points="292.0,215.3 514.0,230.7" fill="none" stroke="#EA580C" stroke-width="2.4" marker-end="url(#arrg)"/>

@@ -4,8 +4,8 @@
 <text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Removing the load balancer as a single point of failure</text>
 <text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Two LBs share one virtual IP. If the active one dies, the standby takes the IP over in seconds.</text>
 <rect x="220" y="195" width="150" height="50" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
-<text x="295.0" y="215.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle">Virtual IP</text>
-<text x="295.0" y="232.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#3730A3" text-anchor="middle">203.0.113.10</text>
+<text x="295.0" y="215.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">Virtual IP</text>
+<text x="295.0" y="232.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#3730A3" text-anchor="middle" xml:space="preserve">203.0.113.10</text>
 <polyline points="122.0,218.3 217.0,219.2" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <polyline points="356.8,192.0 464.0,143.4" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
 <rect x="367.0" y="157.7" width="86.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>

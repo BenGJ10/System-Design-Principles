@@ -276,7 +276,7 @@ class Diagram:
                     x, anchor = b["x"] + b["w"] / 2, "middle"
                 p.append(f'<text x="{x}" y="{y0 + i * lh:.1f}" font-family="{FONT if bold else fam}" '
                          f'font-size="{b["size"]}" font-weight="{"bold" if bold else "normal"}" fill="{b["color"]}" '
-                         f'text-anchor="{anchor}">{escape(line)}</text>')
+                         f'text-anchor="{anchor}" xml:space="preserve">{escape(line)}</text>')
         for e in self.edges:
             pts = self._route(e)
             dash = ' stroke-dasharray="6 4"' if e["dashed"] else ""
@@ -337,7 +337,10 @@ class Diagram:
                          f'<mxGeometry x="{r["cx"] - r["r"]}" y="{r["cy"] - r["r"]}" width="{2 * r["r"]}" '
                          f'height="{2 * r["r"]}" as="geometry"/></mxCell>')
         for bid, b in self.boxes.items():
-            lines = [html.escape(l) for l in b["text"].split("\n")]
+            raw = b["text"].split("\n")
+            if b["mono"]:
+                raw = [l.replace(" ", "\u00a0") for l in raw]
+            lines = [html.escape(l) for l in raw]
             if b["header"] and lines:
                 lines[0] = f"<b>{lines[0]}</b>"
             value = html.escape("<br>".join(lines), quote=True)

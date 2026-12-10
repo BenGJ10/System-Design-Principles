@@ -4,11 +4,11 @@
 <text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Health checks: how the LB finds broken servers</text>
 <text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Every few seconds the LB probes each server. Fail N in a row: out. Pass M in a row: back in.</text>
 <rect x="600" y="85" width="320" height="46" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
-<text x="760.0" y="112.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">HEALTHY: receives traffic</text>
+<text x="760.0" y="112.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">HEALTHY: receives traffic</text>
 <rect x="600" y="195" width="320" height="46" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
-<text x="760.0" y="222.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">HEALTHY: receives traffic</text>
+<text x="760.0" y="222.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">HEALTHY: receives traffic</text>
 <rect x="600" y="305" width="320" height="46" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
-<text x="760.0" y="332.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle">UNHEALTHY: removed until it passes again</text>
+<text x="760.0" y="332.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">UNHEALTHY: removed until it passes again</text>
 <polyline points="182.0,207.6 474.0,118.4" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
 <rect x="259.0" y="153.0" width="138.0" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="328.0" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">GET /health → 200 OK</text>

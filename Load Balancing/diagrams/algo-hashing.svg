@@ -4,12 +4,12 @@
 <text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Hash-based routing: same key, same server</text>
 <text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">hash(key) picks the server, so a given client (or cache key) always lands in the same place.</text>
 <rect x="740" y="180" width="200" height="140" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
-<text x="750" y="214.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="start">Catch</text>
-<text x="750" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start">Adding a 4th server changes</text>
-<text x="750" y="246.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start">% 3 to % 4, so most</text>
-<text x="750" y="262.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start">clients move servers.</text>
-<text x="750" y="278.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start">Consistent hashing moves</text>
-<text x="750" y="294.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start">only ~1/N of them.</text>
+<text x="750" y="214.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Catch</text>
+<text x="750" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Adding a 4th server changes</text>
+<text x="750" y="246.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">% 3 to % 4, so most</text>
+<text x="750" y="262.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">clients move servers.</text>
+<text x="750" y="278.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Consistent hashing moves</text>
+<text x="750" y="294.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">only ~1/N of them.</text>
 <polyline points="112.0,135.7 294.0,230.3" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <polyline points="112.0,248.0 294.0,248.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <polyline points="112.0,360.3 294.0,265.7" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
