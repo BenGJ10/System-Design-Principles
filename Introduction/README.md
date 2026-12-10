@@ -68,4 +68,4 @@ Tick these off in your fork (or copy them to your notes) once you can explain ea
 
 ---
 
-**Next chapter →** [Networking](../Networking/1.%20Networking%20Basics.md) · [Back to the main guide](../README.md)
+**Next chapter →** [Networking](../Networking/README.md) · [Back to the main guide](../README.md)
