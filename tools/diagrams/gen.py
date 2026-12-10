@@ -43,7 +43,6 @@ ICONS = {
     "s3": (svc("s3", "#7AA116"), "architecture-service/AmazonSimpleStorageService.svg"),
     "users": (gen("users"), "resource/Users.svg"),
     "client": (gen("client"), "resource/Client.svg"),
-    "server": (gen("traditional_server"), "resource/Server.svg"),
 }
 
 # Neutral icons: key -> (tabler glyph, tile colour)
