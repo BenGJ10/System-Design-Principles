@@ -65,7 +65,7 @@ Every lesson opens with a **TL;DR** and ends with **Test yourself** questions wi
 |:-:|---|---|:-:|
 | 1 | **[Foundations](Introduction/README.md)** | Scalability, availability, reliability, consistency, CAP/PACELC, latency, idempotency, estimation | ✅ |
 | 2 | **[Networking](Networking/1.%20Networking%20Basics.md)** | TCP/IP, DNS, CDN, REST/gRPC/GraphQL/WebSockets, proxies, API gateway | 📝 |
-| 3 | **[Load Balancing](Load%20Balancing/Load%20Balancing.md)** | L4 vs L7, algorithms, health checks, LB vs reverse proxy | 📝 |
+| 3 | **[Load Balancing](Load%20Balancing/1.%20Load%20Balancing%20Basics.md)** | L4 vs L7, algorithms, health checks, LB vs reverse proxy | 📝 |
 | 4 | **[Databases](Databases/1.%20Database%20Types.md)** | SQL vs NoSQL, replication, sharding, partitioning, (de)normalization | 📝 |
 | 5 | **[Caching](Caching/1.%20Introduction%20to%20Caching.md)** | Cache types, eviction, write strategies, invalidation | 📝 |
 | 6 | **[Messaging](Messaging%20and%20Processing/1.%20Message%20Queues.md)** | Message queues, pub/sub, event-driven architecture | 📝 |

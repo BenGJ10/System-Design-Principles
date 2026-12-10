@@ -60,4 +60,4 @@ Each `.svg` has a matching editable `.drawio` in [`diagrams/`](diagrams/). They'
 
 ---
 
-[← Chapter 1: Foundations](../Introduction/README.md) · [Back to the main guide](../README.md) · [Chapter 3: Load Balancing →](../Load%20Balancing/Load%20Balancing.md)
+[← Chapter 1: Foundations](../Introduction/README.md) · [Back to the main guide](../README.md) · [Chapter 3: Load Balancing →](../Load%20Balancing/1.%20Load%20Balancing%20Basics.md)
