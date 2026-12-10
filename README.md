@@ -11,7 +11,7 @@ Each lesson explains **why** something exists, **how** it works (with diagrams),
 | If you want to… | Go to |
 |---|---|
 | Learn system design from scratch | **[Chapter 1: Foundations](Introduction/README.md)**, then follow the chapters in order |
-| Prepare for an interview in ~2 weeks | The [fast track](#fast-track-2-weeks) below |
+| Prepare for an interview in ~2 weeks | The [study plans](#study-plans) below |
 | Revise one concept quickly | Read the **TL;DR** and **Test yourself** sections of that lesson |
 | Practise full designs | [Case studies](#case-studies-hld) |
 | Prepare for LLD / machine-coding rounds | [Low-Level Design](#low-level-design-lld) |
