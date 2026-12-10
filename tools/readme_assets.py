@@ -18,7 +18,7 @@ STATUS = {
 
 CHAPTERS = [
     ("Foundations", "Scalability · Availability · CAP", "Consistency · Estimation", "done"),
-    ("Networking", "TCP/IP · DNS · HTTP · TLS", "CDN · APIs · Proxies", "notes"),
+    ("Networking", "TCP/UDP · HTTP · TLS · DNS", "CDN · APIs · Real-time", "done"),
     ("Load Balancing", "L4 vs L7 · Algorithms", "Health checks · Failover", "notes"),
     ("Databases", "SQL vs NoSQL · Indexing", "Replication · Sharding", "notes"),
     ("Caching", "Cache-aside · Write policies", "Eviction · Invalidation", "notes"),

@@ -3,3 +3,5 @@
 .idea/
 Interview\ Questions/
 System\ Design\ Topics.pdf
+tools/node_modules/
+__pycache__/
