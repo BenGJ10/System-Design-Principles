@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A transaction: all steps happen, or none do</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Transfer ₹500 from Asha to Ravi. A crash halfway must not lose or create money.</text>
+<rect x="40" y="180" width="110" height="50" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="95.0" y="209.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">BEGIN</text>
+<rect x="200" y="170" width="200" height="70" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="300.0" y="193.6" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="10" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">UPDATE accounts</text>
+<text x="300.0" y="208.6" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="10" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">SET balance = balance − 500</text>
+<text x="300.0" y="223.6" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="10" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">WHERE id = 'Asha'</text>
+<rect x="450" y="170" width="200" height="70" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="550.0" y="193.6" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="10" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">UPDATE accounts</text>
+<text x="550.0" y="208.6" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="10" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">SET balance = balance + 500</text>
+<text x="550.0" y="223.6" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="10" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">WHERE id = 'Ravi'</text>
+<rect x="720" y="90" width="240" height="70" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="730" y="113.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">COMMIT</text>
+<text x="730" y="129.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">both changes become permanent</text>
+<text x="730" y="145.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">and visible together</text>
+<rect x="720" y="270" width="240" height="70" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="730" y="293.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">ROLLBACK (or crash)</text>
+<text x="730" y="309.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">neither change happened;</text>
+<text x="730" y="325.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">Asha still has her ₹500</text>
+<rect x="40" y="290" width="610" height="110" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="50" y="325.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">ACID</text>
+<text x="50" y="341.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Atomic: all or nothing    Consistent: rules (balance ≥ 0) always hold</text>
+<text x="50" y="357.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Isolated: concurrent transfers don't see each other's half-done work</text>
+<text x="50" y="373.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Durable: once COMMIT returns, it survives a power cut (write-ahead log)</text>
+<polyline points="153.0,205.0 197.0,205.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="403.0,205.0 447.0,205.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="653.0,176.6 717.0,158.9" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="660.8" y="157.8" width="48.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="685.0" y="172.75862068965517" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">all OK</text>
+<polyline points="653.0,240.5 729.8,267.0" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="644.8" y="243.8" width="93.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="691.4" y="258.7586206896552" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">error / crash</text>
+</svg>
