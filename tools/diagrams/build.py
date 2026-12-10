@@ -6,7 +6,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 ROOT = HERE.parent.parent
-MODULES = ["introduction", "networking"]
+MODULES = ["introduction", "networking", "load_balancing"]
 
 for name in sys.argv[1:] or MODULES:
     mod = importlib.import_module(name)
