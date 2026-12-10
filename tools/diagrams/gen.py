@@ -367,8 +367,8 @@ class Diagram:
             lines = t["text"].split("\n")
             w = max(len(l) for l in lines) * t["size"] * 0.56 + 10
             h = len(lines) * (t["size"] + 4) + 4
-            x = t["x"] - (w / 2 if t["anchor"] == "middle" else 0)
-            align = "center" if t["anchor"] == "middle" else "left"
+            x = t["x"] - {"middle": w / 2, "end": w}.get(t["anchor"], 0)
+            align = {"middle": "center", "end": "right"}.get(t["anchor"], "left")
             cells.append(f'<mxCell id="n{i}" value="{val(t["text"])}" style="text;html=1;fontSize={t["size"]};'
                          f'align={align};verticalAlign=top;fontColor={t["color"]};fontStyle={1 if t["weight"] == "bold" else 0};" '
                          f'vertex="1" parent="1"><mxGeometry x="{x:.0f}" y="{t["y"] - t["size"]}" width="{w:.0f}" '
