@@ -51,35 +51,20 @@ Case studies follow: **requirements → estimation → API → data model → hi
 
 ---
 
-## 3. Commit conventions
+## 3. Commit messages
 
-This repo uses **[Conventional Commits](https://www.conventionalcommits.org/)**:
+Keep them short, simple and uniform: **one line, in Title Case, naming what changed.** No prefixes, no description body.
 
-```
-<type>(<scope>): <summary in the imperative, lower case, no full stop>
+| ✅ Good | ❌ Avoid |
+|---|---|
+| `Database Sharding` | `docs(databases): rewrite sharding lesson` |
+| `Cache Read And Write Strategies` | `updated stuff` |
+| `Networking Chapter Index` | A multi-paragraph description |
+| `Reorder Caching Lessons` | `WIP` |
 
-<optional body: what changed and why, wrapped at ~72 chars>
-```
-
-### Types
-
-| Type | Use it for | Example |
-|---|---|---|
-| `docs` | Rewriting or expanding existing lessons | `docs(networking): rewrite DNS lesson with resolution walkthrough` |
-| `feat` | A **new** lesson, chapter or case study | `feat(networking): add HTTP and HTTPS lesson` |
-| `fix` | Factual errors, broken links, typos that change meaning | `fix(intro): correct CAP classification of MongoDB` |
-| `refactor` | Renaming or moving files and restructuring, with no content change | `refactor(databases): renumber lessons to match reading order` |
-| `style` | Formatting only (tables, whitespace, heading levels) | `style(caching): align comparison tables` |
-| `chore` | Tooling, scripts, repo config, generated assets | `chore(tools): add README asset generator` |
-
-### Scopes
-
-`readme`, `intro`, `networking`, `lb`, `databases`, `caching`, `messaging`, `distributed`, `reliability`, `patterns`, `observability`, `security`, `hld` (case studies), `lld`, `tools`, `assets`, `repo`
-
-### Tips
-- **One topic per commit.** "Rewrite DNS lesson" and "add CDN diagrams" are two commits, not one.
-- Diagrams go in the **same commit** as the lesson that uses them.
-- Mark breaking moves (renamed or relocated files that change URLs) with `!`: `refactor(networking)!: rename files to kebab-case`.
+**Tips**
+- One topic per commit, usually one lesson per commit, named after the lesson title.
+- A lesson's diagrams go in the same commit as the lesson.
 
 ---
 
