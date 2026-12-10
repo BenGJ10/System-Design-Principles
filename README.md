@@ -66,14 +66,14 @@ flowchart TB
 | # | Lesson |
 |---|---|
 | 2.1 | [Networking Basics](Networking/1.%20Networking%20Basics.md) |
-| 2.2 | [TCP/IP Model](Networking/2.%20TCP-IP%20Model.md) |
-| 2.3 | [Domain Name System (DNS)](Networking/3.%20Domain%20Name%20System.md) |
-| 2.4 | [Content Delivery Network (CDN)](Networking/4.%20Content%20Delivery%20Network.md) |
-| 2.5 | [API Communication: REST, GraphQL, gRPC, WebSockets, SOAP](Networking/5.%20API%20Communication.md) |
-| 2.6 | [Forward Proxy vs Reverse Proxy](Networking/6.%20Proxy%20and%20Reverse%20Proxy.md) |
-| 2.7 | [API Gateway](Networking/7.%20API%20Gateway.md) |
-| 2.8 | [RESTful APIs](Networking/8.%20RESTful%20APIs.md) |
-| 2.9 | [Virtualization vs Containerization](Networking/9.%20Virtualization%20vs%20Containerization.md) |
+| 2.2 | [TCP/IP Model](Networking/2.%20OSI%20and%20TCP-IP%20Model.md) |
+| 2.3 | [Domain Name System (DNS)](Networking/5.%20Domain%20Name%20System.md) |
+| 2.4 | [Content Delivery Network (CDN)](Networking/6.%20Content%20Delivery%20Network.md) |
+| 2.5 | [API Communication: REST, GraphQL, gRPC, WebSockets, SOAP](Networking/9.%20API%20Communication%20Styles.md) |
+| 2.6 | [Forward Proxy vs Reverse Proxy](Networking/7.%20Forward%20and%20Reverse%20Proxy.md) |
+| 2.7 | [API Gateway](Networking/8.%20API%20Gateway.md) |
+| 2.8 | [RESTful APIs](Networking/10.%20RESTful%20API%20Design.md) |
+| 2.9 | [Virtualization vs Containerization](Networking/12.%20Virtualization%20vs%20Containerization.md) |
 
 ### 3. Load Balancing 📝
 
