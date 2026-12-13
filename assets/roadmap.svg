@@ -1,129 +1,206 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="636" viewBox="0 0 1200 636">
-<rect width="1200" height="636" rx="18" fill="#F8FAFC" stroke="#E2E8F0"/>
-<text x="30.0" y="46" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Learning path</text>
-<circle cx="1092.0" cy="40" r="6" fill="#94A3B8"/>
-<text x="1104.0" y="45" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Planned</text>
-<circle cx="1008.0" cy="40" r="6" fill="#F59E0B"/>
-<text x="1020.0" y="45" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Notes</text>
-<circle cx="900.0" cy="40" r="6" fill="#10B981"/>
-<text x="912.0" y="45" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Revamped</text>
-<path d="M288.0 150.0 L324.0 150.0" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<path d="M582.0 150.0 L618.0 150.0" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<path d="M876.0 150.0 L912.0 150.0" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<path d="M1041.0 216 L1041.0 274" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<path d="M912.0 340.0 L876.0 340.0" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<path d="M618.0 340.0 L582.0 340.0" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<path d="M324.0 340.0 L288.0 340.0" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<path d="M159.0 406 L159.0 464" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<path d="M288.0 530.0 L324.0 530.0" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<path d="M582.0 530.0 L618.0 530.0" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<path d="M876.0 530.0 L912.0 530.0" stroke="#CBD5E1" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
-<rect x="30.0" y="84" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="30.0" y="84" width="6" height="132" rx="3" fill="#10B981"/>
-<circle cx="64.0" cy="118" r="17" fill="#10B981" fill-opacity="0.15"/>
-<text x="64.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0">1</text>
-<text x="90.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Foundations</text>
-<text x="52.0" y="158" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Scalability · Availability · CAP</text>
-<text x="52.0" y="177" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Consistency · Estimation</text>
-<rect x="52.0" y="186" width="77" height="20" rx="10" fill="#10B981" fill-opacity="0.14"/>
-<text x="90.6" y="200" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0.6">REVAMPED</text>
-<rect x="324.0" y="84" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="324.0" y="84" width="6" height="132" rx="3" fill="#10B981"/>
-<circle cx="358.0" cy="118" r="17" fill="#10B981" fill-opacity="0.15"/>
-<text x="358.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0">2</text>
-<text x="384.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Networking</text>
-<text x="346.0" y="158" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">TCP/UDP · HTTP · TLS · DNS</text>
-<text x="346.0" y="177" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">CDN · APIs · Real-time</text>
-<rect x="346.0" y="186" width="77" height="20" rx="10" fill="#10B981" fill-opacity="0.14"/>
-<text x="384.6" y="200" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0.6">REVAMPED</text>
-<rect x="618.0" y="84" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="618.0" y="84" width="6" height="132" rx="3" fill="#10B981"/>
-<circle cx="652.0" cy="118" r="17" fill="#10B981" fill-opacity="0.15"/>
-<text x="652.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0">3</text>
-<text x="678.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Load Balancing</text>
-<text x="640.0" y="158" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">L4 vs L7 · Algorithms</text>
-<text x="640.0" y="177" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Health checks · Global LB</text>
-<rect x="640.0" y="186" width="77" height="20" rx="10" fill="#10B981" fill-opacity="0.14"/>
-<text x="678.6" y="200" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0.6">REVAMPED</text>
-<rect x="912.0" y="84" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="912.0" y="84" width="6" height="132" rx="3" fill="#10B981"/>
-<circle cx="946.0" cy="118" r="17" fill="#10B981" fill-opacity="0.15"/>
-<text x="946.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0">4</text>
-<text x="972.0" y="124" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Databases</text>
-<text x="934.0" y="158" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">SQL vs NoSQL · Indexing</text>
-<text x="934.0" y="177" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Replication · Sharding</text>
-<rect x="934.0" y="186" width="77" height="20" rx="10" fill="#10B981" fill-opacity="0.14"/>
-<text x="972.6" y="200" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0.6">REVAMPED</text>
-<rect x="912.0" y="274" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="912.0" y="274" width="6" height="132" rx="3" fill="#10B981"/>
-<circle cx="946.0" cy="308" r="17" fill="#10B981" fill-opacity="0.15"/>
-<text x="946.0" y="314" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0">5</text>
-<text x="972.0" y="314" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Caching</text>
-<text x="934.0" y="348" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Cache-aside · Write policies</text>
-<text x="934.0" y="367" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Eviction · Redis</text>
-<rect x="934.0" y="376" width="77" height="20" rx="10" fill="#10B981" fill-opacity="0.14"/>
-<text x="972.6" y="390" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#10B981" text-anchor="middle" opacity="1" letter-spacing="0.6">REVAMPED</text>
-<rect x="618.0" y="274" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="618.0" y="274" width="6" height="132" rx="3" fill="#F59E0B"/>
-<circle cx="652.0" cy="308" r="17" fill="#F59E0B" fill-opacity="0.15"/>
-<text x="652.0" y="314" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F59E0B" text-anchor="middle" opacity="1" letter-spacing="0">6</text>
-<text x="678.0" y="314" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Messaging</text>
-<text x="640.0" y="348" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Queues · Pub/Sub · Kafka</text>
-<text x="640.0" y="367" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Event-driven design</text>
-<rect x="640.0" y="376" width="55" height="20" rx="10" fill="#F59E0B" fill-opacity="0.14"/>
-<text x="667.5" y="390" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#F59E0B" text-anchor="middle" opacity="1" letter-spacing="0.6">NOTES</text>
-<rect x="324.0" y="274" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="324.0" y="274" width="6" height="132" rx="3" fill="#94A3B8"/>
-<circle cx="358.0" cy="308" r="17" fill="#94A3B8" fill-opacity="0.15"/>
-<text x="358.0" y="314" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#64748B" text-anchor="middle" opacity="1" letter-spacing="0">7</text>
-<text x="384.0" y="314" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Distributed Systems</text>
-<text x="346.0" y="348" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Consensus · Quorums</text>
-<text x="346.0" y="367" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Clocks · 2PC &amp; Sagas</text>
-<rect x="346.0" y="376" width="70" height="20" rx="10" fill="#94A3B8" fill-opacity="0.14"/>
-<text x="380.9" y="390" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="middle" opacity="1" letter-spacing="0.6">PLANNED</text>
-<rect x="30.0" y="274" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="30.0" y="274" width="6" height="132" rx="3" fill="#94A3B8"/>
-<circle cx="64.0" cy="308" r="17" fill="#94A3B8" fill-opacity="0.15"/>
-<text x="64.0" y="314" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#64748B" text-anchor="middle" opacity="1" letter-spacing="0">8</text>
-<text x="90.0" y="314" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Reliability Patterns</text>
-<text x="52.0" y="348" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Rate limiting · Breakers</text>
-<text x="52.0" y="367" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Disaster recovery</text>
-<rect x="52.0" y="376" width="70" height="20" rx="10" fill="#94A3B8" fill-opacity="0.14"/>
-<text x="86.9" y="390" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="middle" opacity="1" letter-spacing="0.6">PLANNED</text>
-<rect x="30.0" y="464" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="30.0" y="464" width="6" height="132" rx="3" fill="#94A3B8"/>
-<circle cx="64.0" cy="498" r="17" fill="#94A3B8" fill-opacity="0.15"/>
-<text x="64.0" y="504" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#64748B" text-anchor="middle" opacity="1" letter-spacing="0">9</text>
-<text x="90.0" y="504" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Architecture Patterns</text>
-<text x="52.0" y="538" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">CQRS · Event sourcing</text>
-<text x="52.0" y="557" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Service mesh · Serverless</text>
-<rect x="52.0" y="566" width="70" height="20" rx="10" fill="#94A3B8" fill-opacity="0.14"/>
-<text x="86.9" y="580" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="middle" opacity="1" letter-spacing="0.6">PLANNED</text>
-<rect x="324.0" y="464" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="324.0" y="464" width="6" height="132" rx="3" fill="#94A3B8"/>
-<circle cx="358.0" cy="498" r="17" fill="#94A3B8" fill-opacity="0.15"/>
-<text x="358.0" y="504" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#64748B" text-anchor="middle" opacity="1" letter-spacing="0">10</text>
-<text x="384.0" y="504" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Observability</text>
-<text x="346.0" y="538" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Logs · Metrics · Traces</text>
-<text x="346.0" y="557" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">SLOs · Safe deploys</text>
-<rect x="346.0" y="566" width="70" height="20" rx="10" fill="#94A3B8" fill-opacity="0.14"/>
-<text x="380.9" y="580" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="middle" opacity="1" letter-spacing="0.6">PLANNED</text>
-<rect x="618.0" y="464" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="618.0" y="464" width="6" height="132" rx="3" fill="#94A3B8"/>
-<circle cx="652.0" cy="498" r="17" fill="#94A3B8" fill-opacity="0.15"/>
-<text x="652.0" y="504" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#64748B" text-anchor="middle" opacity="1" letter-spacing="0">11</text>
-<text x="678.0" y="504" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Security</text>
-<text x="640.0" y="538" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">AuthN/Z · OAuth · JWT</text>
-<text x="640.0" y="557" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">TLS · API security</text>
-<rect x="640.0" y="566" width="70" height="20" rx="10" fill="#94A3B8" fill-opacity="0.14"/>
-<text x="674.9" y="580" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#334155" text-anchor="middle" opacity="1" letter-spacing="0.6">PLANNED</text>
-<rect x="912.0" y="464" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="912.0" y="464" width="6" height="132" rx="3" fill="#F59E0B"/>
-<circle cx="946.0" cy="498" r="17" fill="#F59E0B" fill-opacity="0.15"/>
-<text x="946.0" y="504" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F59E0B" text-anchor="middle" opacity="1" letter-spacing="0">12</text>
-<text x="972.0" y="504" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0F172A" text-anchor="start" opacity="1" letter-spacing="0">Case Studies</text>
-<text x="934.0" y="538" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">URL shortener · Chat</text>
-<text x="934.0" y="557" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start" opacity="1" letter-spacing="0">Feed · YouTube · Uber</text>
-<rect x="934.0" y="566" width="55" height="20" rx="10" fill="#F59E0B" fill-opacity="0.14"/>
-<text x="961.5" y="580" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#F59E0B" text-anchor="middle" opacity="1" letter-spacing="0.6">NOTES</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 621" width="1200" height="621" role="img" aria-labelledby="t d"><title id="t">System design learning path</title><desc id="d">Twelve chapters in reading order, from foundations to case studies.</desc>
+<style>
+text{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.flow{stroke-dasharray:6 7;animation:dash 1.2s linear infinite}
+.flow-slow{stroke-dasharray:3 9;animation:dash 2.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-13}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.55}80%,100%{transform:scale(1.8);opacity:0}}
+.fade{animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.drift{animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-40px,18px)}}
+.drift2{animation:drift2 16s ease-in-out infinite alternate}
+@keyframes drift2{from{transform:translate(0,0)}to{transform:translate(36px,-14px)}}
+.sweep{animation:sweep 5.5s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-160px)}60%,100%{transform:translateX(760px)}}
+.hl{animation:hl 26.0s linear infinite}@keyframes hl{0%{stroke-opacity:0}1%{stroke-opacity:1}6%{stroke-opacity:1}10%,100%{stroke-opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#0F172A" flood-opacity=".08"/></filter>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#E2E8F0"/></pattern>
+<radialGradient id="blobA"><stop offset="0" stop-color="#DBEAFE" stop-opacity=".95"/><stop offset="1" stop-color="#DBEAFE" stop-opacity="0"/></radialGradient>
+<radialGradient id="blobB"><stop offset="0" stop-color="#EDE9FE" stop-opacity=".9"/><stop offset="1" stop-color="#EDE9FE" stop-opacity="0"/></radialGradient>
+<radialGradient id="blobC"><stop offset="0" stop-color="#DCFCE7" stop-opacity=".85"/><stop offset="1" stop-color="#DCFCE7" stop-opacity="0"/></radialGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#0891B2"/></linearGradient>
+
+</defs>
+<rect x=".75" y=".75" width="1198.5" height="619.5" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/><rect x=".75" y=".75" width="1198.5" height="619.5" rx="18" fill="url(#dots)" opacity=".55"/>
+<g class="drift"><circle cx="1050" cy="120" r="260" fill="url(#blobA)"/></g>
+<g class="drift2"><circle cx="160" cy="520" r="220" fill="url(#blobB)"/></g>
+<g class="fade"><text x="62.0" y="58.0" font-size="26" font-weight="800" fill="#0F172A" text-anchor="start" letter-spacing="-.5">The learning path</text><text x="62.0" y="84.0" font-size="13.5" font-weight="500" fill="#64748B" text-anchor="start">12 chapters, best read in order. Low-level design (OOP, SOLID, patterns) runs alongside as its own track.</text></g>
+<path id="route" d="M20 175 H1020.0 C1210.0 175 1210.0 335 1020.0 335 H180.0 C-10.0 335 -10.0 495 180.0 495 H1180" fill="none" stroke="#E2E8F0" stroke-width="10" stroke-linecap="round"/>
+<path class="flow" d="M20 175 H1020.0 C1210.0 175 1210.0 335 1020.0 335 H180.0 C-10.0 335 -10.0 495 180.0 495 H1180" fill="none" stroke="#A5B4FC" stroke-width="2.4" stroke-linecap="round"/>
+<circle r="13" fill="#6366F1" opacity=".3" filter="url(#glow)"><animateMotion dur="26.0s" repeatCount="indefinite"><mpath href="#route"/></animateMotion></circle>
+<circle r="6.5" fill="#4F46E5" stroke="#FFFFFF" stroke-width="2.5"><animateMotion dur="26.0s" repeatCount="indefinite"><mpath href="#route"/></animateMotion></circle>
+<g class="fade" style="animation-delay:0.00s">
+<g filter="url(#sh)"><rect x="62.0" y="119.0" width="236" height="112" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:0.59s" x="62.0" y="119.0" width="236" height="112" rx="16" fill="none" stroke="#4F46E5" stroke-opacity="0" stroke-width="3"/>
+<rect x="78.0" y="135.0" width="40" height="40" rx="11" fill="#4F46E5"/>
+<g transform="translate(86.0 143.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 4l-8 4l8 4l8 -4l-8 -4" />
+  <path d="M4 12l8 4l8 -4" />
+  <path d="M4 16l8 4l8 -4" /></g>
+<text x="130.0" y="150.0" font-size="10.5" font-weight="750" fill="#4F46E5" text-anchor="start" letter-spacing="1.2">CHAPTER 1</text>
+<text x="130.0" y="170.0" font-size="16" font-weight="750" fill="#0F172A" text-anchor="start">Foundations</text>
+<text x="78.0" y="199.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Scalability · Availability</text>
+<text x="78.0" y="217.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">CAP · Consistency · Estimation</text>
+</g>
+<g class="fade" style="animation-delay:0.08s">
+<g filter="url(#sh)"><rect x="342.0" y="119.0" width="236" height="112" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:2.61s" x="342.0" y="119.0" width="236" height="112" rx="16" fill="none" stroke="#0284C7" stroke-opacity="0" stroke-width="3"/>
+<rect x="358.0" y="135.0" width="40" height="40" rx="11" fill="#0284C7"/>
+<g transform="translate(366.0 143.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M3.6 9h16.8" />
+  <path d="M3.6 15h16.8" />
+  <path d="M11.5 3a17 17 0 0 0 0 18" />
+  <path d="M12.5 3a17 17 0 0 1 0 18" /></g>
+<text x="410.0" y="150.0" font-size="10.5" font-weight="750" fill="#0284C7" text-anchor="start" letter-spacing="1.2">CHAPTER 2</text>
+<text x="410.0" y="170.0" font-size="16" font-weight="750" fill="#0F172A" text-anchor="start">Networking</text>
+<text x="358.0" y="199.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">TCP/UDP · HTTP · TLS · DNS</text>
+<text x="358.0" y="217.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">CDN · APIs · Real-time</text>
+</g>
+<g class="fade" style="animation-delay:0.16s">
+<g filter="url(#sh)"><rect x="622.0" y="119.0" width="236" height="112" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:4.68s" x="622.0" y="119.0" width="236" height="112" rx="16" fill="none" stroke="#7C3AED" stroke-opacity="0" stroke-width="3"/>
+<rect x="638.0" y="135.0" width="40" height="40" rx="11" fill="#7C3AED"/>
+<g transform="translate(646.0 143.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M21 17h-5.397a5 5 0 0 1 -4.096 -2.133l-.514 -.734a5 5 0 0 0 -4.096 -2.133h-3.897" />
+  <path d="M21 7h-5.395a5 5 0 0 0 -4.098 2.135l-.51 .73a5 5 0 0 1 -4.097 2.135h-3.9" />
+  <path d="M18 10l3 -3l-3 -3" />
+  <path d="M18 20l3 -3l-3 -3" /></g>
+<text x="690.0" y="150.0" font-size="10.5" font-weight="750" fill="#7C3AED" text-anchor="start" letter-spacing="1.2">CHAPTER 3</text>
+<text x="690.0" y="170.0" font-size="16" font-weight="750" fill="#0F172A" text-anchor="start">Load Balancing</text>
+<text x="638.0" y="199.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">L4 vs L7 · Algorithms</text>
+<text x="638.0" y="217.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Health checks · Global LB</text>
+</g>
+<g class="fade" style="animation-delay:0.24s">
+<g filter="url(#sh)"><rect x="902.0" y="119.0" width="236" height="112" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:6.71s" x="902.0" y="119.0" width="236" height="112" rx="16" fill="none" stroke="#C026D3" stroke-opacity="0" stroke-width="3"/>
+<rect x="918.0" y="135.0" width="40" height="40" rx="11" fill="#C026D3"/>
+<g transform="translate(926.0 143.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g>
+<text x="970.0" y="150.0" font-size="10.5" font-weight="750" fill="#C026D3" text-anchor="start" letter-spacing="1.2">CHAPTER 4</text>
+<text x="970.0" y="170.0" font-size="16" font-weight="750" fill="#0F172A" text-anchor="start">Databases</text>
+<text x="918.0" y="199.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">SQL vs NoSQL · Indexing</text>
+<text x="918.0" y="217.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Replication · Sharding</text>
+</g>
+<g class="fade" style="animation-delay:0.32s">
+<g filter="url(#sh)"><rect x="902.0" y="279.0" width="236" height="112" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:9.33s" x="902.0" y="279.0" width="236" height="112" rx="16" fill="none" stroke="#DC2626" stroke-opacity="0" stroke-width="3"/>
+<rect x="918.0" y="295.0" width="40" height="40" rx="11" fill="#DC2626"/>
+<g transform="translate(926.0 303.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" /></g>
+<text x="970.0" y="310.0" font-size="10.5" font-weight="750" fill="#DC2626" text-anchor="start" letter-spacing="1.2">CHAPTER 5</text>
+<text x="970.0" y="330.0" font-size="16" font-weight="750" fill="#0F172A" text-anchor="start">Caching</text>
+<text x="918.0" y="359.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Cache-aside · Eviction</text>
+<text x="918.0" y="377.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Invalidation · Redis</text>
+</g>
+<g class="fade" style="animation-delay:0.40s">
+<g filter="url(#sh)"><rect x="622.0" y="279.0" width="236" height="112" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:11.39s" x="622.0" y="279.0" width="236" height="112" rx="16" fill="none" stroke="#DB2777" stroke-opacity="0" stroke-width="3"/>
+<rect x="638.0" y="295.0" width="40" height="40" rx="11" fill="#DB2777"/>
+<g transform="translate(646.0 303.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 18h-7a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v7.5" />
+  <path d="M3 6l9 6l9 -6" />
+  <path d="M15 18h6" />
+  <path d="M18 15l3 3l-3 3" /></g>
+<text x="690.0" y="310.0" font-size="10.5" font-weight="750" fill="#DB2777" text-anchor="start" letter-spacing="1.2">CHAPTER 6</text>
+<text x="690.0" y="330.0" font-size="16" font-weight="750" fill="#0F172A" text-anchor="start">Messaging</text>
+<text x="638.0" y="359.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Queues · Pub/Sub · Kafka</text>
+<text x="638.0" y="377.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Outbox · Sagas · Streams</text>
+</g>
+<g class="fade" style="animation-delay:0.48s">
+<g filter="url(#sh)"><rect x="342.0" y="279.0" width="236" height="112" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:13.41s" x="342.0" y="279.0" width="236" height="112" rx="16" fill="none" stroke="#EA580C" stroke-opacity="0" stroke-width="3"/>
+<rect x="358.0" y="295.0" width="40" height="40" rx="11" fill="#EA580C"/>
+<g transform="translate(366.0 303.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M10 19a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M18 5a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M10 5a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M6 12a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M18 19a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M14 12a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M22 12a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M6 12h4" />
+  <path d="M14 12h4" />
+  <path d="M15 7l-2 3" />
+  <path d="M9 7l2 3" />
+  <path d="M11 14l-2 3" />
+  <path d="M13 14l2 3" /></g>
+<text x="410.0" y="310.0" font-size="10.5" font-weight="750" fill="#EA580C" text-anchor="start" letter-spacing="1.2">CHAPTER 7</text>
+<text x="410.0" y="330.0" font-size="16" font-weight="750" fill="#0F172A" text-anchor="start">Distributed Systems</text>
+<text x="358.0" y="359.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Consensus · Quorums</text>
+<text x="358.0" y="377.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Clocks · Leader election</text>
+</g>
+<g class="fade" style="animation-delay:0.56s">
+<g filter="url(#sh)"><rect x="62.0" y="279.0" width="236" height="112" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:15.47s" x="62.0" y="279.0" width="236" height="112" rx="16" fill="none" stroke="#D97706" stroke-opacity="0" stroke-width="3"/>
+<rect x="78.0" y="295.0" width="40" height="40" rx="11" fill="#D97706"/>
+<g transform="translate(86.0 303.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+  <path d="M15 19l2 2l4 -4" /></g>
+<text x="130.0" y="310.0" font-size="10.5" font-weight="750" fill="#D97706" text-anchor="start" letter-spacing="1.2">CHAPTER 8</text>
+<text x="130.0" y="330.0" font-size="16" font-weight="750" fill="#0F172A" text-anchor="start">Reliability Patterns</text>
+<text x="78.0" y="359.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Rate limiting · Breakers</text>
+<text x="78.0" y="377.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Retries · Disaster recovery</text>
+</g>
+<g class="fade" style="animation-delay:0.64s">
+<g filter="url(#sh)"><rect x="62.0" y="439.0" width="236" height="112" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:18.09s" x="62.0" y="439.0" width="236" height="112" rx="16" fill="none" stroke="#65A30D" stroke-opacity="0" stroke-width="3"/>
+<rect x="78.0" y="455.0" width="40" height="40" rx="11" fill="#65A30D"/>
+<g transform="translate(86.0 463.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12l3 3l3 -3l-3 -3z" />
+  <path d="M15 12l3 3l3 -3l-3 -3z" />
+  <path d="M9 6l3 3l3 -3l-3 -3z" />
+  <path d="M9 18l3 3l3 -3l-3 -3z" /></g>
+<text x="130.0" y="470.0" font-size="10.5" font-weight="750" fill="#65A30D" text-anchor="start" letter-spacing="1.2">CHAPTER 9</text>
+<text x="130.0" y="490.0" font-size="16" font-weight="750" fill="#0F172A" text-anchor="start">Architecture Patterns</text>
+<text x="78.0" y="519.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">CQRS · Event sourcing</text>
+<text x="78.0" y="537.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Service mesh · Serverless</text>
+</g>
+<g class="fade" style="animation-delay:0.72s">
+<g filter="url(#sh)"><rect x="342.0" y="439.0" width="236" height="112" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:20.12s" x="342.0" y="439.0" width="236" height="112" rx="16" fill="none" stroke="#16A34A" stroke-opacity="0" stroke-width="3"/>
+<rect x="358.0" y="455.0" width="40" height="40" rx="11" fill="#16A34A"/>
+<g transform="translate(366.0 463.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12h4l3 8l4 -16l3 8h4" /></g>
+<text x="410.0" y="470.0" font-size="10.5" font-weight="750" fill="#16A34A" text-anchor="start" letter-spacing="1.2">CHAPTER 10</text>
+<text x="410.0" y="490.0" font-size="16" font-weight="750" fill="#0F172A" text-anchor="start">Observability</text>
+<text x="358.0" y="519.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">Logs · Metrics · Traces</text>
+<text x="358.0" y="537.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">SLOs · Safe deploys</text>
+</g>
+<g class="fade" style="animation-delay:0.80s">
+<g filter="url(#sh)"><rect x="622.0" y="439.0" width="236" height="112" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:22.19s" x="622.0" y="439.0" width="236" height="112" rx="16" fill="none" stroke="#0D9488" stroke-opacity="0" stroke-width="3"/>
+<rect x="638.0" y="455.0" width="40" height="40" rx="11" fill="#0D9488"/>
+<g transform="translate(646.0 463.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6z" />
+  <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" />
+  <path d="M8 11v-4a4 4 0 1 1 8 0v4" /></g>
+<text x="690.0" y="470.0" font-size="10.5" font-weight="750" fill="#0D9488" text-anchor="start" letter-spacing="1.2">CHAPTER 11</text>
+<text x="690.0" y="490.0" font-size="16" font-weight="750" fill="#0F172A" text-anchor="start">Security</text>
+<text x="638.0" y="519.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">AuthN/Z · OAuth · JWT</text>
+<text x="638.0" y="537.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">TLS · API security</text>
+</g>
+<g class="fade" style="animation-delay:0.88s">
+<g filter="url(#sh)"><rect x="902.0" y="439.0" width="236" height="112" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/></g>
+<rect class="hl" style="animation-delay:24.21s" x="902.0" y="439.0" width="236" height="112" rx="16" fill="none" stroke="#0891B2" stroke-opacity="0" stroke-width="3"/>
+<rect x="918.0" y="455.0" width="40" height="40" rx="11" fill="#0891B2"/>
+<g transform="translate(926.0 463.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 7m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z" />
+  <path d="M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2" />
+  <path d="M12 12l0 .01" />
+  <path d="M3 13a20 20 0 0 0 18 0" /></g>
+<text x="970.0" y="470.0" font-size="10.5" font-weight="750" fill="#0891B2" text-anchor="start" letter-spacing="1.2">CHAPTER 12</text>
+<text x="970.0" y="490.0" font-size="16" font-weight="750" fill="#0F172A" text-anchor="start">Case Studies</text>
+<text x="918.0" y="519.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">URL shortener · Chat · Feed</text>
+<text x="918.0" y="537.0" font-size="12" font-weight="500" fill="#475569" text-anchor="start">YouTube · Uber · Payments</text>
+</g>
 </svg>

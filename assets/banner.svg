@@ -1,36 +1,130 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="0.55" stop-color="#172554"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#818CF8"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#FFFFFF" stroke-opacity="0.05"/></pattern></defs>
-<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
-<rect width="1200" height="300" rx="18" fill="url(#grid)"/>
-<text x="64" y="92" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#67E8F9" text-anchor="start" opacity="1" letter-spacing="3">OPEN-SOURCE STUDY GUIDE</text>
-<text x="64" y="152" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#FFFFFF" text-anchor="start" opacity="1" letter-spacing="0">System Design Principles</text>
-<rect x="64" y="172" width="120" height="5" rx="2.5" fill="url(#acc)"/>
-<text x="64" y="214" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#CBD5E1" text-anchor="start" opacity="1" letter-spacing="0">From first principles to real-world architectures.</text>
-<rect x="64" y="238" width="167" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
-<text x="147.7" y="258" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">High-Level Design</text>
-<rect x="241.39999999999998" y="238" width="159" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
-<text x="321.0" y="258" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">Low-Level Design</text>
-<rect x="410.59999999999997" y="238" width="143" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
-<text x="481.99999999999994" y="258" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">Interview prep</text>
-<rect x="563.4" y="238" width="94" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
-<text x="610.1999999999999" y="258" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">Diagrams</text>
-<path d="M800 150 L870 150" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
-<path d="M950 150 L1005 85" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
-<path d="M950 150 L1005 150" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
-<path d="M950 150 L1005 215" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
-<path d="M1075 85 L1120 130" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
-<path d="M1075 150 L1120 150" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
-<path d="M1075 215 L1120 170" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6"/>
-<path d="M1040 108 L1040 127" stroke="#93C5FD" stroke-opacity="0.65" stroke-width="1.6" stroke-dasharray="5 5"/>
-<circle cx="782" cy="150" r="20" fill="#22D3EE" fill-opacity="0.18" stroke="#22D3EE" stroke-width="1.6"/>
-<circle cx="782" cy="144" r="5" fill="#E2E8F0"/>
-<path d="M773 161 a9 8 0 0 1 18 0 z" fill="#E2E8F0"/>
-<rect x="870.0" y="130.0" width="80" height="40" rx="9" fill="#A78BFA" fill-opacity="0.16" stroke="#A78BFA" stroke-width="1.6"/><text x="910" y="155" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">LB</text>
-<rect x="1005.0" y="66.0" width="70" height="38" rx="9" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1.6"/><text x="1040" y="90" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">app</text>
-<rect x="1005.0" y="131.0" width="70" height="38" rx="9" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1.6"/><text x="1040" y="155" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">app</text>
-<rect x="1005.0" y="196.0" width="70" height="38" rx="9" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1.6"/><text x="1040" y="220" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">app</text>
-<path d="M1123 124 v52 a32 10 0 0 0 64 0 v-52" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-width="1.6"/>
-<ellipse cx="1155" cy="124" rx="32" ry="10" fill="#0F2A3F" stroke="#34D399" stroke-width="1.6"/>
-<text x="1155" y="162" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0" text-anchor="middle" opacity="1" letter-spacing="0">DB</text>
-<text x="960" y="272" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="middle" opacity="1" letter-spacing="0">client → load balancer → stateless apps → data</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="t d"><title id="t">System Design Principles</title><desc id="d">A study guide from first principles to real-world architectures: high-level design, low-level design and interview prep.</desc>
+<style>
+text{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.flow{stroke-dasharray:6 7;animation:dash 1.2s linear infinite}
+.flow-slow{stroke-dasharray:3 9;animation:dash 2.4s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-13}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.55}80%,100%{transform:scale(1.8);opacity:0}}
+.fade{animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.drift{animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-40px,18px)}}
+.drift2{animation:drift2 16s ease-in-out infinite alternate}
+@keyframes drift2{from{transform:translate(0,0)}to{transform:translate(36px,-14px)}}
+.sweep{animation:sweep 5.5s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-160px)}60%,100%{transform:translateX(760px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="2.2" flood-color="#0F172A" flood-opacity=".08"/></filter>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#E2E8F0"/></pattern>
+<radialGradient id="blobA"><stop offset="0" stop-color="#DBEAFE" stop-opacity=".95"/><stop offset="1" stop-color="#DBEAFE" stop-opacity="0"/></radialGradient>
+<radialGradient id="blobB"><stop offset="0" stop-color="#EDE9FE" stop-opacity=".9"/><stop offset="1" stop-color="#EDE9FE" stop-opacity="0"/></radialGradient>
+<radialGradient id="blobC"><stop offset="0" stop-color="#DCFCE7" stop-opacity=".85"/><stop offset="1" stop-color="#DCFCE7" stop-opacity="0"/></radialGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#0891B2"/></linearGradient>
+<clipPath id="wm"><rect x="56" y="96" width="640" height="70"/></clipPath>
+</defs>
+<rect x=".75" y=".75" width="1198.5" height="338.5" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/><rect x=".75" y=".75" width="1198.5" height="338.5" rx="18" fill="url(#dots)" opacity=".55"/>
+<g class="drift"><circle cx="1000" cy="80" r="240" fill="url(#blobA)"/></g>
+<g class="drift2"><circle cx="760" cy="310" r="170" fill="url(#blobB)"/></g>
+<g class="drift"><circle cx="1150" cy="320" r="130" fill="url(#blobC)"/></g>
+<g class="fade">
+<rect x="56" y="106" width="60" height="60" rx="15" fill="url(#brand)"/>
+<g transform="translate(68.0 118.0) scale(1.5000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M10 19a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M18 5a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M10 5a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M6 12a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M18 19a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M14 12a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M22 12a2 2 0 1 0 -4 0a2 2 0 0 0 4 0z" />
+  <path d="M6 12h4" />
+  <path d="M14 12h4" />
+  <path d="M15 7l-2 3" />
+  <path d="M9 7l2 3" />
+  <path d="M11 14l-2 3" />
+  <path d="M13 14l2 3" /></g>
+<text x="132" y="151" font-size="44" font-weight="800" fill="#0F172A" letter-spacing="-1">System Design <tspan fill="#4F46E5">Principles</tspan></text>
+<g clip-path="url(#wm)"><rect class="sweep" x="0" y="96" width="110" height="70" fill="url(#shine)"/></g>
+<text x="58.0" y="200.0" font-size="21" font-weight="600" fill="#334155" text-anchor="start">From first principles to real-world architectures</text>
+<text x="58.0" y="228.0" font-size="13.5" font-weight="500" fill="#64748B" text-anchor="start">A structured study guide for high-level design, low-level design and system design interviews.</text>
+<rect x="58.0" y="252.0" width="106.6" height="28" rx="14" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.2"/><circle cx="71.0" cy="266.0" r="3.5" fill="#4F46E5"/><text x="80.0" y="270.5" font-size="12" font-weight="650" fill="#4F46E5" text-anchor="start">Foundations</text>
+<rect x="172.6" y="252.0" width="99.6" height="28" rx="14" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1.2"/><circle cx="185.6" cy="266.0" r="3.5" fill="#0284C7"/><text x="194.6" y="270.5" font-size="12" font-weight="650" fill="#0284C7" text-anchor="start">Networking</text>
+<rect x="280.2" y="252.0" width="92.6" height="28" rx="14" fill="#FDF4FF" stroke="#F5D0FE" stroke-width="1.2"/><circle cx="293.2" cy="266.0" r="3.5" fill="#C026D3"/><text x="302.2" y="270.5" font-size="12" font-weight="650" fill="#C026D3" text-anchor="start">Databases</text>
+<rect x="380.8" y="252.0" width="78.7" height="28" rx="14" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.2"/><circle cx="393.8" cy="266.0" r="3.5" fill="#DC2626"/><text x="402.8" y="270.5" font-size="12" font-weight="650" fill="#DC2626" text-anchor="start">Caching</text>
+<rect x="467.5" y="252.0" width="92.6" height="28" rx="14" fill="#FDF2F8" stroke="#FBCFE8" stroke-width="1.2"/><circle cx="480.5" cy="266.0" r="3.5" fill="#DB2777"/><text x="489.5" y="270.5" font-size="12" font-weight="650" fill="#DB2777" text-anchor="start">Messaging</text>
+<rect x="568.2" y="252.0" width="113.5" height="28" rx="14" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.2"/><circle cx="581.2" cy="266.0" r="3.5" fill="#16A34A"/><text x="590.2" y="270.5" font-size="12" font-weight="650" fill="#16A34A" text-anchor="start">Case studies</text>
+</g>
+<g class="fade" style="animation-delay:.25s">
+<path d="M745 170 L860 170" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M745 170 L860 170" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M860 170 L985 95" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M860 170 L985 95" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M860 170 L985 170" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M860 170 L985 170" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M860 170 L985 245" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M860 170 L985 245" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M985 95 L1110 110" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M985 95 L1110 110" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M985 170 L1110 110" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M985 170 L1110 110" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M985 170 L1110 230" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M985 170 L1110 230" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<path d="M985 245 L1110 230" stroke="#CBD5E1" stroke-width="1.6" fill="none"/>
+<path class="flow-slow" d="M985 245 L1110 230" stroke="#94A3B8" stroke-width="1.6" fill="none"/>
+<circle class="pulse" cx="860" cy="170" r="24" fill="none" stroke="#7C3AED" stroke-width="2"/>
+<g filter="url(#sh)"><rect x="723" y="148" width="44" height="44" rx="11" fill="#475569"/></g>
+<g transform="translate(733.0 158.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M9 7m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+  <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" /></g>
+<text x="745.0" y="207.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Users</text>
+<g filter="url(#sh)"><rect x="838" y="148" width="44" height="44" rx="11" fill="#7C3AED"/></g>
+<g transform="translate(848.0 158.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M21 17h-5.397a5 5 0 0 1 -4.096 -2.133l-.514 -.734a5 5 0 0 0 -4.096 -2.133h-3.897" />
+  <path d="M21 7h-5.395a5 5 0 0 0 -4.098 2.135l-.51 .73a5 5 0 0 1 -4.097 2.135h-3.9" />
+  <path d="M18 10l3 -3l-3 -3" />
+  <path d="M18 20l3 -3l-3 -3" /></g>
+<text x="860.0" y="207.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Load balancer</text>
+<g filter="url(#sh)"><rect x="963" y="73" width="44" height="44" rx="11" fill="#EA580C"/></g>
+<g transform="translate(973.0 83.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M3 12m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M7 8l0 .01" />
+  <path d="M7 16l0 .01" /></g>
+<text x="985.0" y="132.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Service</text>
+<g filter="url(#sh)"><rect x="963" y="148" width="44" height="44" rx="11" fill="#EA580C"/></g>
+<g transform="translate(973.0 158.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M3 12m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M7 8l0 .01" />
+  <path d="M7 16l0 .01" /></g>
+<text x="985.0" y="207.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Service</text>
+<g filter="url(#sh)"><rect x="963" y="223" width="44" height="44" rx="11" fill="#EA580C"/></g>
+<g transform="translate(973.0 233.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M3 12m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M7 8l0 .01" />
+  <path d="M7 16l0 .01" /></g>
+<text x="985.0" y="282.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Service</text>
+<g filter="url(#sh)"><rect x="1088" y="88" width="44" height="44" rx="11" fill="#DC2626"/></g>
+<g transform="translate(1098.0 98.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" /></g>
+<text x="1110.0" y="147.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Cache</text>
+<g filter="url(#sh)"><rect x="1088" y="208" width="44" height="44" rx="11" fill="#C026D3"/></g>
+<g transform="translate(1098.0 218.0) scale(1.0000)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g>
+<text x="1110.0" y="267.0" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Database</text>
+<circle r="4.5" fill="#4F46E5" opacity="0"><animateMotion dur="3.2s" begin="0.0s" repeatCount="indefinite" path="M745 170 L860 170 L985 95 L1110 110"/><animate attributeName="opacity" dur="3.2s" begin="0.0s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.06;0.9;1"/></circle>
+<circle r="4.5" fill="#0891B2" opacity="0"><animateMotion dur="3.2s" begin="0.8s" repeatCount="indefinite" path="M745 170 L860 170 L985 170 L1110 230"/><animate attributeName="opacity" dur="3.2s" begin="0.8s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.06;0.9;1"/></circle>
+<circle r="4.5" fill="#16A34A" opacity="0"><animateMotion dur="3.2s" begin="1.6s" repeatCount="indefinite" path="M745 170 L860 170 L985 245 L1110 230"/><animate attributeName="opacity" dur="3.2s" begin="1.6s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.06;0.9;1"/></circle>
+<circle r="4.5" fill="#DB2777" opacity="0"><animateMotion dur="3.2s" begin="2.4000000000000004s" repeatCount="indefinite" path="M745 170 L860 170 L985 170 L1110 110"/><animate attributeName="opacity" dur="3.2s" begin="2.4000000000000004s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.06;0.9;1"/></circle>
+</g>
 </svg>
