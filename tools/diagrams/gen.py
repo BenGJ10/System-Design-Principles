@@ -41,6 +41,10 @@ ICONS = {
     "dynamodb": (svc("dynamodb", "#C925D1"), "architecture-service/AmazonDynamoDB.svg"),
     "elasticache": (svc("elasticache", "#C925D1"), "architecture-service/AmazonElastiCache.svg"),
     "s3": (svc("s3", "#7AA116"), "architecture-service/AmazonSimpleStorageService.svg"),
+    "sns": (svc("sns", "#E7157B"), "architecture-service/AmazonSimpleNotificationService.svg"),
+    "eventbridge": (svc("eventbridge", "#E7157B"), "architecture-service/AmazonEventBridge.svg"),
+    "stepfunctions": (svc("step_functions", "#E7157B"), "architecture-service/AWSStepFunctions.svg"),
+    "kinesis": (svc("kinesis_data_streams", "#8C4FFF"), "architecture-service/AmazonKinesisDataStreams.svg"),
     "users": (gen("users"), "resource/Users.svg"),
     "client": (gen("client"), "resource/Client.svg"),
 }
@@ -92,6 +96,19 @@ TILES = {
     "clock": ("clock", "#475569"),
     "analytics": ("chart-line", "#0891B2"),
     "trash": ("trash", "#DC2626"),
+    "topic": ("speakerphone", "#DB2777"),
+    "broker": ("stack-3", "#DB2777"),
+    "dlq": ("inbox-off", "#DC2626"),
+    "alert": ("alert-triangle", "#D97706"),
+    "calendar": ("calendar-time", "#475569"),
+    "email": ("mail-forward", "#16A34A"),
+    "payment": ("credit-card", "#0F766E"),
+    "inventory": ("packages", "#B45309"),
+    "shipping": ("truck", "#B45309"),
+    "orders": ("receipt", "#EA580C"),
+    "stream": ("timeline-event", "#7C3AED"),
+    "processor": ("filter-cog", "#0F766E"),
+    "undo": ("arrow-back-up", "#DC2626"),
 }
 
 
