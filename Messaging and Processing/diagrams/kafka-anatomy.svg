@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="599" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Kafka: topics, partitions, offsets and consumer groups</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">A topic is split into partitions: append-only logs. Each consumer group reads every message, tracking its own offsets.</text>
+<rect x="190" y="70" width="480" height="440" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="200" y="88" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Topic "clicks": 3 partitions spread over brokers</text>
+<rect x="700" y="70" width="270" height="270" rx="6" fill="#F7F3FF" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="710" y="88" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6D28D9" text-anchor="start">Consumer group A (billing)</text>
+<rect x="700" y="360" width="270" height="150" rx="6" fill="#F0FBFD" stroke="#0891B2" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="710" y="378" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E7490" text-anchor="start">Consumer group B (analytics)</text>
+<rect x="205" y="110" width="70" height="80" rx="7" fill="#F5F3FF" stroke="#A78BFA" stroke-width="1.4"/>
+<text x="240.0" y="146.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Partition 0</text>
+<text x="240.0" y="161.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">(broker 1)</text>
+<rect x="285" y="128" width="52" height="44" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="311.0" y="154.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="345" y="128" width="52" height="44" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="371.0" y="154.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="405" y="128" width="52" height="44" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="431.0" y="154.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="465" y="128" width="52" height="44" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="491.0" y="154.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="525" y="128" width="52" height="44" rx="7" fill="#FDF2F8" stroke="#F9A8D4" stroke-width="1.4"/>
+<text x="551.0" y="154.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="585" y="128" width="52" height="44" rx="7" fill="#FDF2F8" stroke="#F9A8D4" stroke-width="1.4"/>
+<text x="611.0" y="154.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="205" y="245" width="70" height="80" rx="7" fill="#F5F3FF" stroke="#A78BFA" stroke-width="1.4"/>
+<text x="240.0" y="281.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Partition 1</text>
+<text x="240.0" y="296.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">(broker 2)</text>
+<rect x="285" y="263" width="52" height="44" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="311.0" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="345" y="263" width="52" height="44" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="371.0" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="405" y="263" width="52" height="44" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="431.0" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="465" y="263" width="52" height="44" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="491.0" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="525" y="263" width="52" height="44" rx="7" fill="#FDF2F8" stroke="#F9A8D4" stroke-width="1.4"/>
+<text x="551.0" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="585" y="263" width="52" height="44" rx="7" fill="#FDF2F8" stroke="#F9A8D4" stroke-width="1.4"/>
+<text x="611.0" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="205" y="380" width="70" height="80" rx="7" fill="#F5F3FF" stroke="#A78BFA" stroke-width="1.4"/>
+<text x="240.0" y="416.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Partition 2</text>
+<text x="240.0" y="431.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#5B21B6" text-anchor="middle" xml:space="preserve">(broker 3)</text>
+<rect x="285" y="398" width="52" height="44" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="311.0" y="424.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="345" y="398" width="52" height="44" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="371.0" y="424.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="405" y="398" width="52" height="44" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="431.0" y="424.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="465" y="398" width="52" height="44" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="491.0" y="424.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="525" y="398" width="52" height="44" rx="7" fill="#FDF2F8" stroke="#F9A8D4" stroke-width="1.4"/>
+<text x="551.0" y="424.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="585" y="398" width="52" height="44" rx="7" fill="#FDF2F8" stroke="#F9A8D4" stroke-width="1.4"/>
+<text x="611.0" y="424.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="720" y="230" width="230" height="90" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="730" y="255.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">In a group, each partition</text>
+<text x="730" y="271.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">is read by ONE consumer.</text>
+<text x="730" y="287.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Max useful consumers</text>
+<text x="730" y="303.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">= number of partitions.</text>
+<polyline points="102.0,236.7 202.0,173.9" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="102.0,263.3 202.0,279.0" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="103.7,291.6 202.0,384.2" fill="none" stroke="#94A3B8" stroke-width="1.6" marker-end="url(#arrg)"/>
+<svg x="40" y="230" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#EA580C"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M15 20h-9a3 3 0 0 1 -3 -3v-2a3 3 0 0 1 3 -3h12" />
+  <path d="M7 8v.01" />
+  <path d="M7 16v.01" />
+  <path d="M20 15l-2 3h3l-2 3" /></g></svg>
+<text x="68.0" y="302" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Producers</text>
+<svg x="720" y="130" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#EA580C"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M12 20h-6a3 3 0 0 1 -3 -3v-2a3 3 0 0 1 3 -3h10.5" />
+  <path d="M18 18m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M18 14.5v1.5" />
+  <path d="M18 20v1.5" />
+  <path d="M21.032 16.25l-1.299 .75" />
+  <path d="M16.27 19l-1.3 .75" />
+  <path d="M14.97 16.25l1.3 .75" />
+  <path d="M19.733 19l1.3 .75" />
+  <path d="M7 8v.01" />
+  <path d="M7 16v.01" /></g></svg>
+<text x="742.0" y="190" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">A1</text><text x="742.0" y="205" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">P0</text>
+<svg x="802" y="130" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#EA580C"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M12 20h-6a3 3 0 0 1 -3 -3v-2a3 3 0 0 1 3 -3h10.5" />
+  <path d="M18 18m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M18 14.5v1.5" />
+  <path d="M18 20v1.5" />
+  <path d="M21.032 16.25l-1.299 .75" />
+  <path d="M16.27 19l-1.3 .75" />
+  <path d="M14.97 16.25l1.3 .75" />
+  <path d="M19.733 19l1.3 .75" />
+  <path d="M7 8v.01" />
+  <path d="M7 16v.01" /></g></svg>
+<text x="824.0" y="190" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">A2</text><text x="824.0" y="205" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">P1</text>
+<svg x="884" y="130" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#EA580C"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M12 20h-6a3 3 0 0 1 -3 -3v-2a3 3 0 0 1 3 -3h10.5" />
+  <path d="M18 18m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M18 14.5v1.5" />
+  <path d="M18 20v1.5" />
+  <path d="M21.032 16.25l-1.299 .75" />
+  <path d="M16.27 19l-1.3 .75" />
+  <path d="M14.97 16.25l1.3 .75" />
+  <path d="M19.733 19l1.3 .75" />
+  <path d="M7 8v.01" />
+  <path d="M7 16v.01" /></g></svg>
+<text x="906.0" y="190" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">A3</text><text x="906.0" y="205" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">P2</text>
+<svg x="810" y="395" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#EA580C"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M12 20h-6a3 3 0 0 1 -3 -3v-2a3 3 0 0 1 3 -3h10.5" />
+  <path d="M18 18m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M18 14.5v1.5" />
+  <path d="M18 20v1.5" />
+  <path d="M21.032 16.25l-1.299 .75" />
+  <path d="M16.27 19l-1.3 .75" />
+  <path d="M14.97 16.25l1.3 .75" />
+  <path d="M19.733 19l1.3 .75" />
+  <path d="M7 8v.01" />
+  <path d="M7 16v.01" /></g></svg>
+<text x="832.0" y="455" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">B1: all 3 partitions</text>
+<text x="491" y="190" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0891B2" text-anchor="middle">↑ group A at offset 4</text>
+<text x="491" y="325" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0891B2" text-anchor="middle">↑ group A at offset 4</text>
+<text x="491" y="460" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0891B2" text-anchor="middle">↑ group A at offset 4</text>
+<text x="430" y="495" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="middle">offsets: 0 1 2 3 … new messages are appended on the right →</text>
+<text x="500" y="560" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle">Messages are not deleted on read: they're kept for the retention period (e.g. 7 days), so groups can replay.</text>
+</svg>

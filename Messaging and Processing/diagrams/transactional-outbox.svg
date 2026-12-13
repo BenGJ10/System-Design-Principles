@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The transactional outbox: never lose (or invent) an event</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Write the business change and the event in ONE database transaction. A relay publishes the event afterwards.</text>
+<rect x="240" y="80" width="330" height="300" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="250" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Order database: one transaction</text>
+<rect x="260" y="120" width="290" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="405.0" y="156.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">orders</text>
+<text x="405.0" y="172.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">INSERT order 901 (status=PLACED)</text>
+<rect x="260" y="240" width="290" height="80" rx="7" fill="#FDF2F8" stroke="#F9A8D4" stroke-width="1.4"/>
+<text x="405.0" y="276.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9D174D" text-anchor="middle" xml:space="preserve">outbox</text>
+<text x="405.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#9D174D" text-anchor="middle" xml:space="preserve">INSERT {type: OrderPlaced, id: 901}</text>
+<rect x="640" y="80" width="330" height="110" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="650" y="115.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Why not "save, then publish"?</text>
+<text x="650" y="131.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">Crash between the two → order saved,</text>
+<text x="650" y="147.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">event lost (or event sent for an order</text>
+<text x="650" y="163.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">that rolled back).</text>
+<polyline points="112.0,219.2 237.0,223.8" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="124.7" y="211.5" width="99.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="174.5" y="226.54128440366972" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">BEGIN … COMMIT</text>
+<polyline points="553.0,278.9 634.0,278.3" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="540.5" y="261.6" width="106.0" height="34" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="593.5" y="276.56653992395434" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">read new rows /</text><text x="593.5" y="290.56653992395434" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">log changes</text>
+<polyline points="702.0,278.0 854.0,278.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="728.2" y="261.0" width="99.6" height="34" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="778.0" y="276.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">publish,</text><text x="778.0" y="290.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">then mark sent</text>
+<svg x="50" y="190" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#EA580C"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16l-3 -2l-2 2l-2 -2l-2 2l-2 -2l-3 2m4 -14h6m-6 4h6m-2 4h2" /></g></svg>
+<text x="78.0" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Order service</text>
+<svg x="640" y="250" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0F766E"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 20l-3 1v-8.5l-4.48 -4.928a2 2 0 0 1 -.52 -1.345v-2.227h16v2.172a2 2 0 0 1 -.586 1.414l-4.414 4.414v1.5" />
+  <path d="M19.001 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M19.001 15.5v1.5" />
+  <path d="M19.001 21v1.5" />
+  <path d="M22.032 17.25l-1.299 .75" />
+  <path d="M17.27 20l-1.3 .75" />
+  <path d="M15.97 17.25l1.3 .75" />
+  <path d="M20.733 20l1.3 .75" /></g></svg>
+<text x="668.0" y="322" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Relay: poller</text><text x="668.0" y="337" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">or CDC (Debezium)</text>
+<svg x="860" y="250" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#DB2777"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 2l-8 4l8 4l8 -4l-8 -4" />
+  <path d="M4 10l8 4l8 -4" />
+  <path d="M4 18l8 4l8 -4" />
+  <path d="M4 14l8 4l8 -4" /></g></svg>
+<text x="888.0" y="322" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Broker</text><text x="888.0" y="337" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">(Kafka / SQS)</text>
+</svg>
