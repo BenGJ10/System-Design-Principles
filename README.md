@@ -68,7 +68,7 @@ Every lesson opens with a **TL;DR** and ends with **Test yourself** questions wi
 | 3 | **[Load Balancing](Load%20Balancing/README.md)** | L4 vs L7, algorithms, health checks and failover, sticky sessions, global load balancing | ✅ |
 | 4 | **[Databases](Databases/README.md)** | SQL vs NoSQL, transactions, indexing, normalization, replication, partitioning, sharding, storage types | ✅ |
 | 5 | **[Caching](Caching/README.md)** | Cache layers, read/write strategies, eviction, invalidation, common problems, Redis | ✅ |
-| 6 | **[Messaging](Messaging%20and%20Processing/1.%20Message%20Queues.md)** | Message queues, pub/sub, event-driven architecture | 📝 |
+| 6 | **[Messaging](Messaging%20and%20Processing/README.md)** | Queues, pub/sub, delivery guarantees, Kafka, event-driven design, outbox, sagas, stream processing | ✅ |
 | 7 | Distributed Systems | Consensus (Raft), leader election, quorums, clocks, 2PC and sagas | 🚧 |
 | 8 | Reliability Patterns | Rate limiting, circuit breakers, bulkheads, disaster recovery | 🚧 |
 | 9 | Architecture Patterns | CQRS, event sourcing, service discovery, sidecar, serverless | 🚧 |

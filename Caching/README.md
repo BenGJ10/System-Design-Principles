@@ -38,4 +38,4 @@ How to make reads fast and take load off your databases: where caches live, how 
 
 Diagrams are in [`diagrams/`](diagrams/) (`.svg` + editable `.drawio`), generated from [`tools/diagrams/caching.py`](../tools/diagrams/caching.py).
 
-[← Chapter 4: Databases](../Databases/README.md) · [Back to the main guide](../README.md) · [Chapter 6: Messaging →](../Messaging%20and%20Processing/1.%20Message%20Queues.md)
+[← Chapter 4: Databases](../Databases/README.md) · [Back to the main guide](../README.md) · [Chapter 6: Messaging →](../Messaging%20and%20Processing/README.md)
