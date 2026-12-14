@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="599" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Round robin vs least connections when some requests are slow</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Seven requests arrive in order. Requests 1, 4 and 7 are slow exports (10 s); the others take 50 ms.</text>
+<rect x="30" y="135" width="455" height="330" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="153" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Round robin: deal them out in turn (A, B, C, A, B, C, A)</text>
+<rect x="515" y="135" width="455" height="330" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="525" y="153" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Least connections: send each to the least busy</text>
+<rect x="110" y="88" width="42" height="26" rx="7" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.4"/>
+<text x="131.0" y="105.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="162" y="88" width="42" height="26" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="183.0" y="105.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="214" y="88" width="42" height="26" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="235.0" y="105.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="266" y="88" width="42" height="26" rx="7" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.4"/>
+<text x="287.0" y="105.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="318" y="88" width="42" height="26" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="339.0" y="105.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="370" y="88" width="42" height="26" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="391.0" y="105.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="422" y="88" width="42" height="26" rx="7" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.4"/>
+<text x="443.0" y="105.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="500" y="88" width="26" height="26" rx="7" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.4"/>
+<text x="513.0" y="105.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#9A3412" text-anchor="middle" xml:space="preserve"></text>
+<rect x="680" y="88" width="26" height="26" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="693.0" y="105.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve"></text>
+<rect x="50" y="175" width="415" height="80" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="60" y="202.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Server A got 1, 4, 7</text>
+<text x="60" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">all three slow exports</text>
+<text x="60" y="236.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">still busy with 3</text>
+<rect x="50" y="270" width="415" height="80" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="60" y="297.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Server B got 2, 5</text>
+<text x="60" y="314.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">both finished</text>
+<text x="60" y="331.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">idle</text>
+<rect x="50" y="365" width="415" height="80" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="60" y="392.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Server C got 3, 6</text>
+<text x="60" y="409.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">both finished</text>
+<text x="60" y="426.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">idle</text>
+<rect x="535" y="175" width="415" height="80" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545" y="202.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Server A got 1, 5</text>
+<text x="545" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">one slow export</text>
+<text x="545" y="236.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">busy with 1</text>
+<rect x="535" y="270" width="415" height="80" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545" y="297.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Server B got 2, 4</text>
+<text x="545" y="314.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">one slow export</text>
+<text x="545" y="331.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">busy with 1</text>
+<rect x="535" y="365" width="415" height="80" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545" y="392.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Server C got 3, 6, 7</text>
+<text x="545" y="409.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">one slow export</text>
+<text x="545" y="426.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">busy with 1</text>
+<rect x="30" y="485" width="455" height="85" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="40" y="514.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Unlucky: one server does all the heavy work</text>
+<text x="40" y="531.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Round robin counts requests, not how long they take.</text>
+<text x="40" y="548.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Great when every request costs about the same.</text>
+<rect x="515" y="485" width="455" height="85" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="525" y="514.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Even: the heavy work is spread out</text>
+<text x="525" y="531.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">The load balancer tracks open requests per server</text>
+<text x="525" y="548.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">and picks the server with the fewest.</text>
+<text x="30" y="104" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#545B64" text-anchor="start">Arriving:</text>
+<text x="534" y="105" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">slow export (10 s)</text>
+<text x="714" y="105" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="start">quick request (50 ms)</text>
+<text x="988" y="591" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

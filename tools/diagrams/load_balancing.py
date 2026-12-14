@@ -7,7 +7,7 @@ GOOD = "#16A34A"
 BAD = "#DC2626"
 
 
-def build(OUT):
+def _build(OUT):
     # 1. What a load balancer does ------------------------------------------------
     d = Diagram("lb-overview", "What a load balancer does", 960, 520,
                 "One public address in front of many servers. Traffic goes only to servers that pass health checks.")
@@ -242,3 +242,9 @@ def build(OUT):
     d.edge("lb", "s1")
     d.edge("lb", "s2")
     d.write(OUT)
+
+
+def build(OUT):
+    _build(OUT)
+    import load_balancing_basics
+    load_balancing_basics.build(OUT)
