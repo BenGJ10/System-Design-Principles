@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="429" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Serialization: turning an object into bytes and back</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">A network only carries bytes. Both sides must agree on the format, and that agreement is a big part of an API style.</text>
+<rect x="30" y="140" width="210" height="100" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="40" y="170.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">In Java (sender)</text>
+<text x="40" y="186.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">Order order;</text>
+<text x="40" y="202.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">order.id    = 901;</text>
+<text x="40" y="218.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">order.total = 1200;</text>
+<rect x="380" y="90" width="260" height="70" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="390" y="121.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">JSON (text) · 23 bytes</text>
+<text x="390" y="137.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">{"id":901,"total":1200}</text>
+<rect x="380" y="220" width="260" height="70" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="390" y="251.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">Protobuf (binary) · 6 bytes</text>
+<text x="390" y="267.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">08 85 07 10 B0 09</text>
+<rect x="780" y="140" width="190" height="100" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="790" y="178.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">In Python (receiver)</text>
+<text x="790" y="194.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">{'id': 901,</text>
+<text x="790" y="210.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve"> 'total': 1200}</text>
+<rect x="30" y="320" width="455" height="80" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="40" y="347.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">REST and GraphQL usually send JSON</text>
+<text x="40" y="364.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Easy to read in logs and a browser; any language</text>
+<text x="40" y="381.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">can parse it. Bigger and slower to parse.</text>
+<rect x="515" y="320" width="455" height="80" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="525" y="347.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">gRPC sends Protobuf</text>
+<text x="525" y="364.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Smaller and faster, but both sides need the schema</text>
+<text x="525" y="381.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">(the .proto file) to make sense of the bytes.</text>
+<polyline points="243.0,171.3 377.0,148.1" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="276.2" y="149.7" width="67.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="310.0" y="164.66666666666669" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">serialize</text>
+<polyline points="243.0,208.7 377.0,231.9" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="276.2" y="210.3" width="67.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="310.0" y="225.33333333333331" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">serialize</text>
+<polyline points="643.0,148.7 777.0,172.5" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="669.8" y="150.6" width="80.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="710.0" y="165.6164383561644" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">deserialize</text>
+<polyline points="643.0,231.3 777.0,207.5" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="669.8" y="209.4" width="80.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="710.0" y="224.3835616438356" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">deserialize</text>
+<text x="988" y="421" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

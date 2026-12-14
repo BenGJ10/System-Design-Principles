@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Layers wrap each other like envelopes</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each layer adds its own header around the data from the layer above. The receiver opens them in reverse.</text>
+<rect x="30" y="80" width="940" height="230" rx="6" fill="#F0FBFD" stroke="#0891B2" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E7490" text-anchor="start">Wi-Fi / Ethernet frame (L2): gets it to the next device</text>
+<rect x="220" y="110" width="640" height="190" rx="6" fill="#F7F3FF" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="230" y="128" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6D28D9" text-anchor="start">IP packet (L3): gets it across the internet</text>
+<rect x="420" y="140" width="425" height="150" rx="6" fill="#FFF8F1" stroke="#ED7100" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="430" y="158" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#C45C00" text-anchor="start">TCP segment (L4): right program, in order</text>
+<rect x="50" y="120" width="150" height="170" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="60" y="183.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Frame header</text>
+<text x="60" y="200.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">hardware (MAC)</text>
+<text x="60" y="217.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">address of the</text>
+<text x="60" y="234.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">next device</text>
+<rect x="240" y="150" width="165" height="130" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="250" y="202.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">IP header</text>
+<text x="250" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">from 192.168.1.20</text>
+<text x="250" y="236.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">to 93.184.215.14</text>
+<rect x="440" y="180" width="150" height="95" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="450" y="214.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">TCP header</text>
+<text x="450" y="231.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">port 51514 → 443</text>
+<text x="450" y="248.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">segment no. 1</text>
+<rect x="605" y="180" width="225" height="95" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="615" y="215.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">HTTP data (L7)</text>
+<text x="615" y="231.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">GET /index.html</text>
+<text x="615" y="247.5" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">Host: example.com</text>
+<rect x="875" y="120" width="80" height="170" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="915.0" y="185.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">check-</text>
+<text x="915.0" y="201.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">sum</text>
+<text x="915.0" y="217.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">(spot</text>
+<text x="915.0" y="233.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">damage)</text>
+<rect x="30" y="360" width="215" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="137.5" y="387.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">The letter</text>
+<text x="137.5" y="404.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">what you want to say</text>
+<text x="137.5" y="421.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">(HTTP)</text>
+<rect x="272" y="360" width="215" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="379.5" y="387.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">Inner envelope</text>
+<text x="379.5" y="404.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">which flat: the port</text>
+<text x="379.5" y="421.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">(TCP)</text>
+<rect x="514" y="360" width="215" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="621.5" y="387.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">Outer envelope</text>
+<text x="621.5" y="404.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">which building: the IP</text>
+<text x="621.5" y="421.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">(IP)</text>
+<rect x="756" y="360" width="215" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="863.5" y="387.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">Courier's bag</text>
+<text x="863.5" y="404.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">only to the next stop</text>
+<text x="863.5" y="421.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">(Wi-Fi / Ethernet)</text>
+<polyline points="248.0,400.0 269.0,400.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="490.0,400.0 511.0,400.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="732.0,400.0 753.0,400.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<text x="30" y="345" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#545B64" text-anchor="start">The post-office version:</text>
+<text x="988" y="461" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -4,7 +4,7 @@ from gen import Diagram
 CHAPTER_DIR = "Networking"
 
 
-def build(OUT):
+def _build(OUT):
     # 1. The journey of a request ------------------------------------------------
     d = Diagram("request-journey", "What happens when you open https://example.com", 1000, 470,
                 "Name → IP, then a connection, then encryption, then the actual request.")
@@ -173,3 +173,9 @@ def build(OUT):
     d.edge("ps", "chat", both=True)
     d.edge("chat", "db")
     d.write(OUT)
+
+
+def build(OUT):
+    _build(OUT)
+    import networking_basics
+    networking_basics.build(OUT)

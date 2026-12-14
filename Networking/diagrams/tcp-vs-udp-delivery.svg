@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="530" viewBox="0 0 1000 530">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="529" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">TCP vs UDP when a packet gets lost</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">TCP notices the gap and sends packet 3 again, so the app gets everything in order. UDP just moves on.</text>
+<rect x="30" y="75" width="455" height="430" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">TCP: like a tracked courier</text>
+<rect x="515" y="75" width="455" height="430" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="525" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">UDP: like shouting across a room</text>
+<rect x="45" y="105" width="110" height="36" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="100.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">Sender</text>
+<rect x="355" y="105" width="120" height="36" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="415.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Receiver</text>
+<rect x="99" y="390" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="100.0" y="395.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="390" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="415.0" y="395.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="99" y="164" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="100.0" y="169.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="164" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="415.0" y="169.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="99" y="204" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="100.0" y="209.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="204" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="415.0" y="209.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="99" y="244" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="100.0" y="249.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="289" y="232" width="72" height="26" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="325.0" y="249.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕ lost</text>
+<rect x="99" y="284" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="100.0" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="284" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="415.0" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="324" width="2" height="2" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="415.0" y="329.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="99" y="324" width="2" height="2" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="100.0" y="329.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="99" y="364" width="2" height="2" rx="7" fill="#EA580C" stroke="#EA580C" stroke-width="1.4"/>
+<text x="100.0" y="369.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="364" width="2" height="2" rx="7" fill="#EA580C" stroke="#EA580C" stroke-width="1.4"/>
+<text x="415.0" y="369.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="50" y="405" width="415" height="80" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="60" y="432.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">App receives: 1 2 3 4</text>
+<text x="60" y="449.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Complete and in order, but packet 4 had</text>
+<text x="60" y="466.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">to wait for the resend (a little slower).</text>
+<rect x="530" y="105" width="110" height="36" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="585.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">Sender</text>
+<rect x="840" y="105" width="120" height="36" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="900.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Receiver</text>
+<rect x="584" y="390" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="585.0" y="395.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="390" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="900.0" y="395.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="584" y="164" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="585.0" y="169.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="164" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="900.0" y="169.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="584" y="204" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="585.0" y="209.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="204" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="900.0" y="209.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="584" y="244" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="585.0" y="249.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="774" y="232" width="72" height="26" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="810.0" y="249.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕ lost</text>
+<rect x="584" y="284" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="585.0" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="284" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="900.0" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="535" y="405" width="415" height="80" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="545" y="432.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">App receives: 1 2 _ 4</text>
+<text x="545" y="449.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">No waiting, no resend. Fine for a video call</text>
+<text x="545" y="466.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">(one dropped frame); bad for a bank transfer.</text>
+<polyline points="100.0,144.0 100.0,387.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="415.0,144.0 415.0,387.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="104.0,165.0 411.0,165.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="226.9" y="155.0" width="61.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="170.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">packet 1</text>
+<polyline points="104.0,205.0 411.0,205.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="226.9" y="195.0" width="61.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="210.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">packet 2</text>
+<polyline points="104.0,245.0 286.0,245.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="164.4" y="235.0" width="61.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="195.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">packet 3</text>
+<polyline points="104.0,285.0 411.0,285.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="188.5" y="275.0" width="138.0" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="290.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">packet 4 (held back)</text>
+<polyline points="411.0,325.0 104.0,325.0" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="166.1" y="315.0" width="182.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="330.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">ACK: got 1, 2, 4; missing 3</text>
+<polyline points="104.0,365.0 411.0,365.0" fill="none" stroke="#EA580C" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="188.5" y="355.0" width="138.0" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="370.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">packet 3, sent again</text>
+<polyline points="585.0,144.0 585.0,387.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="900.0,144.0 900.0,387.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="589.0,165.0 896.0,165.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="711.9" y="155.0" width="61.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="742.5" y="170.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">packet 1</text>
+<polyline points="589.0,205.0 896.0,205.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="711.9" y="195.0" width="61.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="742.5" y="210.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">packet 2</text>
+<polyline points="589.0,245.0 771.0,245.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="649.4" y="235.0" width="61.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="680.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">packet 3</text>
+<polyline points="589.0,285.0 896.0,285.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="711.9" y="275.0" width="61.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="742.5" y="290.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">packet 4</text>
+<text x="988" y="521" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

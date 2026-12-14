@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="530" viewBox="0 0 1000 530">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="529" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Polling vs push: who starts the conversation?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">HTTP only lets the client ask. For live updates you either ask again and again, or keep a connection open so the server can speak first.</text>
+<rect x="30" y="75" width="455" height="430" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Polling: the app keeps asking</text>
+<rect x="515" y="75" width="455" height="430" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="525" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Push: WebSocket or SSE</text>
+<rect x="45" y="105" width="110" height="36" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="100.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">Anna's app</text>
+<rect x="355" y="105" width="120" height="36" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="415.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Server</text>
+<rect x="99" y="390" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="100.0" y="395.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="390" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="415.0" y="395.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="99" y="164" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="100.0" y="169.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="164" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="415.0" y="169.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="194" width="2" height="2" rx="7" fill="#545B64" stroke="#545B64" stroke-width="1.4"/>
+<text x="415.0" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="99" y="194" width="2" height="2" rx="7" fill="#545B64" stroke="#545B64" stroke-width="1.4"/>
+<text x="100.0" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="99" y="234" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="100.0" y="239.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="234" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="415.0" y="239.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="264" width="2" height="2" rx="7" fill="#545B64" stroke="#545B64" stroke-width="1.4"/>
+<text x="415.0" y="269.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="99" y="264" width="2" height="2" rx="7" fill="#545B64" stroke="#545B64" stroke-width="1.4"/>
+<text x="100.0" y="269.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="99" y="304" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="100.0" y="309.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="304" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="415.0" y="309.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="334" width="2" height="2" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="415.0" y="339.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="99" y="334" width="2" height="2" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="100.0" y="339.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="50" y="405" width="415" height="80" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="60" y="432.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Simple, but wasteful and late</text>
+<text x="60" y="449.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Most requests return nothing, and a message can</text>
+<text x="60" y="466.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">wait up to one polling interval before it is seen.</text>
+<rect x="530" y="105" width="110" height="36" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="585.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">Anna's app</text>
+<rect x="840" y="105" width="120" height="36" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="900.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Server</text>
+<rect x="584" y="390" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="585.0" y="395.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="390" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="900.0" y="395.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="584" y="164" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="585.0" y="169.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="164" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="900.0" y="169.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="194" width="2" height="2" rx="7" fill="#545B64" stroke="#545B64" stroke-width="1.4"/>
+<text x="900.0" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="584" y="194" width="2" height="2" rx="7" fill="#545B64" stroke="#545B64" stroke-width="1.4"/>
+<text x="585.0" y="199.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="264" width="2" height="2" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="900.0" y="269.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="584" y="264" width="2" height="2" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="585.0" y="269.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="334" width="2" height="2" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="900.0" y="339.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="584" y="334" width="2" height="2" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="585.0" y="339.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="535" y="405" width="415" height="80" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545" y="432.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Instant and efficient</text>
+<text x="545" y="449.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">No empty requests; the server sends the moment</text>
+<text x="545" y="466.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">something happens. Costs: open connections to manage.</text>
+<polyline points="100.0,144.0 100.0,387.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="415.0,144.0 415.0,387.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="104.0,165.0 411.0,165.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="210.9" y="155.0" width="93.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="170.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">anything new?</text>
+<polyline points="411.0,195.0 104.0,195.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="246.1" y="185.0" width="22.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="200.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">no</text>
+<polyline points="104.0,235.0 411.0,235.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="210.9" y="225.0" width="93.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">anything new?</text>
+<polyline points="411.0,265.0 104.0,265.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="246.1" y="255.0" width="22.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="270.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">no</text>
+<polyline points="104.0,305.0 411.0,305.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="210.9" y="295.0" width="93.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="310.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">anything new?</text>
+<polyline points="411.0,335.0 104.0,335.0" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="207.7" y="325.0" width="99.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">yes: 1 message</text>
+<polyline points="585.0,144.0 585.0,387.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="900.0,144.0 900.0,387.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="589.0,165.0 896.0,165.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="641.5" y="155.0" width="202.0" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="742.5" y="170.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">open one long-lived connection</text>
+<polyline points="896.0,195.0 589.0,195.0" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="708.7" y="185.0" width="67.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="742.5" y="200.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">connected</text>
+<polyline points="896.0,265.0 589.0,265.0" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="667.1" y="255.0" width="150.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="742.5" y="270.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">new message from Allen</text>
+<polyline points="896.0,335.0 589.0,335.0" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="663.9" y="325.0" width="157.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="742.5" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">new message from Jerome</text>
+<text x="988" y="521" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
