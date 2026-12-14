@@ -194,6 +194,8 @@ def _clip(ox, oy, l, t, r, b, icon_bottom, tx, ty, pad=6):
     return ox + dx * s2, oy + dy * s2
 
 
+WATERMARK = "bengj"
+
 class Diagram:
     def __init__(self, name, title, width, height, subtitle=None):
         self.name, self.title, self.w, self.h, self.subtitle = name, title, width, height, subtitle
@@ -324,6 +326,8 @@ class Diagram:
         for t in self.notes:
             p.append(_text_lines(t["x"], t["y"], t["text"], size=t["size"], color=t["color"],
                                  weight=t["weight"], anchor=t["anchor"]))
+        p.append(f'<text x="{self.w - 12}" y="{self.h - 9}" font-family="{FONT}" font-size="10" '
+                 f'fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">{WATERMARK}</text>')
         p.append("</svg>")
         return "\n".join(p)
 
@@ -390,6 +394,9 @@ class Diagram:
                          f'align={align};verticalAlign=top;fontColor={t["color"]};fontStyle={1 if t["weight"] == "bold" else 0};" '
                          f'vertex="1" parent="1"><mxGeometry x="{x:.0f}" y="{t["y"] - t["size"]}" width="{w:.0f}" '
                          f'height="{h}" as="geometry"/></mxCell>')
+        cells.append(f'<mxCell id="watermark" value="{WATERMARK}" style="text;html=1;fontSize=10;align=right;'
+                     f'verticalAlign=middle;fontColor=#AAB7B8;" vertex="1" parent="1">'
+                     f'<mxGeometry x="{self.w - 92}" y="{self.h - 22}" width="80" height="16" as="geometry"/></mxCell>')
         body = "".join(cells)
         return (f'<mxfile host="Electron" type="device"><diagram id="{self.name}" name="{escape(self.title)}">'
                 f'<mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" '

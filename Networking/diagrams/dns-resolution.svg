@@ -49,4 +49,5 @@
   <path d="M7 16l0 .01" /></g></svg>
 <text x="728.0" y="432" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Authoritative server</text><text x="728.0" y="447" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">(ns1.example.com)</text>
 <text x="480" y="475" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="middle">Caches at every hop (browser → OS → resolver) mean most lookups never get past step ①.</text>
+<text x="948" y="491" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

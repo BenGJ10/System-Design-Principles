@@ -56,6 +56,11 @@ def svg_open(w, h, title, desc, extra_style="", extra_defs=""):
             + f'<rect x=".75" y=".75" width="{w - 1.5}" height="{h - 1.5}" rx="18" fill="url(#dots)" opacity=".55"/>')
 
 
+def watermark(w, h):
+    return (f'<text x="{w - 22}" y="{h - 12}" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" '
+            f'fill="#94A3B8" text-anchor="end" letter-spacing="0.6">bengj</text>')
+
+
 def T(x, y, s, size=14, fill="#0F172A", weight=500, anchor="start", extra=""):
     return (f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" font-weight="{weight}" fill="{fill}" '
             f'text-anchor="{anchor}"{extra}>{escape(s)}</text>')
@@ -140,6 +145,7 @@ def banner():
                  f'path="{path}"/><animate attributeName="opacity" dur="3.2s" begin="{i * 0.8}s" repeatCount="indefinite" '
                  f'values="0;1;1;0" keyTimes="0;0.06;0.9;1"/></circle>')
     p.append('</g>')
+    p.append(watermark(W, H))
     p.append("</svg>")
     return "\n".join(p)
 
@@ -242,6 +248,7 @@ def roadmap():
         p.append(T(x + 16, y + 98, l2, 12, "#475569", 500))
         p.append('</g>')
 
+    p.append(watermark(W, H))
     p.append("</svg>")
     return "\n".join(p)
 
@@ -286,6 +293,7 @@ def framework():
             p.append(f'<path d="M{ax + 1} {cy - 5} L{ax + 7} {cy} L{ax + 1} {cy + 5}" fill="none" stroke="#818CF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>')
     p.append(T(W / 2, H - 18, "≈ 45 minutes: agree on what to build, size it, sketch it, then go deep where it matters.",
                12.5, "#64748B", 500, "middle"))
+    p.append(watermark(W, H))
     p.append("</svg>")
     return "\n".join(p)
 

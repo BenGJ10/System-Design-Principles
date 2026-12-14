@@ -34,4 +34,5 @@
 <polyline points="653.0,240.5 729.8,267.0" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
 <rect x="644.8" y="243.8" width="93.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="691.4" y="258.7586206896552" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">error / crash</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

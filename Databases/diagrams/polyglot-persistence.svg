@@ -46,4 +46,5 @@
 <text x="550" y="368" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">product images, invoices</text>
 <text x="550" y="440" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Cassandra / DynamoDB</text>
 <text x="550" y="458" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="start">activity events, huge write volume</text>
+<text x="988" y="511" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

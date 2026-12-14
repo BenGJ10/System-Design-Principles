@@ -27,4 +27,5 @@
 <text x="680" y="344.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">(Network link: 1 Gbps)</text>
 <polyline points="153.0,180.0 197.0,180.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <polyline points="803.0,180.0 847.0,180.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

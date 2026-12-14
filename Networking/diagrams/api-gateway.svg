@@ -61,4 +61,5 @@
   <path d="M20 15l-2 3h3l-2 3" /></g></svg>
 <text x="688.0" y="452" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">/pay → Payment service</text>
 <text x="366" y="345" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9D174D" text-anchor="middle">auth · rate limiting · routing</text><text x="366" y="360" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9D174D" text-anchor="middle">TLS · caching · logging</text><text x="366" y="375" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9D174D" text-anchor="middle">request/response transforms</text>
+<text x="988" y="511" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

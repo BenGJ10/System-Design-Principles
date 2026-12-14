@@ -37,4 +37,5 @@
 <text x="40" y="320" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">PUT E → evict A</text>
 <text x="845" y="355" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#DC2626" text-anchor="middle">evicted</text>
 <text x="500" y="420" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle">Implementation: hash map (key → node) + doubly linked list → O(1) get, put and evict.</text>
+<text x="988" y="451" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

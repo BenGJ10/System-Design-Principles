@@ -64,4 +64,5 @@
 <text x="878.0" y="277" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">App servers</text><text x="878.0" y="292" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">(dynamic API)</text>
 <text x="555" y="275" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E7490" text-anchor="middle">cache HIT:</text><text x="555" y="290" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E7490" text-anchor="middle">served from</text><text x="555" y="305" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E7490" text-anchor="middle">the edge</text>
 <text x="490" y="522" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="middle">Without a CDN, every request from Delhi or São Paulo would make a 150–250 ms round trip to the origin.</text>
+<text x="968" y="531" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

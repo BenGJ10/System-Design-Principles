@@ -70,4 +70,5 @@
   <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g></svg>
 <text x="828.0" y="427" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Replica</text>
 <text x="500" y="480" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="middle">The router can be app code, a proxy (Vitess, Citus), or built into the database (MongoDB, Cassandra, DynamoDB).</text>
+<text x="988" y="491" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

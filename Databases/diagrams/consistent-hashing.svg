@@ -62,4 +62,5 @@
 <text x="254.9999999999999" y="200.13466520526794" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">D (new)</text>
 <text x="360" y="334" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#94A3B8" text-anchor="middle">clockwise ↻</text>
 <text x="360" y="354" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#94A3B8" text-anchor="middle">hash space 0 … 2³²</text>
+<text x="988" y="611" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

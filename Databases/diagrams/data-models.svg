@@ -62,4 +62,5 @@
 <text x="265" y="585" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle">Billions of rows; fast writes; query by row key (+ range)</text>
 <text x="265" y="605" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="middle">Cassandra, HBase, Bigtable, ScyllaDB</text>
 <text x="745" y="640" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="middle">"friends of friends who bought X": Neo4j, Neptune</text>
+<text x="988" y="691" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

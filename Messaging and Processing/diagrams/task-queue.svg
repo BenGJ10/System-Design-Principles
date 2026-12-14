@@ -68,4 +68,5 @@
   <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g></svg>
 <text x="918.0" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Result store /</text><text x="918.0" y="277" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">job status</text>
 <text x="450" y="440" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="middle">Examples: Celery (Python), Sidekiq (Ruby), BullMQ (Node.js), Hangfire (.NET), Spring + RabbitMQ (Java)</text>
+<text x="988" y="461" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

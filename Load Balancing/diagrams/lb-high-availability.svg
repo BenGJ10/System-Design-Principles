@@ -52,4 +52,5 @@
   <path d="M7 16l0 .01" /></g></svg>
 <text x="788.0" y="372" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Server 3</text>
 <text x="480" y="440" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="middle">Cloud load balancers (AWS ALB/NLB, GCP LB) do this for you across availability zones.</text>
+<text x="948" y="451" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

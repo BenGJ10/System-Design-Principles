@@ -126,4 +126,5 @@
 <text x="491" y="460" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#0891B2" text-anchor="middle">↑ group A at offset 4</text>
 <text x="430" y="495" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#64748B" text-anchor="middle">offsets: 0 1 2 3 … new messages are appended on the right →</text>
 <text x="500" y="560" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle">Messages are not deleted on read: they're kept for the retention period (e.g. 7 days), so groups can replay.</text>
+<text x="988" y="591" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

@@ -26,4 +26,5 @@
 <rect x="400" y="320" width="200" height="44" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
 <text x="500.0" y="346.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">11 ❌ (should be 12)</text>
 <text x="500" y="400" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">Fix: make read-and-update one atomic step (UPDATE posts SET likes = likes + 1), or use a lock.</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

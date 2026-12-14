@@ -35,4 +35,5 @@
 <polyline points="220.2,227.0 179.8,183.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
 <rect x="169.4" y="195.0" width="61.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
 <text x="200.0" y="210.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">COUNT(*)</text>
+<text x="988" y="461" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

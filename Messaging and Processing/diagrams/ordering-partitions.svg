@@ -78,4 +78,5 @@
   <path d="M7 16v.01" /></g></svg>
 <text x="826.0" y="433" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Consumer 3</text>
 <text x="500" y="490" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#475569" text-anchor="middle">Order A's events are always created → paid → shipped. A vs B relative order is NOT guaranteed.</text>
+<text x="988" y="491" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>

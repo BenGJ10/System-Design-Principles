@@ -127,4 +127,5 @@ text{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvet
 <circle r="4.5" fill="#16A34A" opacity="0"><animateMotion dur="3.2s" begin="1.6s" repeatCount="indefinite" path="M745 170 L860 170 L985 245 L1110 230"/><animate attributeName="opacity" dur="3.2s" begin="1.6s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.06;0.9;1"/></circle>
 <circle r="4.5" fill="#DB2777" opacity="0"><animateMotion dur="3.2s" begin="2.4000000000000004s" repeatCount="indefinite" path="M745 170 L860 170 L985 170 L1110 110"/><animate attributeName="opacity" dur="3.2s" begin="2.4000000000000004s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;0.06;0.9;1"/></circle>
 </g>
+<text x="1178" y="328" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8" text-anchor="end" letter-spacing="0.6">bengj</text>
 </svg>

@@ -38,4 +38,5 @@
 <polyline points="753.0,335.0 787.0,335.0" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
 <text x="500" y="232" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#B91C1C" text-anchor="middle">Asha's email is stored twice: change it in one row and forget the other → inconsistent data (update anomaly)</text>
 <text x="500" y="400" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6D28D9" text-anchor="middle">Arrows are foreign keys: orders.customer_id → customers.id, order_items → orders and products</text>
+<text x="988" y="551" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
 </svg>
