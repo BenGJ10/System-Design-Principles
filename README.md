@@ -63,7 +63,7 @@ Every lesson opens with a **TL;DR** and ends with **Test yourself** questions wi
 
 | No | Chapter | What you'll learn | Status |
 |:-:|---|---|:-:|
-| 1 | **[Foundations](Introduction/README.md)** | Scalability, availability, reliability, consistency, CAP/PACELC, latency, idempotency, estimation | ✅ |
+| 1 | **[Foundations](Introduction/README.md)** | How web apps work, scalability, availability, reliability, consistency, CAP/PACELC, latency, idempotency, estimation | ✅ |
 | 2 | **[Networking](Networking/README.md)** | IP and NAT, TCP/UDP, HTTP and TLS, DNS, CDN, proxies, API gateway, REST/gRPC/GraphQL, real-time | ✅ |
 | 3 | **[Load Balancing](Load%20Balancing/README.md)** | L4 vs L7, algorithms, health checks and failover, sticky sessions, global load balancing | ✅ |
 | 4 | **[Databases](Databases/README.md)** | SQL vs NoSQL, transactions, indexing, normalization, replication, partitioning, sharding, storage types | ✅ |
