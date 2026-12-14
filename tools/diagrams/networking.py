@@ -153,13 +153,13 @@ def build(OUT):
     # 8. Scaling WebSockets --------------------------------------------------------
     d = Diagram("websocket-scaling", "Scaling WebSockets: connection servers + pub/sub", 1000, 520,
                 "Each user is connected to ONE gateway server, so messages are fanned out through a broker.")
-    d.node("a", "mobile", 50, 90, "Alice")
-    d.node("b", "laptop", 50, 240, "Bob")
-    d.node("c", "mobile", 50, 390, "Carol")
+    d.node("a", "mobile", 50, 90, "Anna")
+    d.node("b", "laptop", 50, 240, "Allen")
+    d.node("c", "mobile", 50, 390, "Jerome")
     d.node("lb", "lb", 230, 240, "L4 load balancer\n(long-lived TCP)")
     d.group("ws", "net", 400, 60, 200, 420, "WebSocket gateways")
-    d.node("w1", "server", 472, 110, "WS server 1\n(Alice, Bob)")
-    d.node("w2", "server", 472, 330, "WS server 2\n(Carol)")
+    d.node("w1", "server", 472, 110, "WS server 1\n(Anna, Allen)")
+    d.node("w2", "server", 472, 330, "WS server 2\n(Jerome)")
     d.node("ps", "queue", 700, 220, "Pub/Sub broker\n(Redis, Kafka)")
     d.node("chat", "app", 880, 120, "Chat service")
     d.node("db", "db", 880, 330, "Message store")

@@ -200,16 +200,16 @@ def build(OUT):
 
     # ---------------------------------------------------------------- lesson 6
     d = Diagram("stale-read-story", "Why you sometimes see old data: a two-copy story", 1000, 470,
-                "Asha changes her profile photo. Her friend Ravi reads from a different copy of the database a moment later.")
-    d.node("asha", "user", 40, 110, "Asha (Mumbai)")
+                "Ben changes his profile photo. His friend Pavan reads from a different copy of the database a moment later.")
+    d.node("ben", "user", 40, 110, "Ben (Mumbai)")
     d.node("p", "db", 330, 110, "Main copy\n(primary)")
     d.node("r", "db-replica", 650, 110, "Second copy\n(replica, Singapore)")
-    d.node("ravi", "user", 900, 110, "Ravi")
-    d.edge("asha", "p", "① new photo", color=BLUE)
+    d.node("pavan", "user", 900, 110, "Pavan")
+    d.edge("ben", "p", "① new photo", color=BLUE)
     d.edge("p", "r", "③ copy arrives\n(after ~1 s)", dashed=True, color=PURPLE)
-    d.edge("ravi", "r", "② reads", color=HOT)
-    d.box("t0", 40, 280, 290, 150, "t = 0 ms\nAsha saves the new photo.\nThe primary has it.", **BLUEBOX)
-    d.box("t1", 355, 280, 290, 150, "t = 200 ms\nRavi opens her profile. His read\ngoes to the replica, which still has\nthe OLD photo. Ravi sees stale data.", **WARN)
+    d.edge("pavan", "r", "② reads", color=HOT)
+    d.box("t0", 40, 280, 290, 150, "t = 0 ms\nBen saves the new photo.\nThe primary has it.", **BLUEBOX)
+    d.box("t1", 355, 280, 290, 150, "t = 200 ms\nPavan opens Ben's profile. His read\ngoes to the replica, which still has\nthe OLD photo. Pavan sees stale data.", **WARN)
     d.box("t2", 670, 280, 290, 150, "t = 1,000 ms\nThe change reaches the replica.\nNow everyone sees the new photo.\nThis is eventual consistency.", **OKBOX)
     d.write(OUT)
 

@@ -19,13 +19,13 @@ def build(OUT):
     d = Diagram("data-models", "The same idea stored five ways", 1000, 700,
                 "Each database family organises data differently, and that decides which queries are easy.")
     d.group("rel", "panel", 30, 75, 440, 290, "Relational (SQL): tables + joins")
-    d.box("users", 50, 110, 190, 105, "users\nid | name | city\n1  | Asha | Pune\n2  | Ravi | Delhi", **TABLE)
+    d.box("users", 50, 110, 190, 105, "users\nid | name  | city\n1  | Ben   | Pune\n2  | Pavan | Delhi", **TABLE)
     d.box("orders", 260, 225, 190, 105, "orders\nid  | user_id | total\n901 | 1       | 1200\n902 | 1       | 450", **TABLE)
     d.edge("orders", "users", "foreign key", points=[(355, 245)], color="#7C3AED")
     d.group("kv", "panel", 490, 75, 480, 135, "Key-value: look up by key")
     d.box("kv1", 510, 110, 440, 85, "key → value\nsession:8f2a     → {user_id: 1, cart: [7, 9]}\nrate:49.36.10.7  → 17", **TABLE)
     d.group("doc", "panel", 490, 230, 480, 135, "Document: nested JSON per record")
-    d.box("doc1", 510, 262, 440, 90, '{ "_id": 1, "name": "Asha", "city": "Pune",\n  "orders": [ {"id": 901, "total": 1200},\n              {"id": 902, "total": 450} ] }',
+    d.box("doc1", 510, 262, 440, 90, '{ "_id": 1, "name": "Ben", "city": "Pune",\n  "orders": [ {"id": 901, "total": 1200},\n              {"id": 902, "total": 450} ] }',
           fill="#FFFFFF", stroke="#94A3B8", mono=True, align="left", size=11)
     d.group("wc", "panel", 30, 385, 470, 285, "Wide-column: rows with many, sparse columns")
     d.box("wc1", 50, 420, 430, 130, "row key | event columns (sorted by time) …\nuser:1  | 09:00 login | 09:02 view#7 | 09:05 buy#7\nuser:2  | 11:30 login\nuser:3  | 08:10 view#2 | 08:11 view#9",
@@ -33,9 +33,9 @@ def build(OUT):
     d.note(265, 585, "Billions of rows; fast writes; query by row key (+ range)", anchor="middle", color="#475569")
     d.note(265, 605, "Cassandra, HBase, Bigtable, ScyllaDB", anchor="middle", color="#64748B")
     d.group("gr", "panel", 520, 385, 450, 285, "Graph: nodes + relationships")
-    d.box("ga", 560, 430, 100, 40, "Asha", fill="#EEF2FF", stroke="#818CF8", header=True)
-    d.box("gb", 800, 430, 100, 40, "Ravi", fill="#EEF2FF", stroke="#818CF8", header=True)
-    d.box("gc", 560, 560, 100, 40, "Meera", fill="#EEF2FF", stroke="#818CF8", header=True)
+    d.box("ga", 560, 430, 100, 40, "Ben", fill="#EEF2FF", stroke="#818CF8", header=True)
+    d.box("gb", 800, 430, 100, 40, "Pavan", fill="#EEF2FF", stroke="#818CF8", header=True)
+    d.box("gc", 560, 560, 100, 40, "Anna", fill="#EEF2FF", stroke="#818CF8", header=True)
     d.box("gp", 800, 560, 120, 40, "Product #7", fill="#ECFEFF", stroke="#67E8F9", header=True)
     d.edge("ga", "gb", "FOLLOWS")
     d.edge("gb", "gp", "BOUGHT")
@@ -46,12 +46,12 @@ def build(OUT):
 
     # 2. A transaction ---------------------------------------------------------------
     d = Diagram("acid-transfer", "A transaction: all steps happen, or none do", 1000, 440,
-                "Transfer ₹500 from Asha to Ravi. A crash halfway must not lose or create money.")
+                "Transfer ₹500 from Ben to Pavan. A crash halfway must not lose or create money.")
     d.box("begin", 40, 180, 110, 50, "BEGIN", fill="#EEF2FF", stroke="#818CF8", color="#3730A3", header=True)
-    d.box("debit", 200, 170, 200, 70, "UPDATE accounts\nSET balance = balance − 500\nWHERE id = 'Asha'", fill="#FFFFFF", stroke="#94A3B8", mono=True, size=10)
-    d.box("credit", 450, 170, 200, 70, "UPDATE accounts\nSET balance = balance + 500\nWHERE id = 'Ravi'", fill="#FFFFFF", stroke="#94A3B8", mono=True, size=10)
+    d.box("debit", 200, 170, 200, 70, "UPDATE accounts\nSET balance = balance − 500\nWHERE id = 'Ben'", fill="#FFFFFF", stroke="#94A3B8", mono=True, size=10)
+    d.box("credit", 450, 170, 200, 70, "UPDATE accounts\nSET balance = balance + 500\nWHERE id = 'Pavan'", fill="#FFFFFF", stroke="#94A3B8", mono=True, size=10)
     d.box("commit", 720, 90, 240, 70, "COMMIT\nboth changes become permanent\nand visible together", **OKBOX)
-    d.box("rollback", 720, 270, 240, 70, "ROLLBACK (or crash)\nneither change happened;\nAsha still has her ₹500", **BADBOX)
+    d.box("rollback", 720, 270, 240, 70, "ROLLBACK (or crash)\nneither change happened;\nBen still has his ₹500", **BADBOX)
     d.edge("begin", "debit")
     d.edge("debit", "credit")
     d.edge("credit", "commit", "all OK", color=GOOD)
@@ -67,27 +67,27 @@ def build(OUT):
     d.box("i1", 120, 190, 200, 44, "[ b…  |  d… ]", fill="#F5F3FF", stroke="#A78BFA", mono=True)
     d.box("i2", 400, 190, 200, 44, "[ i…  |  m… ]", fill="#F5F3FF", stroke="#A78BFA", mono=True)
     d.box("i3", 680, 190, 200, 44, "[ r…  |  t… ]", fill="#F5F3FF", stroke="#A78BFA", mono=True)
-    d.box("l1", 330, 300, 160, 70, "leaf\njack@… → row 812\njane@… → row 17", fill="#FFFFFF", stroke="#94A3B8", mono=True, header=True, size=11)
-    d.box("l2", 510, 300, 160, 70, "leaf\nkiran@… → row 4\nlena@…  → row 93", fill="#FFFFFF", stroke="#94A3B8", mono=True, header=True, size=11)
-    d.box("table", 330, 430, 340, 90, "users table (heap)\nrow 17:  jane@x.com | Jane | Pune\nrow 812: jack@y.com | Jack | Goa", **TABLE)
-    d.edge("root", "i2", "g ≤ 'jane' < p", color=HOT, width=2.2)
+    d.box("l1", 330, 300, 160, 70, "leaf\njerome@… → row 17\nkiran@… → row 812", fill="#FFFFFF", stroke="#94A3B8", mono=True, header=True, size=11)
+    d.box("l2", 510, 300, 160, 70, "leaf\nkunal@… → row 4\nlena@…  → row 93", fill="#FFFFFF", stroke="#94A3B8", mono=True, header=True, size=11)
+    d.box("table", 330, 430, 340, 90, "users table (heap)\nrow 17:  jerome@x.com | Jerome | Pune\nrow 812: kiran@y.com  | Kiran  | Goa", **TABLE)
+    d.edge("root", "i2", "g ≤ 'jerome' < p", color=HOT, width=2.2)
     d.edge("root", "i1", arrow=False, color="#CBD5E1")
     d.edge("root", "i3", arrow=False, color="#CBD5E1")
-    d.edge("i2", "l1", "i ≤ 'jane' < m", color=HOT, width=2.2)
+    d.edge("i2", "l1", "i ≤ 'jerome' < m", color=HOT, width=2.2)
     d.edge("i2", "l2", arrow=False, color="#CBD5E1")
     d.edge("l1", "table", "row 17", color=HOT, width=2.2)
-    d.box("q", 40, 400, 260, 120, "WHERE email = 'jane@x.com'\n\nWith index: ~3–4 page reads\nWithout: full table scan of\nevery row (millions)", **WARN)
+    d.box("q", 40, 400, 260, 120, "WHERE email = 'jerome@x.com'\n\nWith index: ~3–4 page reads\nWithout: full table scan of\nevery row (millions)", **WARN)
     d.box("cost", 700, 400, 270, 120, "The price of an index\n• extra storage\n• every INSERT/UPDATE/DELETE\n  must also update the index\n• index only what you query", **WARN)
     d.write(OUT)
 
     # 4. Normalization ----------------------------------------------------------------
     d = Diagram("normalization", "Normalization: split repeated data into its own tables", 1000, 560,
                 "Before: customer and product details repeat on every order row. After: each fact is stored once.")
-    d.box("flat", 30, 90, 940, 120, "orders_flat  (not normalized)\norder_id | customer_name | customer_email | product   | price | qty\n901      | Asha          | asha@x.com     | Keyboard  | 1200  | 1\n902      | Asha          | asha@x.com     | Mouse     | 450   | 2\n903      | Ravi          | ravi@y.com     | Keyboard  | 1200  | 1",
+    d.box("flat", 30, 90, 940, 120, "orders_flat  (not normalized)\norder_id | customer_name | customer_email | product   | price | qty\n901      | Ben           | ben@x.com      | Keyboard  | 1200  | 1\n902      | Ben           | ben@x.com      | Mouse     | 450   | 2\n903      | Pavan         | pavan@y.com    | Keyboard  | 1200  | 1",
           **TABLE)
-    d.note(500, 232, "Asha's email is stored twice: change it in one row and forget the other → inconsistent data (update anomaly)",
+    d.note(500, 232, "Ben's email is stored twice: change it in one row and forget the other → inconsistent data (update anomaly)",
            anchor="middle", color="#B91C1C")
-    d.box("cust", 30, 290, 220, 90, "customers\nid | name | email\n1  | Asha | asha@x.com\n2  | Ravi | ravi@y.com", **TABLE)
+    d.box("cust", 30, 290, 220, 90, "customers\nid | name  | email\n1  | Ben   | ben@x.com\n2  | Pavan | pavan@y.com", **TABLE)
     d.box("ord", 300, 290, 200, 90, "orders\nid  | customer_id\n901 | 1\n902 | 1", **TABLE)
     d.box("item", 550, 290, 200, 90, "order_items\norder_id | product_id | qty\n901      | 7          | 1\n902      | 8          | 2", **TABLE)
     d.box("prod", 790, 290, 180, 90, "products\nid | name     | price\n7  | Keyboard | 1200\n8  | Mouse    | 450", **TABLE)
