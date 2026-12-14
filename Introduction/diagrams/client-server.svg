@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The client–server model</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">A client asks, a server answers. Almost everything on the web is this conversation, repeated billions of times.</text>
+<rect x="250" y="380" width="330" height="70" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="260" y="411.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">GET /products/42 HTTP/1.1</text>
+<text x="260" y="427.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">Host: shop.example.com</text>
+<rect x="600" y="380" width="370" height="70" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="610" y="411.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">HTTP/1.1 200 OK</text>
+<text x="610" y="427.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">{"id": 42, "name": "Keyboard", "price": 1200}</text>
+<polyline points="122.0,158.1 324.0,217.9" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="195.6" y="178.0" width="54.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="223.0" y="193.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">request</text>
+<polyline points="122.0,306.7 324.0,239.3" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="195.6" y="263.0" width="54.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="223.0" y="278.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">request</text>
+<polyline points="392.0,219.5 470.0,200.0 594.0,224.5" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="475.8" y="202.2" width="112.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="532.0" y="217.2469135802469" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">GET /products/42</text>
+<polyline points="594.0,245.6 470.0,290.0 392.0,246.8" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="485.4" y="257.8" width="93.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="532.0" y="272.8024691358025" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">200 OK + data</text>
+<polyline points="670.0,231.4 854.0,228.5" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)" marker-start="url(#arrg)"/>
+<rect x="718.6" y="220.0" width="86.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="762.0" y="234.96875" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">read / write</text>
+<svg x="60" y="120" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#475569"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M4 8h16" />
+  <path d="M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z" />
+  <path d="M8 4v4" /></g></svg>
+<text x="88.0" y="192" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Client: web browser</text>
+<svg x="60" y="290" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#475569"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14z" />
+  <path d="M11 4h2" />
+  <path d="M12 17v.01" /></g></svg>
+<text x="88.0" y="362" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Client: mobile app</text>
+<svg x="330" y="200" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#2563EB"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M3.6 9h16.8" />
+  <path d="M3.6 15h16.8" />
+  <path d="M11.5 3a17 17 0 0 0 0 18" />
+  <path d="M12.5 3a17 17 0 0 1 0 18" /></g></svg>
+<text x="358.0" y="272" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">The internet</text>
+<svg x="600" y="200" width="64" height="64" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#EA580C"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M3 12m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" />
+  <path d="M7 8l0 .01" />
+  <path d="M7 16l0 .01" /></g></svg>
+<text x="632.0" y="280" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Server</text><text x="632.0" y="295" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">(a computer that</text><text x="632.0" y="310" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">never sleeps)</text>
+<svg x="860" y="200" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#C026D3"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g></svg>
+<text x="888.0" y="272" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Database</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="429" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">What happens when you tap "View product"</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Seven small steps. Every later topic (DNS, load balancers, caches, databases) speeds up or protects one of them.</text>
+<rect x="40" y="100" width="160" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="120.0" y="135.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">1. You tap</text>
+<text x="120.0" y="152.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">the button</text>
+<rect x="300" y="100" width="160" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="380.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">2. App finds the</text>
+<text x="380.0" y="144.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">server's address</text>
+<text x="380.0" y="161.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">(DNS)</text>
+<rect x="560" y="100" width="160" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="640.0" y="135.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">3. Request travels</text>
+<text x="640.0" y="152.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">over the internet</text>
+<rect x="820" y="100" width="160" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="900.0" y="135.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">4. Server runs</text>
+<text x="900.0" y="152.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">your code</text>
+<rect x="820" y="270" width="160" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="900.0" y="305.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">5. Code asks the</text>
+<text x="900.0" y="322.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">database</text>
+<rect x="560" y="270" width="160" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="640.0" y="305.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">6. Server sends</text>
+<text x="640.0" y="322.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">the response</text>
+<rect x="300" y="270" width="160" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="380.0" y="305.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">7. App shows</text>
+<text x="380.0" y="322.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">the product</text>
+<rect x="40" y="270" width="200" height="120" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="50" y="300.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Typical total:</text>
+<text x="50" y="317.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">100–500 ms.</text>
+<text x="50" y="334.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Goal of system design:</text>
+<text x="50" y="351.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">keep it fast and working</text>
+<text x="50" y="368.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">for millions of users.</text>
+<polyline points="203.0,140.0 297.0,140.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="463.0,140.0 557.0,140.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="723.0,140.0 817.0,140.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="900.0,183.0 900.0,267.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="817.0,310.0 723.0,310.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="557.0,310.0 463.0,310.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+</svg>

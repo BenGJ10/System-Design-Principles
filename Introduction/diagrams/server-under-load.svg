@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">What "too much load" looks like</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">A server can only work on so many requests at once. Extra requests wait in a queue, and waiting is what users feel as slowness.</text>
+<rect x="200" y="150" width="300" height="110" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="210" y="168" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Waiting queue (grows and grows)</text>
+<rect x="560" y="75" width="220" height="300" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="570" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Server: 8 workers busy</text>
+<rect x="215" y="185" width="38" height="50" rx="7" fill="#FDF2F8" stroke="#F9A8D4" stroke-width="1.4"/>
+<text x="234.0" y="213.6" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#9D174D" text-anchor="middle" xml:space="preserve">req</text>
+<rect x="262" y="185" width="38" height="50" rx="7" fill="#FDF2F8" stroke="#F9A8D4" stroke-width="1.4"/>
+<text x="281.0" y="213.6" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#9D174D" text-anchor="middle" xml:space="preserve">req</text>
+<rect x="309" y="185" width="38" height="50" rx="7" fill="#FDF2F8" stroke="#F9A8D4" stroke-width="1.4"/>
+<text x="328.0" y="213.6" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#9D174D" text-anchor="middle" xml:space="preserve">req</text>
+<rect x="356" y="185" width="38" height="50" rx="7" fill="#FDF2F8" stroke="#F9A8D4" stroke-width="1.4"/>
+<text x="375.0" y="213.6" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#9D174D" text-anchor="middle" xml:space="preserve">req</text>
+<rect x="403" y="185" width="38" height="50" rx="7" fill="#FDF2F8" stroke="#F9A8D4" stroke-width="1.4"/>
+<text x="422.0" y="213.6" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#9D174D" text-anchor="middle" xml:space="preserve">req</text>
+<rect x="450" y="185" width="38" height="50" rx="7" fill="#FDF2F8" stroke="#F9A8D4" stroke-width="1.4"/>
+<text x="469.0" y="213.6" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#9D174D" text-anchor="middle" xml:space="preserve">req</text>
+<rect x="575" y="330" width="190" height="34" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="670.0" y="351.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve">can finish ~600 req/s</text>
+<rect x="810" y="120" width="170" height="210" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="820" y="152.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Effects</text>
+<text x="820" y="169.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">• wait time grows</text>
+<text x="820" y="186.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">• timeouts</text>
+<text x="820" y="203.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">• errors (503)</text>
+<text x="820" y="220.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">• memory fills</text>
+<text x="820" y="237.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">• server crashes</text>
+<text x="820" y="254.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve"></text>
+<text x="820" y="271.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">Fix: a bigger</text>
+<text x="820" y="288.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">server, or more</text>
+<text x="820" y="305.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">servers</text>
+<polyline points="102.0,216.4 197.0,212.1" fill="none" stroke="#EA580C" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="503.0,214.6 557.0,217.9" fill="none" stroke="#EA580C" stroke-width="1.6" marker-end="url(#arrg)"/>
+<svg x="40" y="190" width="56" height="56" viewBox="0 0 48 48"><path fill="#242f3e" fill-rule="evenodd" d="M28.639 9.286c0-2.915 2.413-5.286 5.38-5.286s5.378 2.371 5.378 5.286-2.412 5.286-5.378 5.286-5.38-2.371-5.38-5.286m11.524 7.048a11.7 11.7 0 0 0-2.035-1.001c1.97-1.31 3.269-3.531 3.269-6.047 0-4.017-3.31-7.286-7.378-7.286-4.069 0-7.38 3.269-7.38 7.286 0 2.51 1.293 4.728 3.256 6.039a11.9 11.9 0 0 0-3.546 2.1l1.303 1.518A9.77 9.77 0 0 1 34 16.572c1.802 0 3.569.505 5.109 1.461 2.74 1.702 4.538 4.692 4.844 7.967H34v2h11a1 1 0 0 0 1-1c0-4.343-2.236-8.43-5.837-10.666M8.639 9.286C8.639 6.371 11.052 4 14.019 4s5.378 2.371 5.378 5.286-2.412 5.286-5.378 5.286-5.38-2.371-5.38-5.286M14 26H4.046C4.53 20.717 8.81 16.572 14 16.572c1.802 0 3.569.505 5.109 1.461.432.269.849.575 1.24.91l1.303-1.517a11.71 11.71 0 0 0-3.524-2.093c1.97-1.31 3.269-3.531 3.269-6.047 0-4.017-3.31-7.286-7.378-7.286-4.069 0-7.38 3.269-7.38 7.286 0 2.515 1.298 4.737 3.268 6.046C5.302 17.071 2 21.638 2 27a1 1 0 0 0 1 1h11zm.046 18c.484-5.283 4.764-9.428 9.954-9.428 1.802 0 3.569.505 5.109 1.461 2.74 1.702 4.538 4.692 4.844 7.967zm4.593-16.714c0-2.915 2.413-5.286 5.38-5.286s5.378 2.371 5.378 5.286-2.412 5.286-5.378 5.286-5.38-2.371-5.38-5.286m11.524 7.048a11.7 11.7 0 0 0-2.035-1.001c1.97-1.31 3.269-3.531 3.269-6.047 0-4.017-3.31-7.286-7.378-7.286-4.069 0-7.38 3.269-7.38 7.286 0 2.515 1.298 4.737 3.268 6.046C15.302 35.071 12 39.638 12 45a1 1 0 0 0 1 1h22a1 1 0 0 0 1-1c0-4.343-2.236-8.43-5.837-10.666"/></svg>
+<text x="68.0" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">1,000 requests</text><text x="68.0" y="277" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">per second arrive</text>
+<svg x="590" y="110" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0F766E"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M5 5m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" />
+  <path d="M9 9h6v6h-6z" />
+  <path d="M3 10h2" />
+  <path d="M3 14h2" />
+  <path d="M10 3v2" />
+  <path d="M14 3v2" />
+  <path d="M21 10h-2" />
+  <path d="M21 14h-2" />
+  <path d="M14 21v-2" />
+  <path d="M10 21v-2" /></g></svg>
+<text x="612.0" y="170" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">busy</text>
+<svg x="690" y="110" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0F766E"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M5 5m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" />
+  <path d="M9 9h6v6h-6z" />
+  <path d="M3 10h2" />
+  <path d="M3 14h2" />
+  <path d="M10 3v2" />
+  <path d="M14 3v2" />
+  <path d="M21 10h-2" />
+  <path d="M21 14h-2" />
+  <path d="M14 21v-2" />
+  <path d="M10 21v-2" /></g></svg>
+<text x="712.0" y="170" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">busy</text>
+<svg x="590" y="220" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0F766E"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M5 5m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" />
+  <path d="M9 9h6v6h-6z" />
+  <path d="M3 10h2" />
+  <path d="M3 14h2" />
+  <path d="M10 3v2" />
+  <path d="M14 3v2" />
+  <path d="M21 10h-2" />
+  <path d="M21 14h-2" />
+  <path d="M14 21v-2" />
+  <path d="M10 21v-2" /></g></svg>
+<text x="612.0" y="280" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">busy</text>
+<svg x="690" y="220" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0F766E"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M5 5m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" />
+  <path d="M9 9h6v6h-6z" />
+  <path d="M3 10h2" />
+  <path d="M3 14h2" />
+  <path d="M10 3v2" />
+  <path d="M14 3v2" />
+  <path d="M21 10h-2" />
+  <path d="M21 14h-2" />
+  <path d="M14 21v-2" />
+  <path d="M10 21v-2" /></g></svg>
+<text x="712.0" y="280" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">busy</text>
+</svg>

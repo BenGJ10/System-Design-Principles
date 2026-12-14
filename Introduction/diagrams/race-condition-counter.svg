@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A race condition: two threads, one counter</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Both threads read the same old value before either writes. One update is lost.</text>
+<rect x="40" y="80" width="200" height="40" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="140.0" y="104.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">Thread A</text>
+<rect x="760" y="80" width="200" height="40" rx="7" fill="#ECFEFF" stroke="#67E8F9" stroke-width="1.4"/>
+<text x="860.0" y="104.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#155E75" text-anchor="middle" xml:space="preserve">Thread B</text>
+<rect x="400" y="80" width="200" height="40" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="500.0" y="104.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">likes = 10</text>
+<rect x="40" y="140" width="200" height="44" rx="7" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="140.0" y="166.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#3730A3" text-anchor="middle" xml:space="preserve">read likes → 10</text>
+<rect x="400" y="140" width="200" height="44" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="500.0" y="166.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">10</text>
+<rect x="760" y="200" width="200" height="44" rx="7" fill="#FFFFFF" stroke="#67E8F9" stroke-width="1.4"/>
+<text x="860.0" y="226.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#155E75" text-anchor="middle" xml:space="preserve">read likes → 10</text>
+<rect x="400" y="200" width="200" height="44" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="500.0" y="226.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">10</text>
+<rect x="40" y="260" width="200" height="44" rx="7" fill="#FFFFFF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="140.0" y="286.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#3730A3" text-anchor="middle" xml:space="preserve">write 10 + 1 = 11</text>
+<rect x="400" y="260" width="200" height="44" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="500.0" y="286.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#334155" text-anchor="middle" xml:space="preserve">11</text>
+<rect x="760" y="320" width="200" height="44" rx="7" fill="#FFFFFF" stroke="#67E8F9" stroke-width="1.4"/>
+<text x="860.0" y="346.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#155E75" text-anchor="middle" xml:space="preserve">write 10 + 1 = 11</text>
+<rect x="400" y="320" width="200" height="44" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="500.0" y="346.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">11 ❌ (should be 12)</text>
+<text x="500" y="400" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle">Fix: make read-and-update one atomic step (UPDATE posts SET likes = likes + 1), or use a lock.</text>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The retry problem, and how an idempotency key fixes it</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The network lost the response, not the request. A blind retry charges twice; a retry with the same key is harmless.</text>
+<rect x="30" y="75" width="455" height="420" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">Without idempotency: charged twice</text>
+<rect x="515" y="75" width="455" height="420" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="525" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">With an idempotency key: charged once</text>
+<rect x="50" y="105" width="100" height="36" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="100.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">App</text>
+<rect x="355" y="105" width="120" height="36" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="415.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Payment API</text>
+<rect x="99" y="350" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="100.0" y="355.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="350" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="415.0" y="355.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="99" y="174" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="100.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="174" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="415.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="224" width="2" height="2" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="415.0" y="229.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="155" y="212" width="80" height="26" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="195.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕ lost</text>
+<rect x="99" y="274" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="100.0" y="279.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="274" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="415.0" y="279.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="414" y="324" width="2" height="2" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="415.0" y="329.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="99" y="324" width="2" height="2" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="100.0" y="329.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="50" y="375" width="415" height="100" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="60" y="420.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">The server can't tell a retry from a new payment.</text>
+<text x="60" y="437.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">Result: ₹1,000 charged.</text>
+<rect x="535" y="105" width="100" height="36" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="585.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">App</text>
+<rect x="840" y="105" width="120" height="36" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.4"/>
+<text x="900.0" y="127.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#065F46" text-anchor="middle" xml:space="preserve">Payment API</text>
+<rect x="584" y="350" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="585.0" y="355.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="350" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="900.0" y="355.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="584" y="174" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="585.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="174" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="900.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="224" width="2" height="2" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="900.0" y="229.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="640" y="212" width="80" height="26" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="680.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕ lost</text>
+<rect x="584" y="274" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="585.0" y="279.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="274" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="900.0" y="279.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="899" y="324" width="2" height="2" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="900.0" y="329.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="584" y="324" width="2" height="2" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="585.0" y="329.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="535" y="375" width="415" height="100" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545" y="412.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">The server remembers K7 and returns the saved</text>
+<text x="545" y="429.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">result without charging again.</text>
+<text x="545" y="446.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Result: ₹500 charged.</text>
+<polyline points="100.0,144.0 100.0,347.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="415.0,144.0 415.0,347.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="104.0,175.0 411.0,175.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="210.9" y="165.0" width="93.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="180.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">① charge ₹500</text>
+<polyline points="411.0,225.0 238.0,225.0" fill="none" stroke="#16A34A" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="258.7" y="215.0" width="131.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="324.5" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">② charged ✓ → reply</text>
+<polyline points="104.0,275.0 411.0,275.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="143.7" y="265.0" width="227.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="280.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">③ timed out, so retry: charge ₹500</text>
+<polyline points="411.0,325.0 104.0,325.0" fill="none" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="204.5" y="315.0" width="106.0" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="257.5" y="330.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">④ charged AGAIN</text>
+<polyline points="585.0,144.0 585.0,347.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="900.0,144.0 900.0,347.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="589.0,175.0 896.0,175.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="670.3" y="165.0" width="144.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="742.5" y="180.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">① charge ₹500, key=K7</text>
+<polyline points="896.0,225.0 723.0,225.0" fill="none" stroke="#16A34A" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="743.7" y="215.0" width="131.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="809.5" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">② charged ✓ → reply</text>
+<polyline points="589.0,275.0 896.0,275.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="647.9" y="265.0" width="189.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="742.5" y="280.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">③ retry: charge ₹500, key=K7</text>
+<polyline points="896.0,325.0 589.0,325.0" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="638.3" y="315.0" width="208.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="742.5" y="330.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">④ "already did K7" → same reply</text>
+</svg>

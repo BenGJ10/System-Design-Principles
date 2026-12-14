@@ -6,6 +6,8 @@ CHAPTER_DIR = "Introduction"
 
 def build(OUT):
     _build(OUT)
+    import introduction_basics
+    introduction_basics.build(OUT)
 
 
 def _build(OUT):
