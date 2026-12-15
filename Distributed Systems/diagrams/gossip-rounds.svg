@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="399" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Gossip: news spreads like a rumour</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Every round, each node that knows passes the news to one random node. No central server, and it reaches everyone fast.</text>
+<rect x="30" y="80" width="215" height="215" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Round 0: 1 of 16 know</text>
+<rect x="272" y="80" width="215" height="215" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="282" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Round 1: 2 of 16 know</text>
+<rect x="514" y="80" width="215" height="215" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="524" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Round 2: 4 of 16 know</text>
+<rect x="756" y="80" width="215" height="215" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="766" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Round 3: 8 of 16 know</text>
+<rect x="62" y="120" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="77.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="102" y="120" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="117.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="142" y="120" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="157.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="182" y="120" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="197.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="62" y="160" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="77.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="102" y="160" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="117.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="142" y="160" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="157.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="182" y="160" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="197.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="62" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="77.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="102" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="117.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="142" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="157.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="182" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="197.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="62" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="77.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="102" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="117.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="142" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="157.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="182" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="197.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="304" y="120" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="319.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="344" y="120" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="359.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="384" y="120" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="399.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="424" y="120" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="439.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="304" y="160" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="319.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="344" y="160" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="359.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="384" y="160" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="399.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="424" y="160" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="439.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="304" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="319.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="344" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="359.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="384" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="399.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="424" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="439.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="304" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="319.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="344" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="359.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="384" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="399.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="424" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="439.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="546" y="120" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="561.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="586" y="120" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="601.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="626" y="120" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="641.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="666" y="120" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="681.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="546" y="160" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="561.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="586" y="160" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="601.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="626" y="160" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="641.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="666" y="160" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="681.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="546" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="561.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="586" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="601.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="626" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="641.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="666" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="681.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="546" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="561.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="586" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="601.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="626" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="641.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="666" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="681.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="788" y="120" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="803.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="828" y="120" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="843.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="868" y="120" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="883.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="908" y="120" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="923.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="788" y="160" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="803.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="828" y="160" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="843.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="868" y="160" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="883.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="908" y="160" width="30" height="30" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="923.0" y="179.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="788" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="803.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="828" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="843.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="868" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="883.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="908" y="200" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="923.0" y="219.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="788" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="803.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="828" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="843.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="868" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="883.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="908" y="240" width="30" height="30" rx="7" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="923.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="30" y="315" width="940" height="60" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="40" y="340.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Round 4: all 16 know. With N nodes it takes about log₂ N rounds: 1,000 nodes in ~10 rounds, a million in ~20.</text>
+<text x="40" y="357.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Used for cluster membership and failure detection in Cassandra, Consul and Redis Cluster.</text>
+<text x="988" y="391" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

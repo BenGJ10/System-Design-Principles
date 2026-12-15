@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="479" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Lamport clocks: counters that respect cause and effect</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each process keeps a counter. Messages carry it. If event a caused event b, a's number is always smaller.</text>
+<rect x="100" y="130" width="860" height="2" rx="7" fill="#CBD5E1" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="530.0" y="135.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="100" y="230" width="860" height="2" rx="7" fill="#CBD5E1" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="530.0" y="235.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="100" y="330" width="860" height="2" rx="7" fill="#CBD5E1" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="530.0" y="335.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="162" y="114" width="36" height="32" rx="7" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="180.0" y="134.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="302" y="114" width="36" height="32" rx="7" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="320.0" y="134.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="742" y="114" width="36" height="32" rx="7" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="760.0" y="134.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="212" y="214" width="36" height="32" rx="7" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="230.0" y="234.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="432" y="214" width="36" height="32" rx="7" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.4"/>
+<text x="450.0" y="234.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">3</text>
+<rect x="552" y="214" width="36" height="32" rx="7" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="570.0" y="234.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="272" y="314" width="36" height="32" rx="7" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="290.0" y="334.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="682" y="314" width="36" height="32" rx="7" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.4"/>
+<text x="700.0" y="334.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="832" y="314" width="36" height="32" rx="7" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="850.0" y="334.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="30" y="400" width="940" height="60" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="40" y="425.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Rules: ① add 1 before every event  ② send your counter with every message  ③ on receiving: counter = max(mine, the message's) + 1</text>
+<text x="40" y="442.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">P1's event 3 and P2's event 3 are concurrent: neither caused the other, and the counters alone can't tell you that (vector clocks can).</text>
+<polyline points="341.0,146.2 429.0,213.8" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="341.6" y="170.0" width="86.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="385.0" y="185.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">m1 carries 2</text>
+<polyline points="591.0,246.2 679.0,313.8" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="591.6" y="270.0" width="86.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="635.0" y="285.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">m2 carries 4</text>
+<text x="40" y="135" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">P1</text>
+<text x="40" y="235" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">P2</text>
+<text x="40" y="335" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F172A" text-anchor="start">P3</text>
+<text x="450" y="280" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#16A34A" text-anchor="middle">max(1, 2) + 1 = 3</text>
+<text x="700" y="380" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#16A34A" text-anchor="middle">max(1, 4) + 1 = 5</text>
+<text x="988" y="471" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
