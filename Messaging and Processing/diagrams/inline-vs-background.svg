@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="489" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Doing everything in the request vs doing it in the background</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Same work, same total effort. The difference is how long Ben stares at a spinner.</text>
+<rect x="150.0" y="95" width="40.5" height="36" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="170.25" y="117.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">save</text>
+<rect x="190.5" y="95" width="243.00000000000003" height="36" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="312.0" y="117.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">send email</text>
+<rect x="433.5" y="95" width="405.0" height="36" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="636.0" y="117.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">make invoice PDF</text>
+<rect x="838.5" y="95" width="108.0" height="36" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="892.5" y="117.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">warehouse</text>
+<rect x="150.0" y="205" width="40.5" height="36" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="170.25" y="227.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">save</text>
+<rect x="190.5" y="205" width="8.100000000000001" height="36" rx="7" fill="#FCD34D" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="194.55" y="227.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="198.6" y="265" width="243.00000000000003" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="320.1" y="287.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">worker: send email</text>
+<rect x="198.6" y="311" width="405.0" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="401.1" y="333.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">worker: make invoice PDF</text>
+<rect x="198.6" y="357" width="189.0" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="293.1" y="379.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">worker: notify warehouse</text>
+<rect x="150" y="400" width="810.0" height="1" rx="7" fill="#CBD5E1" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="555.0" y="404.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="30" y="440" width="940" height="34" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="40" y="461.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Rule of thumb: if the user doesn't need the result to see the next screen, do it in a background job.</text>
+<text x="30" y="118" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Inline</text>
+<text x="946.5" y="155" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#DC2626" text-anchor="end">Ben waits 2.95 s</text>
+<text x="30" y="228" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Background</text>
+<text x="207.3" y="228" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#16A34A" text-anchor="start">← enqueue 3 jobs, reply to Ben at 0.18 s</text>
+<text x="150.0" y="420" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">0.0 s</text>
+<text x="285.0" y="420" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">0.5 s</text>
+<text x="420.0" y="420" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">1.0 s</text>
+<text x="555.0" y="420" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">1.5 s</text>
+<text x="690.0" y="420" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">2.0 s</text>
+<text x="825.0" y="420" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">2.5 s</text>
+<text x="960.0" y="420" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">3.0 s</text>
+<text x="988" y="481" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

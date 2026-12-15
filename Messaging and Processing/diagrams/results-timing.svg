@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Batch vs stream: when do the results arrive?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The same events, processed two ways. Batch waits and does them all at once; stream handles each one as it arrives.</text>
+<rect x="254.0" y="100" width="14" height="28" rx="7" fill="#93C5FD" stroke="#2563EB" stroke-width="1.4"/>
+<text x="261.0" y="118.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="256.0" y="175" width="14" height="28" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="263.0" y="193.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="306.0" y="100" width="14" height="28" rx="7" fill="#93C5FD" stroke="#2563EB" stroke-width="1.4"/>
+<text x="313.0" y="118.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="308.0" y="175" width="14" height="28" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="315.0" y="193.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="384.0" y="100" width="14" height="28" rx="7" fill="#93C5FD" stroke="#2563EB" stroke-width="1.4"/>
+<text x="391.0" y="118.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="386.0" y="175" width="14" height="28" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="393.0" y="193.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="462.0" y="100" width="14" height="28" rx="7" fill="#93C5FD" stroke="#2563EB" stroke-width="1.4"/>
+<text x="469.0" y="118.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="464.0" y="175" width="14" height="28" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="471.0" y="193.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="488.0" y="100" width="14" height="28" rx="7" fill="#93C5FD" stroke="#2563EB" stroke-width="1.4"/>
+<text x="495.0" y="118.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="490.0" y="175" width="14" height="28" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="497.0" y="193.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="566.0" y="100" width="14" height="28" rx="7" fill="#93C5FD" stroke="#2563EB" stroke-width="1.4"/>
+<text x="573.0" y="118.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="568.0" y="175" width="14" height="28" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="575.0" y="193.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="618.0" y="100" width="14" height="28" rx="7" fill="#93C5FD" stroke="#2563EB" stroke-width="1.4"/>
+<text x="625.0" y="118.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="620.0" y="175" width="14" height="28" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="627.0" y="193.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="670.0" y="100" width="14" height="28" rx="7" fill="#93C5FD" stroke="#2563EB" stroke-width="1.4"/>
+<text x="677.0" y="118.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="672.0" y="175" width="14" height="28" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="679.0" y="193.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="722.0" y="100" width="14" height="28" rx="7" fill="#93C5FD" stroke="#2563EB" stroke-width="1.4"/>
+<text x="729.0" y="118.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="724.0" y="175" width="14" height="28" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="731.0" y="193.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="800.0" y="100" width="14" height="28" rx="7" fill="#93C5FD" stroke="#2563EB" stroke-width="1.4"/>
+<text x="807.0" y="118.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="802.0" y="175" width="14" height="28" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="809.0" y="193.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="911.0" y="250" width="39.0" height="28" rx="7" fill="#FCD34D" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="930.5" y="268.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="235" y="315" width="728.0" height="1" rx="7" fill="#CBD5E1" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="599.0" y="319.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="30" y="380" width="455" height="70" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="40" y="402.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Batch</text>
+<text x="40" y="419.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Efficient for big jobs; answers hours late.</text>
+<text x="40" y="436.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Reports, billing, search indexes, ML training.</text>
+<rect x="515" y="380" width="455" height="70" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="525" y="402.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Stream</text>
+<text x="525" y="419.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Answers in seconds; harder to build and run.</text>
+<text x="525" y="436.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Fraud checks, live dashboards, alerts.</text>
+<text x="30" y="120" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Events (orders)</text>
+<text x="30" y="195" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Stream: each within seconds</text>
+<text x="30" y="270" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Batch: nightly job</text>
+<text x="903.0" y="269" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="end">all of yesterday at 02:00 →</text>
+<text x="235.0" y="335" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">00:00</text>
+<text x="391.0" y="335" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">06:00</text>
+<text x="547.0" y="335" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">12:00</text>
+<text x="703.0" y="335" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">18:00</text>
+<text x="859.0" y="335" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">00:00</text>
+<text x="963.0" y="335" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">04:00</text>
+<text x="547.0" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">day 1</text>
+<text x="911.0" y="355" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">day 2</text>
+<text x="988" y="461" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

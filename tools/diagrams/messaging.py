@@ -23,7 +23,7 @@ def queue_box(d, qid, x, y, w, label, msgs, h=64):
         d.box(f"{qid}_m{i}", x + 10 + i * (mw + gap), y + 30, mw, h - 20, m, **MSG)
 
 
-def build(OUT):
+def _build(OUT):
     # 1. Sync vs async ------------------------------------------------------------------
     d = Diagram("sync-vs-async", "Synchronous call chain vs asynchronous with a queue", 1000, 520,
                 "Placing an order. Sync: the user waits for every step. Async: the user waits only for what's essential.")
@@ -346,3 +346,9 @@ def build(OUT):
     for t in ("pay", "inv", "mail", "srch", "bi"):
         d.edge("bus", t)
     d.write(OUT)
+
+
+def build(OUT):
+    _build(OUT)
+    import messaging_basics
+    messaging_basics.build(OUT)

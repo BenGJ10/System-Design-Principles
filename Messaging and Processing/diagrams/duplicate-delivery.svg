@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="479" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">How the same message gets processed twice</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The broker can't tell "the consumer crashed after doing the work" from "it crashed before". So it delivers again.</text>
+<rect x="70" y="85" width="140" height="36" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="140.0" y="107.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">Broker</text>
+<rect x="139" y="399" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="140.0" y="404.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="450" y="85" width="140" height="36" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="520.0" y="107.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">Consumer</text>
+<rect x="519" y="399" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="520.0" y="404.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="139" y="159" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="140.0" y="164.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="519" y="159" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="520.0" y="164.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="440" y="190" width="160" height="32" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="520.0" y="210.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">② charged ✓</text>
+<rect x="440" y="235" width="160" height="32" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="520.0" y="255.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">③ crash before ack ✕</text>
+<rect x="139" y="299" width="2" height="2" rx="7" fill="#EA580C" stroke="#EA580C" stroke-width="1.4"/>
+<text x="140.0" y="304.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="519" y="299" width="2" height="2" rx="7" fill="#EA580C" stroke="#EA580C" stroke-width="1.4"/>
+<text x="520.0" y="304.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="430" y="330" width="180" height="32" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="520.0" y="350.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">⑤ charged twice?!</text>
+<rect x="660" y="140" width="310" height="230" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="670" y="199.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">The fix: idempotent consumers</text>
+<text x="670" y="216.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Give every message a unique ID.</text>
+<text x="670" y="233.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">In the same transaction as the</text>
+<text x="670" y="250.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">work, record "msg 77 done".</text>
+<text x="670" y="267.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve"></text>
+<text x="670" y="284.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">On a repeat, the consumer sees</text>
+<text x="670" y="301.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">msg 77 is already done and just</text>
+<text x="670" y="318.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">acks it, without charging again.</text>
+<rect x="30" y="420" width="940" height="40" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="40" y="444.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">This is why most brokers promise at-least-once delivery: never lost, but sometimes repeated.</text>
+<polyline points="140.0,124.0 140.0,396.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="520.0,124.0 520.0,396.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="144.0,160.0 516.0,160.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="245.0" y="150.0" width="170.0" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="330.0" y="165.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">① msg 77: charge Ben ₹500</text>
+<polyline points="144.0,300.0 516.0,300.0" fill="none" stroke="#EA580C" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="225.8" y="290.0" width="208.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="330.0" y="305.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">④ no ack in 30 s → msg 77 again</text>
+<text x="988" y="471" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
