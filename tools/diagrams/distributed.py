@@ -25,7 +25,7 @@ def anchor(d, k, x, y, color="#94A3B8"):
     d.box(k, x - 1, y - 1, 2, 2, "", fill=color, stroke=color)
 
 
-def build(OUT):
+def _build(OUT):
     # ---------------------------------------------------------------- lesson 1
     d = Diagram("no-reply-ambiguity", "Silence is ambiguous: four reasons for no reply", 1000, 500,
                 "Over a network you can't tell a lost request, a crash, a lost reply and a slow server apart. Only the outcome differs.")
@@ -227,3 +227,99 @@ def build(OUT):
     d.box("p2", 350, 240, 300, 120, "No coordination\nEach machine generates IDs on its\nown, up to 4,096 per millisecond\n(about 4 million per second).", **OKBOX)
     d.box("p3", 670, 240, 300, 120, "Watch out for\nduplicate machine numbers, and\nthe clock moving backwards\n(refuse or wait until it catches up).", **WARN)
     d.write(OUT)
+
+
+def extras(OUT):
+    import math
+    # ---------------------------------------------------------------- quorums: Merkle trees
+    d = Diagram("merkle-tree", "Merkle trees: find the differences without comparing everything", 1000, 480,
+                "Each leaf is a hash of one key range; each parent is a hash of its children. Compare from the top down.")
+    same = dict(fill="#F0FDF4", stroke="#86EFAC", color="#166534", header=True, size=11, mono=True)
+    diff = dict(fill="#FEF2F2", stroke="#DC2626", color="#991B1B", header=True, size=11, mono=True)
+    for k, x0, title, vals in [("a", 30, "Replica A", ("a7f3", "19c2", "e4b8", "51a0", "7d2e", "c91f", "3b44")),
+                               ("b", 515, "Replica B", ("b210", "19c2", "f077", "51a0", "7d2e", "08d6", "3b44"))]:
+        d.group(k, "panel", x0, 75, 455, 290, title)
+        d.box(k + "r", x0 + 157, 110, 140, 42, f"root\n{vals[0]}", **diff)
+        d.box(k + "l", x0 + 52, 190, 140, 42, f"keys 0–49\n{vals[1]}", **same)
+        d.box(k + "R", x0 + 262, 190, 140, 42, f"keys 50–99\n{vals[2]}", **diff)
+        leaves = [("0–24", vals[3], same), ("25–49", vals[4], same), ("50–74", vals[5], diff), ("75–99", vals[6], same)]
+        for i, (rng, h, st) in enumerate(leaves):
+            d.box(f"{k}f{i}", x0 + 12 + i * 108, 275, 96, 42, f"{rng}\n{h}", **st)
+        d.edge(k + "r", k + "l", color=GREY, arrow=False)
+        d.edge(k + "r", k + "R", color=GREY, arrow=False)
+        for i in range(2):
+            d.edge(k + "l", f"{k}f{i}", color=GREY, arrow=False)
+            d.edge(k + "R", f"{k}f{i + 2}", color=GREY, arrow=False)
+    d.box("n", 30, 385, 940, 70, "How the comparison goes\nRoots differ → compare children: keys 0–49 match, so that whole half is skipped. Keys 50–99 differ → compare its\nchildren: only keys 50–74 differ. Only that range is sent between replicas: a few hashes compared instead of every key.", **INFO)
+    d.write(OUT)
+
+    # ---------------------------------------------------------------- leader election with ZooKeeper
+    d = Diagram("zk-election", "Leader election with ZooKeeper ephemeral sequential nodes", 1000, 460,
+                "Each candidate creates a numbered node that disappears if its session dies. The lowest number leads; each watches the one before it.")
+    for k, x0, title, kind, rows in [
+        ("a", 30, "Normal operation", "panel",
+         [("n_0000000007 · Ben's server", "leader (lowest number)", OKBOX), ("n_0000000008 · Anna's server", "watches n_07", INFO), ("n_0000000009 · Jerome's server", "watches n_08", INFO)]),
+        ("b", 515, "Ben's server crashes", "secure",
+         [("n_0000000007 · gone", "session expired, node deleted", dict(fill="#F1F5F9", stroke="#CBD5E1", color="#94A3B8", header=True, align="left", size=12, dashed=True)),
+          ("n_0000000008 · Anna's server", "notified → now the lowest → leader", OKBOX), ("n_0000000009 · Jerome's server", "still watches n_08 (not woken)", INFO)])]:
+        d.group(k, kind, x0, 75, 455, 300, title)
+        d.box(k + "root", x0 + 20, 110, 160, 36, "/election", **CODE)
+        for i, (name, role, st) in enumerate(rows):
+            d.box(f"{k}{i}", x0 + 60, 170 + i * 66, 375, 52, f"{name}\n{role}", **st)
+        for i in range(1, 3):
+            d.edge(f"{k}{i}", f"{k}{i - 1}", color=PURPLE, dashed=True, points=[(x0 + 40, 196 + i * 66), (x0 + 40, 196 + (i - 1) * 66)])
+    d.box("n", 30, 395, 940, 45, "Only the next candidate is woken when a leader dies, so 100 candidates don't all rush ZooKeeper at once (no \"herd effect\").", **BLUEBOX)
+    d.write(OUT)
+
+    # ---------------------------------------------------------------- consistent hashing ring
+    d = Diagram("hash-ring", "Consistent hashing: a ring of servers and keys", 1000, 560,
+                "Servers and keys are hashed onto the same circle. Each key belongs to the next server point clockwise.")
+    cx, cy, R = 290, 310, 175
+    d.ring(cx, cy, R, stroke="#94A3B8", dashed=False, width=3)
+    colors = {"A": ("#DBEAFE", "#2563EB", "#1E3A8A"), "B": ("#FEF3C7", "#F59E0B", "#78350F"), "C": ("#DCFCE7", "#16A34A", "#166534")}
+
+    def pos(deg, r):
+        t = math.radians(deg)
+        return cx + r * math.sin(t), cy - r * math.cos(t)
+    vnodes = list(zip([0, 40, 80, 120, 160, 200, 240, 280, 320], "ABCACBABC"))
+    for i, (deg, s) in enumerate(vnodes):
+        x, y = pos(deg, R)
+        f, st, c = colors[s]
+        d.box(f"v{i}", x - 20, y - 14, 40, 28, s, fill=f, stroke=st, color=c, header=True, size=13)
+    keys = [(22, "user:ben", 1), (142, "user:anna", 4), (258, "order:901", 7), (342, "cart:42", 0)]
+    for j, (deg, name, target) in enumerate(keys):
+        x, y = pos(deg, R + 62)
+        d.box(f"k{j}", x - 45, y - 12, 90, 24, name, fill="#FFFFFF", stroke="#64748B", color="#0F172A", mono=True, size=11)
+        d.edge(f"k{j}", f"v{target}", color=GREY, dashed=True)
+    d.note(cx, cy + 5, "hash space", size=12, color=GREY, anchor="middle")
+    d.note(cx, cy + 22, "0 … 2³² − 1", size=11, color=GREY, anchor="middle")
+    d.box("e1", 560, 95, 410, 120, "Adding or removing a server moves few keys\nA new server D takes over only the keys between its\npoints and the previous points: about 1/N of all keys.\nWith hash(key) % N, changing N moves almost every key.", **OKBOX)
+    d.box("e2", 560, 230, 410, 120, "Virtual nodes even out the load\nEach server appears at many points (3 here; real systems\nuse 100–256). Load spreads evenly, and a failed server's\nkeys are shared by all the others, not dumped on one.", **BLUEBOX)
+    d.box("e3", 560, 365, 410, 95, "Where it's used\nCassandra, DynamoDB, Riak, memcached clients,\nCDN and load-balancer request routing.", **INFO)
+    d.write(OUT)
+
+    # ---------------------------------------------------------------- Bloom filter
+    d = Diagram("bloom-filter", "A Bloom filter: \"definitely not\" or \"probably yes\"", 1000, 470,
+                "A row of bits plus a few hash functions. Adding an item sets bits; checking an item looks at the same bits.")
+    bits = [0] * 16
+    for p in (2, 7, 13, 4, 11):
+        bits[p] = 1
+    for i, b in enumerate(bits):
+        st = dict(fill="#2563EB" if b else "#FFFFFF", stroke="#1D4ED8" if b else "#CBD5E1", color="#FFFFFF" if b else "#94A3B8", header=True, size=14)
+        d.box(f"b{i}", 62 + i * 56, 200, 48, 48, str(b), **st)
+        d.note(86 + i * 56, 266, str(i), size=11, anchor="middle")
+    d.box("ben", 62, 85, 300, 50, "add \"ben\" → hashes to bits 2, 7, 13", **BLUEBOX)
+    d.box("anna", 638, 85, 300, 50, "add \"anna\" → hashes to bits 4, 7, 11", **BLUEBOX)
+    for p in (2, 7, 13):
+        d.edge("ben", f"b{p}", color=BLUE)
+    for p in (4, 7, 11):
+        d.edge("anna", f"b{p}", color=PURPLE)
+    d.box("q1", 30, 290, 455, 85, "check \"jerome\" → bits 2, 9, 13\nBit 9 is 0, so \"jerome\" was definitely never added.\nNo need to touch the database at all.", **OKBOX)
+    d.box("q2", 515, 290, 455, 85, "check \"wilson\" → bits 4, 11, 13\nAll are 1 (set by ben and anna), so the answer is\n\"probably yes\": a false positive. Check the database.", **WARN)
+    d.box("n", 30, 395, 940, 50, "Never a false \"no\", sometimes a false \"yes\". About 10 bits per item keeps false positives near 1%. Items can't be removed.", **INFO)
+    d.write(OUT)
+
+
+def build(OUT):
+    _build(OUT)
+    extras(OUT)

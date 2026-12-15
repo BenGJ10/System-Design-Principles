@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="499" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Pagination: offset vs cursor</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Fetching page 3 of a feed (posts 41–60), newest first.</text>
+<rect x="30" y="75" width="455" height="290" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">Offset pagination</text>
+<rect x="515" y="75" width="455" height="290" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="525" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Cursor (keyset) pagination</text>
+<rect x="50" y="110" width="415" height="70" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="60" y="133.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">GET /posts?offset=40&amp;limit=20</text>
+<text x="60" y="149.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">SELECT … ORDER BY id DESC</text>
+<text x="60" y="165.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">LIMIT 20 OFFSET 40</text>
+<rect x="50" y="195" width="415" height="80" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="257.5" y="239.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#64748B" text-anchor="middle" xml:space="preserve">rows 1–40: read, then thrown away</text>
+<rect x="50" y="285" width="415" height="60" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="257.5" y="319.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">rows 41–60: returned</text>
+<rect x="535" y="110" width="415" height="70" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="545" y="133.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">GET /posts?after=61&amp;limit=20</text>
+<text x="545" y="149.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">SELECT … WHERE id &lt; 61</text>
+<text x="545" y="165.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">ORDER BY id DESC LIMIT 20</text>
+<rect x="535" y="195" width="415" height="80" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="742.5" y="239.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">the index jumps straight to id 60</text>
+<rect x="535" y="285" width="415" height="60" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="742.5" y="319.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">ids 60 … 41: returned</text>
+<rect x="30" y="385" width="455" height="90" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="40" y="408.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Easy, and you can jump to any page, but deep pages</text>
+<text x="40" y="425.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">get slow (offset 100,000 reads 100,020 rows), and a</text>
+<text x="40" y="442.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">new post arriving between requests shifts everything:</text>
+<text x="40" y="459.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">you see one post twice.</text>
+<rect x="515" y="385" width="455" height="90" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="525" y="408.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Same speed on page 1 or page 5,000, and new posts</text>
+<text x="525" y="425.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">don't shift anything. You can't jump to "page 37",</text>
+<text x="525" y="442.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">only to next/previous. The default for feeds and</text>
+<text x="525" y="459.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">large lists.</text>
+<text x="988" y="491" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

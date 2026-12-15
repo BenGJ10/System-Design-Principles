@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A Bloom filter: "definitely not" or "probably yes"</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">A row of bits plus a few hash functions. Adding an item sets bits; checking an item looks at the same bits.</text>
+<rect x="62" y="200" width="48" height="48" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="86.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#94A3B8" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="118" y="200" width="48" height="48" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="142.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#94A3B8" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="174" y="200" width="48" height="48" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="198.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="230" y="200" width="48" height="48" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="254.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#94A3B8" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="286" y="200" width="48" height="48" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="310.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="342" y="200" width="48" height="48" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="366.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#94A3B8" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="398" y="200" width="48" height="48" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="422.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#94A3B8" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="454" y="200" width="48" height="48" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="478.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="510" y="200" width="48" height="48" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="534.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#94A3B8" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="566" y="200" width="48" height="48" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="590.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#94A3B8" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="622" y="200" width="48" height="48" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="646.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#94A3B8" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="678" y="200" width="48" height="48" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="702.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="734" y="200" width="48" height="48" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="758.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#94A3B8" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="790" y="200" width="48" height="48" rx="7" fill="#2563EB" stroke="#1D4ED8" stroke-width="1.4"/>
+<text x="814.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="846" y="200" width="48" height="48" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="870.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#94A3B8" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="902" y="200" width="48" height="48" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="926.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#94A3B8" text-anchor="middle" xml:space="preserve">0</text>
+<rect x="62" y="85" width="300" height="50" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="72" y="114.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">add "ben" → hashes to bits 2, 7, 13</text>
+<rect x="638" y="85" width="300" height="50" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="648" y="114.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">add "anna" → hashes to bits 4, 7, 11</text>
+<rect x="30" y="290" width="455" height="85" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="40" y="319.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">check "jerome" → bits 2, 9, 13</text>
+<text x="40" y="336.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Bit 9 is 0, so "jerome" was definitely never added.</text>
+<text x="40" y="353.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">No need to touch the database at all.</text>
+<rect x="515" y="290" width="455" height="85" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="525" y="319.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">check "wilson" → bits 4, 11, 13</text>
+<text x="525" y="336.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">All are 1 (set by ben and anna), so the answer is</text>
+<text x="525" y="353.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">"probably yes": a false positive. Check the database.</text>
+<rect x="30" y="395" width="940" height="50" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="40" y="424.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Never a false "no", sometimes a false "yes". About 10 bits per item keeps false positives near 1%. Items can't be removed.</text>
+<polyline points="208.6,138.0 201.3,197.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="277.3,138.0 451.0,212.4" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="359.9,138.0 787.0,218.9" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="670.6,138.0 337.0,217.6" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="711.9,138.0 505.0,214.1" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="766.9,138.0 722.4,197.0" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<text x="86" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">0</text>
+<text x="142" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">1</text>
+<text x="198" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">2</text>
+<text x="254" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">3</text>
+<text x="310" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">4</text>
+<text x="366" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">5</text>
+<text x="422" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">6</text>
+<text x="478" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">7</text>
+<text x="534" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">8</text>
+<text x="590" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">9</text>
+<text x="646" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">10</text>
+<text x="702" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">11</text>
+<text x="758" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">12</text>
+<text x="814" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">13</text>
+<text x="870" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">14</text>
+<text x="926" y="266" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">15</text>
+<text x="988" y="461" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

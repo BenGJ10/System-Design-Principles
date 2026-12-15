@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Head-of-line blocking: HTTP/2 over TCP vs HTTP/3 over QUIC</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Three files download over one connection. Packet 2 of the image is lost. Who has to wait for the resend?</text>
+<rect x="30" y="75" width="455" height="330" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">HTTP/2 over TCP: one lost packet stalls every stream</text>
+<rect x="515" y="75" width="455" height="330" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="525" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">HTTP/3 over QUIC: only the affected stream waits</text>
+<rect x="140" y="120" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="176.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 1 ✓</text>
+<rect x="222" y="120" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="258.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 2 ✓</text>
+<rect x="304" y="120" width="72" height="36" rx="7" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="340.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">waiting</text>
+<rect x="386" y="120" width="72" height="36" rx="7" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="422.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">waiting</text>
+<rect x="140" y="180" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="176.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 1 ✓</text>
+<rect x="222" y="180" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="258.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 2 ✓</text>
+<rect x="304" y="180" width="72" height="36" rx="7" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="340.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">waiting</text>
+<rect x="386" y="180" width="72" height="36" rx="7" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="422.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">waiting</text>
+<rect x="140" y="240" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="176.0" y="262.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 1 ✓</text>
+<rect x="222" y="240" width="72" height="36" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.4"/>
+<text x="258.0" y="262.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕ lost</text>
+<rect x="304" y="240" width="72" height="36" rx="7" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="340.0" y="262.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">waiting</text>
+<rect x="386" y="240" width="72" height="36" rx="7" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="422.0" y="262.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">waiting</text>
+<rect x="50" y="315" width="415" height="70" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="60" y="345.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">TCP delivers bytes strictly in order, so everything</text>
+<text x="60" y="362.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">after the lost packet waits, even CSS and JS.</text>
+<rect x="625" y="120" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="661.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 1 ✓</text>
+<rect x="707" y="120" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="743.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 2 ✓</text>
+<rect x="789" y="120" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="825.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 3 ✓</text>
+<rect x="871" y="120" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="907.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 4 ✓</text>
+<rect x="625" y="180" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="661.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 1 ✓</text>
+<rect x="707" y="180" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="743.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 2 ✓</text>
+<rect x="789" y="180" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="825.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 3 ✓</text>
+<rect x="871" y="180" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="907.0" y="202.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 4 ✓</text>
+<rect x="625" y="240" width="72" height="36" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="661.0" y="262.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">pkt 1 ✓</text>
+<rect x="707" y="240" width="72" height="36" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.4"/>
+<text x="743.0" y="262.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">✕ lost</text>
+<rect x="789" y="240" width="72" height="36" rx="7" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="825.0" y="262.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">waiting</text>
+<rect x="871" y="240" width="72" height="36" rx="7" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="907.0" y="262.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">waiting</text>
+<rect x="535" y="315" width="415" height="70" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545" y="345.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">QUIC orders each stream separately, so CSS and JS</text>
+<text x="545" y="362.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">are delivered while only the image waits.</text>
+<text x="50" y="143" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">style.css</text>
+<text x="50" y="203" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">app.js</text>
+<text x="50" y="263" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">photo.jpg</text>
+<text x="535" y="143" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">style.css</text>
+<text x="535" y="203" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">app.js</text>
+<text x="535" y="263" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">photo.jpg</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

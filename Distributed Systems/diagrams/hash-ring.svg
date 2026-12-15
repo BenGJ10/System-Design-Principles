@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="559" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Consistent hashing: a ring of servers and keys</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Servers and keys are hashed onto the same circle. Each key belongs to the next server point clockwise.</text>
+<circle cx="290" cy="310" r="175" fill="none" stroke="#94A3B8" stroke-width="3"/>
+<rect x="270.0" y="121.0" width="40" height="28" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/>
+<text x="290.0" y="139.7" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="382.48783169514434" y="161.94222245417885" width="40" height="28" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="402.48783169514434" y="180.6" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="442.3413567771364" y="265.61156890828715" width="40" height="28" rx="7" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.4"/>
+<text x="462.3413567771364" y="284.3" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="421.55444566227675" y="383.49999999999994" width="40" height="28" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/>
+<text x="441.55444566227675" y="402.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="329.8535250819921" y="460.4462086375339" width="40" height="28" rx="7" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.4"/>
+<text x="349.8535250819921" y="479.1" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="210.14647491800798" y="460.44620863753397" width="40" height="28" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="230.14647491800798" y="479.1" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="118.44555433772328" y="383.50000000000006" width="40" height="28" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/>
+<text x="138.44555433772328" y="402.2" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">A</text>
+<rect x="97.65864322286359" y="265.61156890828727" width="40" height="28" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="117.65864322286359" y="284.3" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">B</text>
+<rect x="157.51216830485558" y="161.94222245417888" width="40" height="28" rx="7" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.4"/>
+<text x="177.51216830485558" y="180.6" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">C</text>
+<rect x="333.7817626395711" y="78.2574264676714" width="90" height="24" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.4"/>
+<text x="378.7817626395711" y="94.2" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">user:ben</text>
+<rect x="390.9117696521811" y="484.7585486047931" width="90" height="24" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.4"/>
+<text x="435.9117696521811" y="500.7" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">user:anna</text>
+<rect x="13.179018626088066" y="347.27507072380905" width="90" height="24" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.4"/>
+<text x="58.179018626088066" y="363.2" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">order:901</text>
+<rect x="171.7629723331374" y="72.59960563804862" width="90" height="24" rx="7" fill="#FFFFFF" stroke="#64748B" stroke-width="1.4"/>
+<text x="216.7629723331374" y="88.6" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">cart:42</text>
+<rect x="560" y="95" width="410" height="120" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="570" y="133.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Adding or removing a server moves few keys</text>
+<text x="570" y="150.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">A new server D takes over only the keys between its</text>
+<text x="570" y="167.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">points and the previous points: about 1/N of all keys.</text>
+<text x="570" y="184.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">With hash(key) % N, changing N moves almost every key.</text>
+<rect x="560" y="230" width="410" height="120" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="570" y="268.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Virtual nodes even out the load</text>
+<text x="570" y="285.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Each server appears at many points (3 here; real systems</text>
+<text x="570" y="302.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">use 100–256). Load spreads evenly, and a failed server's</text>
+<text x="570" y="319.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">keys are shared by all the others, not dumped on one.</text>
+<rect x="560" y="365" width="410" height="95" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="570" y="399.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Where it's used</text>
+<text x="570" y="416.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Cassandra, DynamoDB, Riak, memcached clients,</text>
+<text x="570" y="433.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">CDN and load-balancer request routing.</text>
+<polyline points="382.9,105.3 397.8,158.9" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="387.9,484.3 372.9,480.4" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="69.4,344.3 105.0,296.6" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<polyline points="238.6,99.6 267.0,119.2" fill="none" stroke="#545B64" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<text x="290" y="315" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">hash space</text>
+<text x="290" y="332" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">0 … 2³² − 1</text>
+<text x="988" y="551" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

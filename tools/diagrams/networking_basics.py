@@ -276,3 +276,88 @@ def build(OUT):
     d.edge("img", "b2", "the same image", color=GOOD)
     d.edge("img", "b3", color=GOOD)
     d.write(OUT)
+
+
+def extras(OUT):
+    # ---------------------------------------------------------------- TCP vs UDP: head-of-line blocking
+    d = Diagram("hol-blocking", "Head-of-line blocking: HTTP/2 over TCP vs HTTP/3 over QUIC", 1000, 440,
+                "Three files download over one connection. Packet 2 of the image is lost. Who has to wait for the resend?")
+    wait = dict(fill="#FFFBEB", stroke="#F59E0B", color="#78350F", header=True, size=11)
+    got = dict(fill="#F0FDF4", stroke="#86EFAC", color="#166534", header=True, size=11)
+    lost = dict(fill="#FEF2F2", stroke="#DC2626", color="#991B1B", header=True, size=11)
+    for k, x0, title, kind, all_wait, summary, st in [
+        ("t", 30, "HTTP/2 over TCP: one lost packet stalls every stream", "secure", True,
+         "TCP delivers bytes strictly in order, so everything\nafter the lost packet waits, even CSS and JS.", BADBOX),
+        ("q", 515, "HTTP/3 over QUIC: only the affected stream waits", "panel", False,
+         "QUIC orders each stream separately, so CSS and JS\nare delivered while only the image waits.", OKBOX)]:
+        d.group(k, kind, x0, 75, 455, 330, title)
+        for r, name in enumerate(["style.css", "app.js", "photo.jpg"]):
+            y = 120 + r * 60
+            d.note(x0 + 20, y + 23, name, size=12, color="#0F172A", weight="bold")
+            for i in range(4):
+                if name == "photo.jpg" and i == 1:
+                    st_, t = lost, "✕ lost"
+                elif i >= 2 and (all_wait or name == "photo.jpg"):
+                    st_, t = wait, "waiting"
+                else:
+                    st_, t = got, f"pkt {i + 1} ✓"
+                d.box(f"{k}{r}{i}", x0 + 110 + i * 82, y, 72, 36, t, **st_)
+        d.box(k + "s", x0 + 20, 315, 415, 70, summary, **st)
+    d.write(OUT)
+
+    # ---------------------------------------------------------------- API styles: REST vs GraphQL
+    d = Diagram("rest-vs-graphql", "Loading Ben's profile screen: REST vs GraphQL", 1000, 500,
+                "The screen needs Ben's name, his last 3 orders and their item names.")
+    d.group("a", "panel", 30, 75, 455, 320, "REST: several round trips, extra fields")
+    d.node("aa", "mobile", 55, 205, "App")
+    for i, t in enumerate(["GET /users/42\n→ 20 fields (needs 1)", "GET /users/42/orders?limit=3\n→ 3 orders", "GET /orders/901/items  (×3)\n→ one call per order"]):
+        d.box(f"ar{i}", 200, 110 + i * 92, 265, 66, t, fill="#FFFFFF", stroke="#94A3B8", color="#0F172A", mono=True, header=True, align="left", size=11)
+        d.edge("aa", f"ar{i}", color=BLUE)
+    d.group("b", "panel", 515, 75, 455, 320, "GraphQL: one request, exactly the fields needed")
+    d.node("ba", "mobile", 545, 105, "App")
+    d.box("bq", 685, 110, 265, 46, "POST /graphql  (one call)", **STEP)
+    d.box("bc", 685, 170, 265, 205, "query {\n  user(id: 42) {\n    name\n    orders(last: 3) {\n      total\n      items { name }\n    }\n  }\n}", **CODE)
+    d.edge("ba", "bq", color=GOOD)
+    d.box("av", 30, 415, 455, 60, "5 round trips; over-fetching (unused fields) and\nunder-fetching (more calls). Simple to cache.", **WARN)
+    d.box("bv", 515, 415, 455, 60, "1 round trip, no wasted fields. The server must guard\nagainst expensive queries; HTTP caching is harder.", **OKBOX)
+    d.write(OUT)
+
+    # ---------------------------------------------------------------- REST: offset vs cursor pagination
+    d = Diagram("offset-vs-cursor", "Pagination: offset vs cursor", 1000, 500,
+                "Fetching page 3 of a feed (posts 41–60), newest first.")
+    d.group("a", "secure", 30, 75, 455, 290, "Offset pagination")
+    d.box("ac", 50, 110, 415, 70, "GET /posts?offset=40&limit=20\nSELECT … ORDER BY id DESC\nLIMIT 20 OFFSET 40", **CODE)
+    d.box("ag", 50, 195, 415, 80, "rows 1–40: read, then thrown away", fill="#F1F5F9", stroke="#CBD5E1", color="#64748B", header=True, size=12, dashed=True)
+    d.box("ar", 50, 285, 415, 60, "rows 41–60: returned", **dict(OKBOX, align="center"))
+    d.group("b", "panel", 515, 75, 455, 290, "Cursor (keyset) pagination")
+    d.box("bc", 535, 110, 415, 70, "GET /posts?after=61&limit=20\nSELECT … WHERE id < 61\nORDER BY id DESC LIMIT 20", **CODE)
+    d.box("bi", 535, 195, 415, 80, "the index jumps straight to id 60", **dict(BLUEBOX, align="center"))
+    d.box("br", 535, 285, 415, 60, "ids 60 … 41: returned", **dict(OKBOX, align="center"))
+    d.box("av", 30, 385, 455, 90, "Easy, and you can jump to any page, but deep pages\nget slow (offset 100,000 reads 100,020 rows), and a\nnew post arriving between requests shifts everything:\nyou see one post twice.", **BADBOX)
+    d.box("bv", 515, 385, 455, 90, "Same speed on page 1 or page 5,000, and new posts\ndon't shift anything. You can't jump to \"page 37\",\nonly to next/previous. The default for feeds and\nlarge lists.", **OKBOX)
+    d.write(OUT)
+
+    # ---------------------------------------------------------------- Virtualization: drawn stacks
+    d = Diagram("vm-vs-container-stack", "What each approach stacks on the hardware", 1000, 490,
+                "VMs each carry a whole operating system. Containers share the host's kernel and carry only the app and its libraries.")
+    hw = dict(fill="#E2E8F0", stroke="#94A3B8", color="#0F172A", header=True, size=12)
+    os_ = dict(fill="#DBEAFE", stroke="#60A5FA", color="#1E3A8A", header=True, size=12)
+    guest = dict(fill="#EDE9FE", stroke="#A78BFA", color="#5B21B6", header=True, size=11)
+    lib = dict(fill="#F8FAFC", stroke="#CBD5E1", color="#1E293B", header=True, size=11)
+    app = dict(fill="#DCFCE7", stroke="#86EFAC", color="#166534", header=True, size=11)
+    for k, x0, title, layers, cols in [
+        ("v", 30, "Virtual machines", [("Hardware", hw), ("Hypervisor (on the host, or bare-metal)", os_)], [("Guest OS", guest), ("Libraries", lib), ("App", app)]),
+        ("c", 515, "Containers", [("Hardware", hw), ("Host OS: one shared kernel", os_), ("Container runtime (containerd / Docker)", lib)], [("Libraries", lib), ("App", app)])]:
+        d.group(k, "panel", x0, 75, 455, 320, title)
+        y = 345
+        for i, (t, st) in enumerate(layers):
+            d.box(f"{k}l{i}", x0 + 20, y, 415, 36, t, **st)
+            y -= 44
+        for c, name in enumerate("ABC"):
+            yy = y
+            for j, (t, st) in enumerate(cols):
+                d.box(f"{k}c{c}{j}", x0 + 20 + c * 142, yy, 131, 36, t + (f" {name}" if t == "App" else ""), **st)
+                yy -= 44
+    d.box("vk", 30, 410, 455, 60, "Strong isolation (separate kernels), but each VM needs\nGBs of memory and takes a minute or so to boot.", **WARN)
+    d.box("ck", 515, 410, 455, 60, "Megabytes and seconds to start, packed densely.\nWeaker isolation: all containers share one kernel.", **OKBOX)
+    d.write(OUT)

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="539" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Two ways to index locations: geohash and quadtree</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Both turn "what's near this point?" into a lookup of a few grid cells instead of measuring the distance to every place.</text>
+<rect x="30" y="75" width="455" height="345" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Geohash: nested cells, longer code = smaller cell</text>
+<rect x="515" y="75" width="455" height="345" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="525" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Quadtree: split only where it's busy</text>
+<rect x="50" y="110" width="290" height="290" rx="7" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+<text x="195.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="195" y="255" width="145" height="145" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/>
+<text x="267.5" y="331.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="267" y="327" width="73" height="73" rx="7" fill="#BFDBFE" stroke="#2563EB" stroke-width="1.4"/>
+<text x="303.5" y="367.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="303" y="363" width="37" height="37" rx="7" fill="#93C5FD" stroke="#2563EB" stroke-width="1.4"/>
+<text x="321.5" y="385.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="318" y="378" width="8" height="8" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="322.0" y="386.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="355" y="110" width="115" height="290" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="365" y="174.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">A point's code:</text>
+<text x="365" y="191.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">u4pruy…</text>
+<text x="365" y="208.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve"></text>
+<text x="365" y="225.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Each extra</text>
+<text x="365" y="242.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">character</text>
+<text x="365" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">zooms in.</text>
+<text x="365" y="276.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve"></text>
+<text x="365" y="293.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Places that</text>
+<text x="365" y="310.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">share a</text>
+<text x="365" y="327.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">prefix are</text>
+<text x="365" y="344.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">close by.</text>
+<rect x="540" y="110" width="290" height="290" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="685.0" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="540.0" y="110.0" width="145.0" height="145.0" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="612.5" y="186.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="685.0" y="110.0" width="145.0" height="145.0" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="757.5" y="186.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="540.0" y="255.0" width="145.0" height="145.0" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="612.5" y="331.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="685.0" y="255.0" width="145.0" height="145.0" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="757.5" y="331.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="540.0" y="110.0" width="72.5" height="72.5" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="576.25" y="150.6" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="612.5" y="110.0" width="72.5" height="72.5" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="648.75" y="150.6" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="540.0" y="182.5" width="72.5" height="72.5" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="576.25" y="223.1" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="612.5" y="182.5" width="72.5" height="72.5" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="648.75" y="223.1" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="612.5" y="182.5" width="36.25" height="36.25" rx="7" fill="#FDE68A" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="630.625" y="204.9" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="648.75" y="182.5" width="36.25" height="36.25" rx="7" fill="#FDE68A" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="666.875" y="204.9" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="612.5" y="218.75" width="36.25" height="36.25" rx="7" fill="#FDE68A" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="630.625" y="241.2" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="648.75" y="218.75" width="36.25" height="36.25" rx="7" fill="#FDE68A" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="666.875" y="241.2" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="552" y="125" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="555.5" y="132.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="580" y="132" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="583.5" y="139.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="565" y="160" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="568.5" y="167.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="595" y="170" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="598.5" y="177.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="630" y="140" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="633.5" y="147.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="650" y="165" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="653.5" y="172.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="620" y="200" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="623.5" y="207.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="635" y="210" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="638.5" y="217.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="618" y="192" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="621.5" y="199.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="660" y="230" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="663.5" y="237.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="640" y="225" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="643.5" y="232.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="600" y="220" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="603.5" y="227.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="740" y="170" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="743.5" y="177.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="780" y="330" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="783.5" y="337.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="600" y="340" width="7" height="7" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="603.5" y="347.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="845" y="110" width="115" height="290" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="855" y="174.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Each cell holds</text>
+<text x="855" y="191.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">at most a few</text>
+<text x="855" y="208.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">places; a full</text>
+<text x="855" y="225.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">cell splits into</text>
+<text x="855" y="242.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">four.</text>
+<text x="855" y="259.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve"></text>
+<text x="855" y="276.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Busy city</text>
+<text x="855" y="293.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">centres get</text>
+<text x="855" y="310.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">tiny cells;</text>
+<text x="855" y="327.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">empty areas</text>
+<text x="855" y="344.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">stay large.</text>
+<rect x="30" y="440" width="455" height="75" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="40" y="464.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Simple: store the code as an indexed string column and</text>
+<text x="40" y="481.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">query by prefix (WHERE geohash LIKE 'u4pr%'), plus the</text>
+<text x="40" y="498.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">8 neighbouring cells to cover edges.</text>
+<rect x="515" y="440" width="455" height="75" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="525" y="464.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Adapts to density: good when places cluster unevenly.</text>
+<text x="525" y="481.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Usually kept in memory and rebuilt periodically.</text>
+<text x="525" y="498.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Google's S2 and Uber's H3 are similar ideas.</text>
+<text x="58" y="128" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start">u</text>
+<text x="203" y="273" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start">u4</text>
+<text x="275" y="345" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start">u4p</text>
+<text x="988" y="531" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -189,3 +189,32 @@ def build(OUT):
     d.box("q2", 410, 285, 200, 140, "The front desk\n\"Who are you, are you\nallowed, and which\ndepartment do you\nneed?\"", **WARN)
     d.box("q3", 630, 285, 200, 140, "The floor manager\n\"Which of these\nidentical staff is free\nand well right now?\"", **OKBOX)
     d.write(OUT)
+
+
+def extras(OUT):
+    import math
+    d = Diagram("autoscaling-timeline", "Auto scaling through a working day", 1000, 520,
+                "Target tracking aims for about 60% utilization per server. Each server handles about 1,000 requests per second.")
+    demand = [1500, 2500, 4200, 6000, 7000, 6800, 6500, 7200, 5000, 3500, 2500, 1800]
+    servers = [3, 3, 5, 7, 10, 12, 12, 11, 12, 12, 9, 6]
+    base, sc = 380, 0.02
+    for i, (dm, n) in enumerate(zip(demand, servers)):
+        x = 110 + i * 72
+        cap = n * 1000
+        d.box(f"c{i}", x, base - cap * sc, 56, cap * sc, "", fill="#DBEAFE", stroke="#93C5FD")
+        hot = dm / cap > 0.8
+        st = dict(fill="#F97316" if hot else "#FDBA74", stroke="#EA580C")
+        d.box(f"d{i}", x + 14, base - dm * sc, 28, dm * sc, "", **st)
+        d.note(x + 28, base - cap * sc - 8, f"{n} srv", size=11, color="#1E3A8A", anchor="middle", weight="bold")
+        d.note(x + 28, base + 18, f"{6 + i:02d}:00", size=11, anchor="middle")
+    d.box("axis", 100, base, 12 * 72, 2, "", fill="#94A3B8", stroke="#94A3B8")
+    d.box("l1", 110, 76, 18, 14, "", fill="#DBEAFE", stroke="#93C5FD")
+    d.note(134, 88, "capacity (servers × 1,000 req/s)", size=11)
+    d.box("l2", 380, 76, 18, 14, "", fill="#FDBA74", stroke="#EA580C")
+    d.note(404, 88, "demand", size=11)
+    d.box("l3", 480, 76, 18, 14, "", fill="#F97316", stroke="#EA580C")
+    d.note(504, 88, "demand above 80% of capacity: new servers still warming up", size=11)
+    d.box("k1", 30, 415, 300, 85, "Scale out fast\nAdd servers as soon as utilization\nrises; they take minutes to boot\nand warm up.", **OKBOX)
+    d.box("k2", 350, 415, 300, 85, "Scale in slowly\nA cooldown (e.g. 10 min) keeps 12\nservers through 14:00–15:00 in case\ntraffic comes back, avoiding flapping.", **BLUEBOX)
+    d.box("k3", 670, 415, 300, 85, "Plan for known peaks\nScheduled scaling adds servers before\nthe 08:00 ramp, so the morning\nisn't spent running hot.", **WARN)
+    d.write(OUT)

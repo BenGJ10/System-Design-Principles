@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="489" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">What each approach stacks on the hardware</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">VMs each carry a whole operating system. Containers share the host's kernel and carry only the app and its libraries.</text>
+<rect x="30" y="75" width="455" height="320" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Virtual machines</text>
+<rect x="515" y="75" width="455" height="320" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="525" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Containers</text>
+<rect x="50" y="345" width="415" height="36" rx="7" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="257.5" y="367.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">Hardware</text>
+<rect x="50" y="301" width="415" height="36" rx="7" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.4"/>
+<text x="257.5" y="323.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Hypervisor (on the host, or bare-metal)</text>
+<rect x="50" y="257" width="131" height="36" rx="7" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.4"/>
+<text x="115.5" y="279.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Guest OS</text>
+<rect x="50" y="213" width="131" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="115.5" y="235.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Libraries</text>
+<rect x="50" y="169" width="131" height="36" rx="7" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="115.5" y="191.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">App A</text>
+<rect x="192" y="257" width="131" height="36" rx="7" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.4"/>
+<text x="257.5" y="279.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Guest OS</text>
+<rect x="192" y="213" width="131" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="257.5" y="235.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Libraries</text>
+<rect x="192" y="169" width="131" height="36" rx="7" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="257.5" y="191.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">App B</text>
+<rect x="334" y="257" width="131" height="36" rx="7" fill="#EDE9FE" stroke="#A78BFA" stroke-width="1.4"/>
+<text x="399.5" y="279.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#5B21B6" text-anchor="middle" xml:space="preserve">Guest OS</text>
+<rect x="334" y="213" width="131" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="399.5" y="235.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Libraries</text>
+<rect x="334" y="169" width="131" height="36" rx="7" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="399.5" y="191.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">App C</text>
+<rect x="535" y="345" width="415" height="36" rx="7" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="742.5" y="367.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">Hardware</text>
+<rect x="535" y="301" width="415" height="36" rx="7" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.4"/>
+<text x="742.5" y="323.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Host OS: one shared kernel</text>
+<rect x="535" y="257" width="415" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="742.5" y="279.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Container runtime (containerd / Docker)</text>
+<rect x="535" y="213" width="131" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="600.5" y="235.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Libraries</text>
+<rect x="535" y="169" width="131" height="36" rx="7" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="600.5" y="191.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">App A</text>
+<rect x="677" y="213" width="131" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="742.5" y="235.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Libraries</text>
+<rect x="677" y="169" width="131" height="36" rx="7" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="742.5" y="191.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">App B</text>
+<rect x="819" y="213" width="131" height="36" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="884.5" y="235.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Libraries</text>
+<rect x="819" y="169" width="131" height="36" rx="7" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="884.5" y="191.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">App C</text>
+<rect x="30" y="410" width="455" height="60" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="40" y="435.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Strong isolation (separate kernels), but each VM needs</text>
+<text x="40" y="452.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">GBs of memory and takes a minute or so to boot.</text>
+<rect x="515" y="410" width="455" height="60" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="525" y="435.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Megabytes and seconds to start, packed densely.</text>
+<text x="525" y="452.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Weaker isolation: all containers share one kernel.</text>
+<text x="988" y="481" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

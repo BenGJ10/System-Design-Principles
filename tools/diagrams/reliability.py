@@ -13,6 +13,7 @@ OKBOX = dict(fill="#F0FDF4", stroke="#86EFAC", color="#166534", header=True, ali
 BADBOX = dict(fill="#FEF2F2", stroke="#FCA5A5", color="#991B1B", header=True, align="left", size=12)
 BLUEBOX = dict(fill="#EFF6FF", stroke="#93C5FD", color="#1E3A8A", header=True, align="left", size=12)
 STEP = dict(fill="#FFFFFF", stroke="#94A3B8", color="#0F172A", header=True, size=12)
+CODE = dict(fill="#0F172A", stroke="#0F172A", color="#E2E8F0", mono=True, align="left", size=12)
 GREYBOX = dict(fill="#F1F5F9", stroke="#CBD5E1", color="#64748B", header=True, align="left", size=12, dashed=True)
 FILL_OK = dict(fill="#86EFAC", stroke="#16A34A", color="#14532D", header=True, size=11)
 FILL_BAD = dict(fill="#FCA5A5", stroke="#DC2626", color="#7F1D1D", header=True, size=11)
@@ -23,7 +24,7 @@ def anchor(d, k, x, y, color="#94A3B8"):
     d.box(k, x - 1, y - 1, 2, 2, "", fill=color, stroke=color)
 
 
-def build(OUT):
+def _build(OUT):
     # ---------------------------------------------------------------- lesson 1
     d = Diagram("retry-storm-vs-jitter", "Why retries need backoff and jitter", 1000, 500,
                 "A service blips and 1,000 clients fail at once. If they all retry on the same schedule, they hit it together again and again.")
@@ -271,3 +272,46 @@ def build(OUT):
     d.edge("s4", "s1", color=GREY)
     d.box("stop", 395, 205, 210, 50, "Big red button: stop the\nexperiment if users suffer", fill="#FEF2F2", stroke="#FCA5A5", color="#991B1B", header=True, size=11)
     d.write(OUT)
+
+
+def extras(OUT):
+    # ---------------------------------------------------------------- failure domains
+    d = Diagram("failure-domains", "Failure domains: spread copies so one failure can't take them all", 1000, 500,
+                "Things inside the same box can fail together. Put each replica in a different zone, and racks apart within a zone.")
+    d.group("reg", "region", 30, 75, 940, 330, "Region (e.g. ap-south-1, Mumbai)")
+    for z, zn in enumerate("abc"):
+        zx = 50 + z * 305
+        d.group(f"z{z}", "az", zx, 105, 290, 280, f"Availability zone {zn}: own power, cooling, network")
+        for r in range(2):
+            rx = zx + 15 + r * 135
+            d.group(f"r{z}{r}", "plain", rx, 140, 125, 230, f"Rack {r + 1}")
+            for s in range(2):
+                is_rep = (r == z % 2 and s == 0)
+                icon = "db" if is_rep else "server"
+                label = f"replica {z + 1}" if is_rep else "server"
+                d.node(f"s{z}{r}{s}", icon, rx + 40, 175 + s * 95, label, size=44)
+    d.box("k1", 30, 420, 300, 60, "Server fails → the other two\nreplicas carry on", **OKBOX)
+    d.box("k2", 350, 420, 300, 60, "Rack or whole zone fails → still\ntwo replicas in other zones", **OKBOX)
+    d.box("k3", 670, 420, 300, 60, "Whole region fails → needs a\ncopy in another region (DR)", **WARN)
+    d.write(OUT)
+
+    # ---------------------------------------------------------------- distributed rate limiter
+    d = Diagram("shared-rate-limiter", "A rate limiter shared by every API server", 1000, 490,
+                "All servers check and update the same counter in Redis, so a client gets its limit once, not once per server.")
+    d.node("u", "users", 40, 190, "API clients")
+    d.node("lb", "lb", 190, 190, "Load balancer")
+    for i in range(3):
+        d.node(f"s{i}", "server", 390, 100 + i * 90, f"API server {i + 1}", size=44)
+        d.edge("lb", f"s{i}", color=GREY)
+        d.edge(f"s{i}", "rd", color=HOT, both=True)
+    d.node("rd", "cache", 600, 190, "Redis\nrl:{api_key}")
+    d.box("code", 740, 120, 230, 160, "per request, atomically:\nEVALSHA token_bucket\n  KEYS rl:key_abc\n  ARGV rate=16.7/s\n       burst=200\n→ 1 allow / 0 deny", **CODE)
+    d.edge("u", "lb", color=BLUE)
+    d.box("bad", 30, 380, 455, 80, "Without a shared store\nEach of 3 servers counts alone, so a client spread\nacross them gets up to 3× its limit.", **BADBOX)
+    d.box("ok", 515, 380, 455, 80, "With Redis + one atomic script\nOne count per key for the whole fleet. If Redis is\ndown, fall back to a local limit of 1/3 each.", **OKBOX)
+    d.write(OUT)
+
+
+def build(OUT):
+    _build(OUT)
+    extras(OUT)

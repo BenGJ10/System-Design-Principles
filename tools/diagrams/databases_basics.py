@@ -211,3 +211,49 @@ def build(OUT):
         d.box(f"a{i}", 650, y, 320, 58, a, **OKBOX)
         d.edge(f"q{i}", f"a{i}", color=GOOD)
     d.write(OUT)
+
+
+def extras(OUT):
+    # ---------------------------------------------------------------- inverted index
+    d = Diagram("inverted-index", "An inverted index: from words to documents", 1000, 500,
+                "Like the index at the back of a book, it lists every word and where it appears, so search never scans every document.")
+    docs = [("1", "Wireless Bluetooth Headphones"), ("2", "Wired Headphones with Mic"), ("3", "Bluetooth Wireless Speaker")]
+    for i, (n, t) in enumerate(docs):
+        d.box(f"d{i}", 30, 100 + i * 70, 300, 52, f"doc {n}\n{t}", fill="#FFFFFF", stroke="#94A3B8", color="#0F172A", header=True, align="left", size=12)
+    d.box("tok", 370, 160, 170, 70, "tokenize\nlowercase, split,\ndrop \"with\"", **STEP)
+    for i in range(3):
+        d.edge(f"d{i}", "tok", color=GREY)
+    d.box("idx", 580, 95, 390, 200, "term         →  documents\nbluetooth    →  1, 3\nheadphones   →  1, 2\nmic          →  2\nspeaker      →  3\nwired        →  2\nwireless     →  1, 3", **CODE)
+    d.edge("tok", "idx", color=BLUE)
+    d.box("q", 30, 330, 940, 70, "Search: \"wireless headphones\"\nwireless → {1, 3}   headphones → {1, 2}   both → {1}. Doc 1 ranks first; docs 2 and 3 can follow as partial matches.\nRanking (BM25) favours rare words and short fields: \"mic\" counts for more than a word in every product.", **OKBOX)
+    d.box("n", 30, 415, 940, 60, "Real engines also stem words (\"headphone\" = \"headphones\"), handle typos with fuzzy matching, and shard the\nindex by document across many nodes, each search asking every shard and merging the top results.", **INFO)
+    d.write(OUT)
+
+    # ---------------------------------------------------------------- geohash and quadtree
+    d = Diagram("geohash-quadtree", "Two ways to index locations: geohash and quadtree", 1000, 540,
+                "Both turn \"what's near this point?\" into a lookup of a few grid cells instead of measuring the distance to every place.")
+    d.group("a", "panel", 30, 75, 455, 345, "Geohash: nested cells, longer code = smaller cell")
+    sizes = [("u", 50, 110, 290), ("u4", 195, 255, 145), ("u4p", 267, 327, 73), ("u4pr", 303, 363, 37)]
+    fills = ["#EFF6FF", "#DBEAFE", "#BFDBFE", "#93C5FD"]
+    for i, (code, x, y, s) in enumerate(sizes):
+        d.box(f"g{i}", x, y, s, s, "", fill=fills[i], stroke="#2563EB")
+        if s > 60:
+            d.note(x + 8, y + 18, code, size=12, color="#1E3A8A", weight="bold")
+    d.box("pt", 318, 378, 8, 8, "", fill=BAD, stroke=BAD)
+    d.box("ga", 355, 110, 115, 290, "A point's code:\nu4pruy…\n\nEach extra\ncharacter\nzooms in.\n\nPlaces that\nshare a\nprefix are\nclose by.", **INFO)
+    d.group("b", "panel", 515, 75, 455, 345, "Quadtree: split only where it's busy")
+    x0, y0, S = 540, 110, 290
+    d.box("q0", x0, y0, S, S, "", fill="#FFFFFF", stroke="#94A3B8")
+    for (dx, dy) in [(0, 0), (1, 0), (0, 1), (1, 1)]:
+        d.box(f"q1{dx}{dy}", x0 + dx * S / 2, y0 + dy * S / 2, S / 2, S / 2, "", fill="#FFFFFF", stroke="#94A3B8")
+    for (dx, dy) in [(0, 0), (1, 0), (0, 1), (1, 1)]:
+        d.box(f"q2{dx}{dy}", x0 + dx * S / 4, y0 + dy * S / 4, S / 4, S / 4, "", fill="#FEF3C7", stroke="#F59E0B")
+    for (dx, dy) in [(0, 0), (1, 0), (0, 1), (1, 1)]:
+        d.box(f"q3{dx}{dy}", x0 + S / 4 + dx * S / 8, y0 + S / 4 + dy * S / 8, S / 8, S / 8, "", fill="#FDE68A", stroke="#F59E0B")
+    pts = [(12, 15), (40, 22), (25, 50), (55, 60), (90, 30), (110, 55), (80, 90), (95, 100), (78, 82), (120, 120), (100, 115), (60, 110), (200, 60), (240, 220), (60, 230)]
+    for i, (px, py) in enumerate(pts):
+        d.box(f"p{i}", x0 + px, y0 + py, 7, 7, "", fill=BAD, stroke=BAD)
+    d.box("qa", 845, 110, 115, 290, "Each cell holds\nat most a few\nplaces; a full\ncell splits into\nfour.\n\nBusy city\ncentres get\ntiny cells;\nempty areas\nstay large.", **INFO)
+    d.box("k1", 30, 440, 455, 75, "Simple: store the code as an indexed string column and\nquery by prefix (WHERE geohash LIKE 'u4pr%'), plus the\n8 neighbouring cells to cover edges.", **BLUEBOX)
+    d.box("k2", 515, 440, 455, 75, "Adapts to density: good when places cluster unevenly.\nUsually kept in memory and rebuilt periodically.\nGoogle's S2 and Uber's H3 are similar ideas.", **WARN)
+    d.write(OUT)

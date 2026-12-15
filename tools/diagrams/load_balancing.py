@@ -248,3 +248,4 @@ def build(OUT):
     _build(OUT)
     import load_balancing_basics
     load_balancing_basics.build(OUT)
+    load_balancing_basics.extras(OUT)

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="479" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Merkle trees: find the differences without comparing everything</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each leaf is a hash of one key range; each parent is a hash of its children. Compare from the top down.</text>
+<rect x="30" y="75" width="455" height="290" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Replica A</text>
+<rect x="515" y="75" width="455" height="290" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="525" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Replica B</text>
+<rect x="187" y="110" width="140" height="42" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.4"/>
+<text x="257.0" y="127.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">root</text>
+<text x="257.0" y="143.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">a7f3</text>
+<rect x="82" y="190" width="140" height="42" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="152.0" y="207.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">keys 0–49</text>
+<text x="152.0" y="223.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">19c2</text>
+<rect x="292" y="190" width="140" height="42" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.4"/>
+<text x="362.0" y="207.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">keys 50–99</text>
+<text x="362.0" y="223.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">e4b8</text>
+<rect x="42" y="275" width="96" height="42" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="90.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">0–24</text>
+<text x="90.0" y="308.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">51a0</text>
+<rect x="150" y="275" width="96" height="42" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="198.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">25–49</text>
+<text x="198.0" y="308.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">7d2e</text>
+<rect x="258" y="275" width="96" height="42" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.4"/>
+<text x="306.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">50–74</text>
+<text x="306.0" y="308.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">c91f</text>
+<rect x="366" y="275" width="96" height="42" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="414.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">75–99</text>
+<text x="414.0" y="308.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">3b44</text>
+<rect x="672" y="110" width="140" height="42" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.4"/>
+<text x="742.0" y="127.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">root</text>
+<text x="742.0" y="143.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">b210</text>
+<rect x="567" y="190" width="140" height="42" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="637.0" y="207.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">keys 0–49</text>
+<text x="637.0" y="223.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">19c2</text>
+<rect x="777" y="190" width="140" height="42" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.4"/>
+<text x="847.0" y="207.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">keys 50–99</text>
+<text x="847.0" y="223.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">f077</text>
+<rect x="527" y="275" width="96" height="42" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="575.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">0–24</text>
+<text x="575.0" y="308.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">51a0</text>
+<rect x="635" y="275" width="96" height="42" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="683.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">25–49</text>
+<text x="683.0" y="308.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">7d2e</text>
+<rect x="743" y="275" width="96" height="42" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.4"/>
+<text x="791.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">50–74</text>
+<text x="791.0" y="308.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">08d6</text>
+<rect x="851" y="275" width="96" height="42" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="899.0" y="292.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">75–99</text>
+<text x="899.0" y="308.0" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="11" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">3b44</text>
+<rect x="30" y="385" width="940" height="70" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="40" y="407.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">How the comparison goes</text>
+<text x="40" y="424.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Roots differ → compare children: keys 0–49 match, so that whole half is skipped. Keys 50–99 differ → compare its</text>
+<text x="40" y="441.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">children: only keys 50–74 differ. Only that range is sent between replicas: a few hashes compared instead of every key.</text>
+<polyline points="225.5,155.0 183.5,187.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="288.5,155.0 330.5,187.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="134.5,235.0 107.5,272.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="346.2,235.0 321.8,272.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="165.0,235.0 185.0,272.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="376.7,235.0 399.3,272.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="710.5,155.0 668.5,187.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="773.5,155.0 815.5,187.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="619.5,235.0 592.5,272.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="831.2,235.0 806.8,272.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="650.0,235.0 670.0,272.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<polyline points="861.7,235.0 884.3,272.0" fill="none" stroke="#545B64" stroke-width="1.6"/>
+<text x="988" y="471" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
