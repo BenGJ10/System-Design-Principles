@@ -2,7 +2,7 @@
 
 How traffic is spread across many servers, how broken servers are detected and avoided, and how users around the world reach the right region.
 
-**Total time:** ~5–6 hours. **Prerequisites:** [Foundations](../Introduction/README.md) and [Networking](../Networking/README.md).
+**Total time:** ~6–7 hours. **Prerequisites:** [Foundations](../Introduction/README.md) and [Networking](../Networking/README.md).
 
 **New to this?** Every lesson opens with a **"Start here: the basics"** section: the idea in plain English, an everyday analogy (supermarket counters, a pizza chain, a hotel front desk), a diagram and the new words explained. Read that first, then the deeper sections.
 
@@ -21,6 +21,7 @@ How traffic is spread across many servers, how broken servers are detected and a
 | 5 | [Sticky Sessions](5.%20Sticky%20Sessions.md) | Explain what a session is, session affinity, and why a shared session store is better | 40 min |
 | 6 | [Global Load Balancing](6.%20Global%20Load%20Balancing.md) | Explain why products run in several regions; route users to the nearest healthy one; reason about RTO/RPO | 45 min |
 | 7 | [Load Balancer vs Reverse Proxy vs API Gateway](7.%20Load%20Balancer%20vs%20Reverse%20Proxy%20vs%20API%20Gateway.md) | Tell the three apart by the question each answers, and place them on a request path | 35 min |
+| 8 | [Auto Scaling](8.%20Auto%20Scaling.md) | Pick a scaling metric and policy; handle warm-up, cooldowns and flapping; know what doesn't scale automatically | 50 min |
 
 ---
 
@@ -35,6 +36,7 @@ How traffic is spread across many servers, how broken servers are detected and a
 - [ ] I can make the load balancer itself highly available
 - [ ] I can explain why sticky sessions are a last resort
 - [ ] I can design multi-region routing and explain active-active vs active-passive
+- [ ] I can configure an auto scaling group and explain why it needs headroom
 
 ---
 
