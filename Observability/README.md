@@ -57,4 +57,4 @@ How to see what a running system is doing and keep changing it safely: logs, met
 
 Diagrams are in [`diagrams/`](diagrams/) (`.svg` + editable `.drawio`), generated from [`tools/diagrams/observability.py`](../tools/diagrams/observability.py).
 
-[← Chapter 9: Architecture Patterns](../Architecture%20Patterns/README.md) · [Back to the main guide](../README.md)
+[← Chapter 9: Architecture Patterns](../Architecture%20Patterns/README.md) · [Back to the main guide](../README.md) · [Chapter 11: Security →](../Security/README.md)

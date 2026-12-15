@@ -75,7 +75,7 @@ The full topic-by-topic roadmap, with book chapters to read alongside, is in **[
 | 8 | **[Reliability Patterns](Reliability%20Patterns/README.md)** | Timeouts and retries, circuit breakers, bulkheads, rate limiting, load shedding, failover, disaster recovery, chaos engineering | ✅ |
 | 9 | **[Architecture Patterns](Architecture%20Patterns/README.md)** | Architecture styles, DDD and service boundaries, service discovery, config and feature flags, CQRS, event sourcing, service mesh, migrations, serverless, multi-tenancy | ✅ |
 | 10 | **[Observability](Observability/README.md)** | Logs, metrics, traces, SLOs and burn-rate alerting, incident management, deployment strategies, CI/CD | ✅ |
-| 11 | Security | AuthN/AuthZ, OAuth 2.0, JWT, TLS, API security | 🚧 |
+| 11 | **[Security](Security/README.md)** | Threat modelling, AuthN/AuthZ, JWT, OAuth 2.0 and OIDC, access control, encryption and KMS, secrets and passwords, API security, OWASP Top 10, network security, compliance | ✅ |
 | 12 | **[Case Studies](High%20Level%20Designs/README.md)** | End-to-end designs from URL shortener to YouTube | 📝 |
 
 All case studies will follow the same template: **requirements → estimation → API → data model → high-level design → deep dives → bottlenecks → trade-offs**.
@@ -105,7 +105,7 @@ All case studies will follow the same template: **requirements → estimation �
 ├── Introduction/            ← chapter 1 (each chapter has a README.md index)
 │   └── diagrams/            ← *.svg (shown on GitHub) + *.drawio (editable source)
 ├── Networking/ · Load Balancing/ · Databases/ · Caching/ · Messaging and Processing/
-├── Distributed Systems/ · Reliability Patterns/ · Architecture Patterns/ · Observability/
+├── Distributed Systems/ · Reliability Patterns/ · Architecture Patterns/ · Observability/ · Security/
 ├── High Level Designs/      ← case studies
 ├── SOLID Principles/        ← low-level design
 ├── assets/                  ← README graphics

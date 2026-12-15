@@ -124,6 +124,14 @@ TILES = {
     "package": ("package", "#B45309"),
     "eye": ("eye", "#0891B2"),
     "gauge": ("gauge", "#16A34A"),
+    "key": ("key", "#B45309"),
+    "fingerprint": ("fingerprint", "#7C3AED"),
+    "idp": ("id-badge-2", "#2563EB"),
+    "attacker": ("spy", "#DC2626"),
+    "usershield": ("user-shield", "#0F766E"),
+    "audit": ("clipboard-list", "#475569"),
+    "website": ("world-www", "#0891B2"),
+    "kms": ("shield-lock", "#B45309"),
 }
 
 
