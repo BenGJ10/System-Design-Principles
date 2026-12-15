@@ -69,8 +69,8 @@ Every lesson opens with a **TL;DR** and ends with **Test yourself** questions wi
 | 4 | **[Databases](Databases/README.md)** | SQL vs NoSQL, transactions, indexing, normalization, replication, partitioning, sharding, storage types | ✅ |
 | 5 | **[Caching](Caching/README.md)** | Cache layers, read/write strategies, eviction, invalidation, common problems, Redis | ✅ |
 | 6 | **[Messaging](Messaging%20and%20Processing/README.md)** | Queues, pub/sub, delivery guarantees, Kafka, event-driven design, outbox, sagas, stream processing | ✅ |
-| 7 | Distributed Systems | Consensus (Raft), leader election, quorums, clocks, 2PC and sagas | 🚧 |
-| 8 | Reliability Patterns | Rate limiting, circuit breakers, bulkheads, disaster recovery | 🚧 |
+| 7 | **[Distributed Systems](Distributed%20Systems/README.md)** | Partial failure, clocks, failure detection, leader election, Raft, quorums, CRDTs, 2PC, distributed locks, unique IDs | ✅ |
+| 8 | **[Reliability Patterns](Reliability%20Patterns/README.md)** | Timeouts and retries, circuit breakers, bulkheads, rate limiting, load shedding, failover, disaster recovery, chaos engineering | ✅ |
 | 9 | Architecture Patterns | CQRS, event sourcing, service discovery, sidecar, serverless | 🚧 |
 | 10 | Observability | Logs, metrics, traces, SLO alerting, deployment strategies | 🚧 |
 | 11 | Security | AuthN/AuthZ, OAuth 2.0, JWT, TLS, API security | 🚧 |
@@ -103,6 +103,7 @@ All case studies will follow the same template: **requirements → estimation �
 ├── Introduction/            ← chapter 1 (each chapter has a README.md index)
 │   └── diagrams/            ← *.svg (shown on GitHub) + *.drawio (editable source)
 ├── Networking/ · Load Balancing/ · Databases/ · Caching/ · Messaging and Processing/
+├── Distributed Systems/ · Reliability Patterns/
 ├── High Level Designs/      ← case studies
 ├── SOLID Principles/        ← low-level design
 ├── assets/                  ← README graphics

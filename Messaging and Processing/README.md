@@ -48,4 +48,4 @@ How services hand off work and share events without waiting for each other, and 
 
 Diagrams are in [`diagrams/`](diagrams/) (`.svg` + editable `.drawio`), generated from [`tools/diagrams/messaging.py`](../tools/diagrams/messaging.py) and [`messaging_basics.py`](../tools/diagrams/messaging_basics.py).
 
-[← Chapter 5: Caching](../Caching/README.md) · [Back to the main guide](../README.md)
+[← Chapter 5: Caching](../Caching/README.md) · [Back to the main guide](../README.md) · [Chapter 7: Distributed Systems →](../Distributed%20Systems/README.md)
