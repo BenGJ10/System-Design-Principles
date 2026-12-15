@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="429" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Redis is a giant, very fast dictionary kept in memory</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Every value is stored under a key. Values can be simple strings or structures such as hashes, lists and sorted sets.</text>
+<rect x="190" y="85" width="780" height="155" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="200" y="124.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">key              value                              type</text>
+<text x="200" y="141.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">user:42:name     "Ben"                              string</text>
+<text x="200" y="158.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">session:9f2c     {user: 42, cart_items: 3}          hash</text>
+<text x="200" y="175.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">feed:42          [post:9, post:7, post:3]           list</text>
+<text x="200" y="192.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">leaderboard      Ben 980 · Anna 940 · Jerome 910    sorted set</text>
+<text x="200" y="209.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">online           {Ben, Bless, Wilson}               set</text>
+<rect x="190" y="260" width="450" height="140" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.4"/>
+<text x="200" y="300.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">SET user:42:name "Ben" EX 3600</text>
+<text x="200" y="317.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">GET user:42:name        → "Ben"</text>
+<text x="200" y="334.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">INCR page:views         → 1042</text>
+<text x="200" y="351.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">ZADD leaderboard 980 Ben</text>
+<text x="200" y="368.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#E2E8F0" text-anchor="start" xml:space="preserve">ZRANGE leaderboard 0 2 REV WITHSCORES</text>
+<rect x="660" y="260" width="310" height="140" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="670" y="300.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Like a coat check</text>
+<text x="670" y="317.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Hand in a value, give it a key.</text>
+<text x="670" y="334.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">Ask with the key, get it back in</text>
+<text x="670" y="351.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">under a millisecond. EX 3600 means</text>
+<text x="670" y="368.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">"throw it away after an hour".</text>
+<polyline points="112.0,190.9 187.0,186.4" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<svg x="50" y="165" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#C026D3"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" /></g></svg>
+<text x="78.0" y="237" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Redis</text><text x="78.0" y="252" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">(all in RAM)</text>
+<text x="988" y="421" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

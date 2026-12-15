@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="479" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The cache is full and a new item arrives. Who leaves?</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each eviction policy answers differently for the same four items.</text>
+<rect x="30" y="85" width="560" height="150" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="40" y="130.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">key           added   last used   times used</text>
+<text x="40" y="147.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">profile:ben   09:00   09:58       40</text>
+<text x="40" y="164.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">price:7       09:10   09:59        2</text>
+<text x="40" y="181.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">home-banner   09:20   09:30       95</text>
+<text x="40" y="198.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">news:today    09:40   09:41        1</text>
+<rect x="640" y="120" width="330" height="80" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="650" y="155.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">New: cart:anna wants in</text>
+<text x="650" y="172.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">The cache holds only 4 items.</text>
+<rect x="30" y="260" width="215" height="115" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="40" y="287.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">FIFO</text>
+<text x="40" y="304.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">first in, first out</text>
+<text x="40" y="321.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">→ evicts profile:ben</text>
+<text x="40" y="338.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">oldest, even though it's</text>
+<text x="40" y="355.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">used all the time</text>
+<rect x="272" y="260" width="215" height="115" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="282" y="296.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">LRU</text>
+<text x="282" y="313.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">least recently used</text>
+<text x="282" y="330.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">→ evicts home-banner</text>
+<text x="282" y="347.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">not touched since 09:30</text>
+<rect x="514" y="260" width="215" height="115" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="524" y="296.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">LFU</text>
+<text x="524" y="313.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">least frequently used</text>
+<text x="524" y="330.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">→ evicts news:today</text>
+<text x="524" y="347.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">used only once</text>
+<rect x="756" y="260" width="215" height="115" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="766" y="296.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Random</text>
+<text x="766" y="313.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">pick any</text>
+<text x="766" y="330.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">→ evicts whichever</text>
+<text x="766" y="347.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">cheap, and often fine</text>
+<rect x="30" y="395" width="940" height="55" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="40" y="426.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">The usual default is LRU (or a close approximation): what was used recently will probably be used again soon.</text>
+<polyline points="637.0,160.0 593.0,160.0" fill="none" stroke="#EA580C" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<text x="988" y="471" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

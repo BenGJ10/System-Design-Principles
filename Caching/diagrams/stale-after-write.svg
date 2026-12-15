@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="499" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Why you need a write strategy: the cache doesn't know the data changed</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Ben renames himself. The database is updated, but nobody tells the cache, so Anna still sees the old name.</text>
+<rect x="60" y="85" width="140" height="36" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="130.0" y="107.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">App</text>
+<rect x="129" y="380" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="130.0" y="385.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="430" y="85" width="140" height="36" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="500.0" y="107.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">Database</text>
+<rect x="499" y="380" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="500.0" y="385.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="800" y="85" width="140" height="36" rx="7" fill="#EEF2FF" stroke="#818CF8" stroke-width="1.4"/>
+<text x="870.0" y="107.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#3730A3" text-anchor="middle" xml:space="preserve">Cache</text>
+<rect x="869" y="380" width="2" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="870.0" y="385.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="129" y="169" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="130.0" y="174.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="499" y="169" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="500.0" y="174.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="425" y="213" width="150" height="30" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="500.0" y="232.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">name = Ben G</text>
+<rect x="795" y="213" width="150" height="30" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="870.0" y="232.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">name = Ben</text>
+<rect x="129" y="284" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="130.0" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="869" y="284" width="2" height="2" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="870.0" y="289.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="869" y="339" width="2" height="2" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="870.0" y="344.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="129" y="339" width="2" height="2" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="130.0" y="344.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="30" y="405" width="300" height="70" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="40" y="435.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Cache-aside: delete the key</text>
+<text x="40" y="452.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">after writing the database</text>
+<rect x="350" y="405" width="300" height="70" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="360" y="435.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Write-through: write the cache</text>
+<text x="360" y="452.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">and the database together</text>
+<rect x="670" y="405" width="300" height="70" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="680" y="435.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">TTL: let it expire on its own</text>
+<text x="680" y="452.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">(stale until then)</text>
+<polyline points="130.0,124.0 130.0,377.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="500.0,124.0 500.0,377.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="870.0,124.0 870.0,377.0" fill="none" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="6 4"/>
+<polyline points="134.0,170.0 496.0,170.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="223.6" y="160.0" width="182.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="315.0" y="175.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">① Ben saves: name = 'Ben G'</text>
+<polyline points="134.0,285.0 866.0,285.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="373.4" y="275.0" width="253.2" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="500.0" y="290.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">② Anna opens Ben's profile: GET user:1</text>
+<polyline points="866.0,340.0 134.0,340.0" fill="none" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="450.2" y="330.0" width="99.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="500.0" y="345.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">③ 'Ben' (old!)</text>
+<text x="988" y="491" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

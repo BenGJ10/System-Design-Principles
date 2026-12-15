@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="519" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Why caches help: how long things take, at human scale</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Stretch time so that 1 nanosecond becomes 1 second (bars on a log scale). Memory is a short wait; a database query is a long trip.</text>
+<rect x="30" y="105" width="280" height="46" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="40" y="132.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">Read from the CPU's own cache</text>
+<rect x="330" y="105" width="120" height="46" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="390.0" y="132.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">1 ns</text>
+<rect x="470" y="111" width="50" height="34" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="495.0" y="132.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="30" y="167" width="280" height="46" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="40" y="194.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">Read from RAM (in-process cache)</text>
+<rect x="330" y="167" width="120" height="46" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="390.0" y="194.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">100 ns</text>
+<rect x="470" y="173" width="140" height="34" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="540.0" y="194.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="30" y="229" width="280" height="46" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="40" y="256.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">Read from an SSD</text>
+<rect x="330" y="229" width="120" height="46" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="390.0" y="256.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">100 µs</text>
+<rect x="470" y="235" width="275" height="34" rx="7" fill="#EA580C" stroke="#EA580C" stroke-width="1.4"/>
+<text x="607.5" y="256.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="30" y="291" width="280" height="46" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="40" y="318.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">Ask Redis over the network</text>
+<rect x="330" y="291" width="120" height="46" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="390.0" y="318.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">0.5 ms</text>
+<rect x="470" y="297" width="306" height="34" rx="7" fill="#EA580C" stroke="#EA580C" stroke-width="1.4"/>
+<text x="623.0" y="318.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="30" y="353" width="280" height="46" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="40" y="380.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">Run a database query</text>
+<rect x="330" y="353" width="120" height="46" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="390.0" y="380.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">5 ms</text>
+<rect x="470" y="359" width="351" height="34" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="645.5" y="380.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="30" y="415" width="280" height="46" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="40" y="442.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">Round trip India ↔ USA</text>
+<rect x="330" y="415" width="120" height="46" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="390.0" y="442.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">200 ms</text>
+<rect x="470" y="421" width="423" height="34" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="681.5" y="442.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<text x="30" y="92" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#545B64" text-anchor="start">Operation</text>
+<text x="330" y="92" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#545B64" text-anchor="start">Real time</text>
+<text x="470" y="92" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#545B64" text-anchor="start">If 1 ns were 1 second</text>
+<text x="532" y="133" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">1 second</text>
+<text x="622" y="195" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">under 2 minutes</text>
+<text x="757" y="257" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">1 day</text>
+<text x="788" y="319" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">6 days</text>
+<text x="833" y="381" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">2 months</text>
+<text x="905" y="443" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">6 years</text>
+<text x="988" y="511" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

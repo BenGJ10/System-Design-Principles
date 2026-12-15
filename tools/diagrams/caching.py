@@ -18,7 +18,7 @@ def three(d, app_label="Application", cache_label="Cache (Redis)", db_label="Dat
     d.node("db", "db", 450, y + 120, db_label)
 
 
-def build(OUT):
+def _build(OUT):
     # 1. Hit and miss ------------------------------------------------------------------
     d = Diagram("cache-hit-miss", "Cache hit vs cache miss", 960, 470,
                 "Check the fast cache first; only on a miss pay for the slow database, then remember the answer.")
@@ -194,3 +194,9 @@ def build(OUT):
     d.note(500, 480, "Add a node: move some slots to it. Memcached does the same job with consistent hashing in the client.",
            anchor="middle", color="#64748B")
     d.write(OUT)
+
+
+def build(OUT):
+    _build(OUT)
+    import caching_basics
+    caching_basics.build(OUT)
