@@ -15,7 +15,7 @@
 **[Roadmap](#roadmap)** &nbsp;·&nbsp;
 **[Chapters](#chapters)** &nbsp;·&nbsp;
 **[Case studies](High%20Level%20Designs/README.md)** &nbsp;·&nbsp;
-**[LLD](LLD_Roadmap.md)** &nbsp;·&nbsp;
+**[LLD](SOLID%20Principles/SOLID%20Principles%20in%20Java.md)** &nbsp;·&nbsp;
 **[Study plans](#study-plans)**
 
 </div>
@@ -52,6 +52,8 @@ Every lesson opens with a **TL;DR** and ends with **Test yourself** questions wi
 ## Roadmap
 
 <img src="assets/roadmap.svg" alt="Learning path: 12 chapters from Foundations to Case Studies" width="100%">
+
+The full topic-by-topic roadmap, with book chapters to read alongside, is in **[System Design Principles Roadmap (PDF)](System%20Design%20Principles%20Roadmap.pdf)**.
 
 ## The interview framework
 
@@ -99,7 +101,7 @@ All case studies will follow the same template: **requirements → estimation �
 ```
 .
 ├── README.md
-├── HLD_Roadmap.md · LLD_Roadmap.md
+├── System Design Principles Roadmap.pdf
 ├── Introduction/            ← chapter 1 (each chapter has a README.md index)
 │   └── diagrams/            ← *.svg (shown on GitHub) + *.drawio (editable source)
 ├── Networking/ · Load Balancing/ · Databases/ · Caching/ · Messaging and Processing/
