@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="439" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Deadlines: pass the time that's left, not a fresh timeout</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Ben's app will wait 1 second. Each service subtracts what it used and tells the next one how much time remains.</text>
+<rect x="30" y="125" width="215" height="110" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="40" y="175.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Ben's app</text>
+<text x="40" y="192.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">will wait 1,000 ms</text>
+<rect x="272" y="125" width="215" height="110" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="282" y="175.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">API gateway</text>
+<text x="282" y="192.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">used 150 ms</text>
+<rect x="514" y="125" width="215" height="110" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="524" y="175.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Orders service</text>
+<text x="524" y="192.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">used 300 ms</text>
+<rect x="756" y="125" width="215" height="110" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="766" y="158.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Inventory service</text>
+<text x="766" y="175.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">needs ~600 ms:</text>
+<text x="766" y="192.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">not enough time left,</text>
+<text x="766" y="209.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">fails fast</text>
+<rect x="30" y="265" width="455" height="140" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="40" y="305.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Without deadlines</text>
+<text x="40" y="322.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">Every hop uses its own fixed timeout (say 2 s).</text>
+<text x="40" y="339.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">The app gives up after 1 s, but Orders and</text>
+<text x="40" y="356.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">Inventory keep working for another second or</text>
+<text x="40" y="373.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">two on a request nobody is waiting for.</text>
+<rect x="515" y="265" width="455" height="140" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="525" y="305.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">With deadline propagation</text>
+<text x="525" y="322.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">The remaining time travels with the request</text>
+<text x="525" y="339.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">(e.g. a header or gRPC deadline). Work that</text>
+<text x="525" y="356.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">can't finish in time stops early, freeing</text>
+<text x="525" y="373.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">capacity for requests that can.</text>
+<polyline points="248.0,180.0 269.0,180.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="490.0,180.0 511.0,180.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="732.0,180.0 753.0,180.0" fill="none" stroke="#EA580C" stroke-width="1.6" marker-end="url(#arrg)"/>
+<text x="258" y="112" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#2563EB" text-anchor="middle">1,000 ms left</text>
+<text x="500" y="112" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#2563EB" text-anchor="middle">850 ms left</text>
+<text x="742" y="112" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#EA580C" text-anchor="middle">550 ms left</text>
+<text x="988" y="431" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

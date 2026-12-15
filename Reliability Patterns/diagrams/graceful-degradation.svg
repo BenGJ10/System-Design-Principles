@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Graceful degradation: lose features, not the page</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">A product page depends on many services. When some fail, the page still sells, with less decoration.</text>
+<rect x="30" y="75" width="455" height="320" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Everything healthy</text>
+<rect x="515" y="75" width="455" height="320" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="525" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">Reviews and recommendation services down</text>
+<rect x="50" y="115" width="415" height="44" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="60" y="141.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Title, price, photos</text>
+<rect x="50" y="169" width="415" height="44" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="60" y="195.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Buy button</text>
+<rect x="50" y="223" width="415" height="44" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="60" y="249.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Reviews</text>
+<rect x="50" y="277" width="415" height="44" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="60" y="303.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Recommended for you</text>
+<rect x="50" y="331" width="415" height="44" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="60" y="357.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Recently viewed</text>
+<rect x="535" y="115" width="415" height="44" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545" y="141.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Title, price, photos  ✓</text>
+<rect x="535" y="169" width="415" height="44" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="545" y="195.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Buy button  ✓</text>
+<rect x="535" y="223" width="415" height="44" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="545" y="249.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Reviews: cached copy from 2 h ago</text>
+<rect x="535" y="277" width="415" height="44" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="545" y="303.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Recommended → popular items (static list)</text>
+<rect x="535" y="331" width="415" height="44" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="545" y="357.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#64748B" text-anchor="start" xml:space="preserve">Recently viewed: hidden</text>
+<rect x="30" y="410" width="940" height="45" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="40" y="436.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Decide in advance which parts are core (must work) and which are optional (can be cached, simplified or hidden).</text>
+<text x="988" y="461" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

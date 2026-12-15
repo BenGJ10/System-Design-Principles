@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Load shedding keeps useful work flowing when overloaded</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Goodput = requests that succeed in time. Past capacity, a server that accepts everything ends up finishing almost nothing.</text>
+<rect x="30" y="75" width="455" height="290" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">Accepts everything</text>
+<rect x="515" y="75" width="455" height="290" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="525" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Sheds load above capacity</text>
+<rect x="80" y="225.0" width="60" height="90.0" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="110.0" y="274.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="175" y="135.0" width="60" height="180.0" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="205.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="270" y="234.0" width="60" height="81.0" rx="7" fill="#FCA5A5" stroke="#DC2626" stroke-width="1.4"/>
+<text x="300.0" y="278.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="365" y="297.0" width="60" height="18.0" rx="7" fill="#FCA5A5" stroke="#DC2626" stroke-width="1.4"/>
+<text x="395.0" y="310.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="565" y="225.0" width="60" height="90.0" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="595.0" y="274.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="660" y="135.0" width="60" height="180.0" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="690.0" y="229.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="755" y="140.4" width="60" height="174.6" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="785.0" y="231.7" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="850" y="144.0" width="60" height="171.0" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="880.0" y="233.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="30" y="385" width="455" height="65" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="40" y="413.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Queues grow, every request gets slow, clients</text>
+<text x="40" y="430.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">time out and retry: work is done but nobody gets it.</text>
+<rect x="515" y="385" width="455" height="65" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="525" y="413.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Extra requests get a fast 503 (or low-priority ones</text>
+<text x="525" y="430.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">are dropped), so the rest finish in time.</text>
+<text x="110" y="217.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle">50%</text>
+<text x="110" y="333" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">50%</text>
+<text x="205" y="127.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle">100%</text>
+<text x="205" y="333" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">100%</text>
+<text x="300" y="226.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle">45%</text>
+<text x="300" y="333" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">150%</text>
+<text x="395" y="289.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle">10%</text>
+<text x="395" y="333" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">200%</text>
+<text x="257" y="353" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">offered load (100% = capacity)</text>
+<text x="595" y="217.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle">50%</text>
+<text x="595" y="333" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">50%</text>
+<text x="690" y="127.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle">100%</text>
+<text x="690" y="333" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">100%</text>
+<text x="785" y="132.4" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle">97%</text>
+<text x="785" y="333" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">150%</text>
+<text x="880" y="136.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle">95%</text>
+<text x="880" y="333" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">200%</text>
+<text x="742" y="353" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">offered load (100% = capacity)</text>
+<text x="988" y="461" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

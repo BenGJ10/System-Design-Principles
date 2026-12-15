@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="429" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The weakness of fixed windows</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Limit: 100 requests per minute, counted in fixed windows (00:00–00:59, 01:00–01:59…). Watch the boundary.</text>
+<rect x="120.0" y="110" width="386.0" height="150" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="313.0" y="189.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#64748B" text-anchor="middle" xml:space="preserve">Window 1: allows 100</text>
+<rect x="510.0" y="110" width="390.0" height="150" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="705.0" y="189.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#64748B" text-anchor="middle" xml:space="preserve">Window 2: allows 100</text>
+<rect x="497.0" y="150" width="12" height="110" rx="7" fill="#FCA5A5" stroke="#DC2626" stroke-width="1.4"/>
+<text x="503.0" y="209.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="512.0" y="150" width="12" height="110" rx="7" fill="#FCA5A5" stroke="#DC2626" stroke-width="1.4"/>
+<text x="518.0" y="209.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="120.0" y="270" width="780.0" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="510.0" y="275.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="30" y="320" width="455" height="85" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="40" y="349.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Fixed window</text>
+<text x="40" y="366.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Simple (one counter per window), but 200 requests</text>
+<text x="40" y="383.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">can get through in 2 seconds, double the limit.</text>
+<rect x="515" y="320" width="455" height="85" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="525" y="349.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Sliding window / token bucket</text>
+<text x="525" y="366.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Count over the last 60 seconds at any moment, or use</text>
+<text x="525" y="383.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">a token bucket: bursts at the boundary are capped.</text>
+<text x="503.5" y="100" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#DC2626" text-anchor="middle">100 at 00:59 + 100 at 01:00</text>
+<text x="120.0" y="290" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">00:00</text>
+<text x="315.0" y="290" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">00:30</text>
+<text x="510.0" y="290" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">01:00</text>
+<text x="705.0" y="290" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">01:30</text>
+<text x="900.0" y="290" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">02:00</text>
+<text x="988" y="421" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="429" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">A circuit breaker over time</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Calls from the checkout service to a payment provider. When too many fail, the breaker opens and stops calling for a while.</text>
+<rect x="40" y="95" width="44" height="50" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="62.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="92" y="95" width="44" height="50" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="114.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="144" y="95" width="44" height="50" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="166.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">✗</text>
+<rect x="196" y="95" width="44" height="50" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="218.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="248" y="95" width="44" height="50" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="270.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">✗</text>
+<rect x="300" y="95" width="44" height="50" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="322.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">✗</text>
+<rect x="352" y="95" width="44" height="50" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="374.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">✗</text>
+<rect x="404" y="95" width="44" height="50" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="426.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">✗</text>
+<rect x="456" y="95" width="44" height="50" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="478.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">✗</text>
+<rect x="508" y="95" width="44" height="50" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="530.0" y="116.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#64748B" text-anchor="middle" xml:space="preserve">fall-</text>
+<text x="530.0" y="131.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">back</text>
+<rect x="560" y="95" width="44" height="50" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="582.0" y="116.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#64748B" text-anchor="middle" xml:space="preserve">fall-</text>
+<text x="582.0" y="131.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">back</text>
+<rect x="612" y="95" width="44" height="50" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="634.0" y="116.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#64748B" text-anchor="middle" xml:space="preserve">fall-</text>
+<text x="634.0" y="131.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">back</text>
+<rect x="664" y="95" width="44" height="50" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="686.0" y="116.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#64748B" text-anchor="middle" xml:space="preserve">fall-</text>
+<text x="686.0" y="131.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">back</text>
+<rect x="716" y="95" width="44" height="50" rx="7" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="738.0" y="116.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#64748B" text-anchor="middle" xml:space="preserve">fall-</text>
+<text x="738.0" y="131.1" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="normal" fill="#64748B" text-anchor="middle" xml:space="preserve">back</text>
+<rect x="768" y="95" width="44" height="50" rx="7" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="790.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="820" y="95" width="44" height="50" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="842.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="872" y="95" width="44" height="50" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="894.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="924" y="95" width="44" height="50" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="946.0" y="125.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">✓</text>
+<rect x="40" y="165" width="460" height="36" rx="7" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="270.0" y="187.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">Closed: calls go through, failures are counted</text>
+<rect x="508" y="165" width="252" height="36" rx="7" fill="#FEE2E2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="634.0" y="187.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">Open: fail fast for 30 s</text>
+<rect x="768" y="165" width="44" height="36" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="790.0" y="187.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">trial</text>
+<rect x="820" y="165" width="148" height="36" rx="7" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="894.0" y="187.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">Closed again</text>
+<rect x="30" y="255" width="300" height="145" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="40" y="297.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Trip</text>
+<text x="40" y="314.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">5 failures in the last 10 calls</text>
+<text x="40" y="331.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">(or &gt; 50% failing) → open.</text>
+<text x="40" y="348.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">No more calls to a service</text>
+<text x="40" y="365.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">that is clearly struggling.</text>
+<rect x="350" y="255" width="300" height="145" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="360" y="297.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Fail fast</text>
+<text x="360" y="314.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">While open, callers get an</text>
+<text x="360" y="331.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">immediate error or a fallback</text>
+<text x="360" y="348.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">("payment delayed, we'll</text>
+<text x="360" y="365.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">confirm by email").</text>
+<rect x="670" y="255" width="300" height="145" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="680" y="297.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Probe, then recover</text>
+<text x="680" y="314.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">After 30 s, let one trial call</text>
+<text x="680" y="331.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">through (half-open). Success</text>
+<text x="680" y="348.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">closes the breaker; failure</text>
+<text x="680" y="365.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">opens it for another 30 s.</text>
+<text x="790" y="225" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#78350F" text-anchor="middle">half-open</text>
+<text x="988" y="421" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

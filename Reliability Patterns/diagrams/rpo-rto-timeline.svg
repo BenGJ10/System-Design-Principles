@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="419" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">RPO and RTO on one timeline</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">The last backup was at 02:00. A disaster hits at 05:00. Service is back at 07:00.</text>
+<rect x="100" y="230" width="800" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="500.0" y="235.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="300" y="150" width="300" height="60" rx="7" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.4"/>
+<text x="450.0" y="184.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">RPO: up to 3 hours of data lost</text>
+<rect x="600" y="150" width="200" height="60" rx="7" fill="#FEE2E2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="700.0" y="184.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">RTO: 2 hours down</text>
+<rect x="299" y="95" width="3" height="135" rx="7" fill="#2563EB" stroke="#2563EB" stroke-width="1.4"/>
+<text x="300.5" y="166.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="599" y="95" width="3" height="135" rx="7" fill="#DC2626" stroke="#DC2626" stroke-width="1.4"/>
+<text x="600.5" y="166.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="799" y="95" width="3" height="135" rx="7" fill="#16A34A" stroke="#16A34A" stroke-width="1.4"/>
+<text x="800.5" y="166.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="30" y="290" width="455" height="105" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="40" y="321.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">RPO (recovery point objective)</text>
+<text x="40" y="338.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">How much recent data you can afford to lose.</text>
+<text x="40" y="355.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Set by how often you back up or replicate:</text>
+<text x="40" y="372.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">nightly backups → up to 24 h; streaming replicas → seconds.</text>
+<rect x="515" y="290" width="455" height="105" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="525" y="321.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">RTO (recovery time objective)</text>
+<text x="525" y="338.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">How long you can afford to be down.</text>
+<text x="525" y="355.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">Set by how ready the spare is and how automated</text>
+<text x="525" y="372.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">the failover: restore from backup → hours; hot standby → minutes.</text>
+<text x="100" y="252" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">00:00</text>
+<text x="200" y="252" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">01:00</text>
+<text x="300" y="252" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">02:00</text>
+<text x="400" y="252" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">03:00</text>
+<text x="500" y="252" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">04:00</text>
+<text x="600" y="252" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">05:00</text>
+<text x="700" y="252" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">06:00</text>
+<text x="800" y="252" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">07:00</text>
+<text x="900" y="252" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">08:00</text>
+<text x="300" y="88" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2563EB" text-anchor="middle">last backup</text>
+<text x="600" y="88" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#DC2626" text-anchor="middle">disaster</text>
+<text x="800" y="88" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#16A34A" text-anchor="middle">restored</text>
+<text x="988" y="411" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

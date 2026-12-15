@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="499" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Why retries need backoff and jitter</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">A service blips and 1,000 clients fail at once. If they all retry on the same schedule, they hit it together again and again.</text>
+<rect x="180" y="215" width="744" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="552.0" y="220.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="180" y="385" width="744" height="2" rx="7" fill="#94A3B8" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="552.0" y="390.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="middle" xml:space="preserve"></text>
+<rect x="185.0" y="105" width="30" height="110" rx="7" fill="#93C5FD" stroke="#2563EB" stroke-width="1.4"/>
+<text x="200.0" y="164.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="273.0" y="105" width="30" height="110" rx="7" fill="#FCA5A5" stroke="#DC2626" stroke-width="1.4"/>
+<text x="288.0" y="164.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="361.0" y="105" width="30" height="110" rx="7" fill="#FCA5A5" stroke="#DC2626" stroke-width="1.4"/>
+<text x="376.0" y="164.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="537.0" y="105" width="30" height="110" rx="7" fill="#FCA5A5" stroke="#DC2626" stroke-width="1.4"/>
+<text x="552.0" y="164.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7F1D1D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="185.0" y="275" width="30" height="110" rx="7" fill="#93C5FD" stroke="#2563EB" stroke-width="1.4"/>
+<text x="200.0" y="334.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve"></text>
+<rect x="239.8" y="355" width="26" height="30" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="252.8" y="374.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="283.8" y="337" width="26" height="48" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="296.8" y="365.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="327.8" y="323" width="26" height="62" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="340.8" y="358.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="371.8" y="330" width="26" height="55" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="384.8" y="361.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="415.8" y="341" width="26" height="44" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="428.8" y="367.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="459.8" y="327" width="26" height="58" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="472.8" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="503.79999999999995" y="345" width="26" height="40" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="516.8" y="369.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="547.8" y="351" width="26" height="34" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="560.8" y="372.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="591.8" y="357" width="26" height="28" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="604.8" y="375.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="635.8" y="353" width="26" height="32" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="648.8" y="373.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="679.8" y="363" width="26" height="22" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="692.8" y="378.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="723.8" y="367" width="26" height="18" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="736.8" y="380.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="767.8" y="371" width="26" height="14" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="780.8" y="382.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="811.8" y="374" width="26" height="11" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="824.8" y="383.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="855.8" y="377" width="26" height="8" rx="7" fill="#86EFAC" stroke="#16A34A" stroke-width="1.4"/>
+<text x="868.8" y="385.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#14532D" text-anchor="middle" xml:space="preserve"></text>
+<rect x="30" y="425" width="455" height="60" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="40" y="450.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Synchronised retries = a retry storm</text>
+<text x="40" y="467.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">The recovering service is hit by 1,000 at once, every time.</text>
+<rect x="515" y="425" width="455" height="60" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="525" y="450.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Backoff + jitter spreads the load out</text>
+<text x="525" y="467.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">The service gets a gentle trickle it can actually handle.</text>
+<text x="30" y="160" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Fixed retry times</text><text x="30" y="175" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">(1 s, 2 s, 4 s)</text>
+<text x="30" y="330" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Exponential backoff</text><text x="30" y="345" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">+ random jitter</text>
+<text x="288" y="98" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#DC2626" text-anchor="middle">1,000</text>
+<text x="376" y="98" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#DC2626" text-anchor="middle">1,000</text>
+<text x="552" y="98" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#DC2626" text-anchor="middle">1,000</text>
+<text x="200" y="98" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#2563EB" text-anchor="middle">1,000</text>
+<text x="200" y="405" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">0 s</text>
+<text x="288" y="405" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">1 s</text>
+<text x="376" y="405" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">2 s</text>
+<text x="464" y="405" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">3 s</text>
+<text x="552" y="405" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">4 s</text>
+<text x="640" y="405" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">5 s</text>
+<text x="728" y="405" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">6 s</text>
+<text x="816" y="405" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">7 s</text>
+<text x="904" y="405" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">8 s</text>
+<text x="988" y="491" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
