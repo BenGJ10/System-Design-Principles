@@ -48,9 +48,9 @@ The patterns that keep a system working when parts of it fail or get overloaded:
 | [Retry storm vs jitter](diagrams/retry-storm-vs-jitter.svg) · [Deadline budget](diagrams/deadline-budget.svg) | Timeouts and Retries |
 | [Circuit breaker timeline](diagrams/breaker-timeline.svg) | Circuit Breakers |
 | [Shared vs separate pools](diagrams/shared-vs-separate-pools.svg) · [Cell-based architecture](diagrams/cell-architecture.svg) | Bulkheads and Isolation |
-| [Token bucket](diagrams/token-bucket.svg) · [Fixed-window burst](diagrams/fixed-window-burst.svg) | Rate Limiting |
+| [Token bucket](diagrams/token-bucket.svg) · [Fixed-window burst](diagrams/fixed-window-burst.svg) · [Shared rate limiter](diagrams/shared-rate-limiter.svg) | Rate Limiting |
 | [Goodput collapse](diagrams/goodput-collapse.svg) · [Graceful degradation](diagrams/graceful-degradation.svg) | Load Shedding and Graceful Degradation |
-| [Active-passive vs active-active](diagrams/active-passive-vs-active.svg) | Redundancy and Failover |
+| [Active-passive vs active-active](diagrams/active-passive-vs-active.svg) · [Failure domains](diagrams/failure-domains.svg) | Redundancy and Failover |
 | [RPO and RTO](diagrams/rpo-rto-timeline.svg) · [DR strategies](diagrams/dr-strategies.svg) | Disaster Recovery |
 | [Chaos experiment loop](diagrams/chaos-loop.svg) | Chaos Engineering |
 

@@ -35,16 +35,16 @@ How a request gets from a user's device to your servers and back, and the protoc
 |---|---|
 | [IP and ports](diagrams/ip-and-ports.svg) · [Packet journey](diagrams/packet-journey.svg) · [Request journey](diagrams/request-journey.svg) | Networking Basics |
 | [Layers as envelopes](diagrams/encapsulation-nesting.svg) | OSI and TCP/IP |
-| [TCP vs UDP delivery](diagrams/tcp-vs-udp-delivery.svg) | TCP vs UDP |
+| [TCP vs UDP delivery](diagrams/tcp-vs-udp-delivery.svg) · [Head-of-line blocking](diagrams/hol-blocking.svg) | TCP vs UDP |
 | [HTTP vs HTTPS](diagrams/http-vs-https.svg) · [TLS termination](diagrams/tls-termination.svg) | HTTP and HTTPS |
 | [DNS lookup and caches](diagrams/dns-lookup-caches.svg) · [DNS resolution](diagrams/dns-resolution.svg) · [DNS geo routing](diagrams/dns-geo-routing.svg) | DNS |
 | [Near vs far](diagrams/cdn-near-vs-far.svg) · [CDN edge](diagrams/cdn-edge.svg) | CDN |
 | [What is a proxy](diagrams/what-is-a-proxy.svg) · [Forward vs reverse proxy](diagrams/forward-vs-reverse-proxy.svg) | Proxies |
 | [One front door](diagrams/gateway-front-door.svg) · [API gateway](diagrams/api-gateway.svg) | API Gateway |
-| [Serialization](diagrams/serialization.svg) | API Communication Styles |
-| [REST resources](diagrams/rest-resources.svg) | RESTful API Design |
+| [Serialization](diagrams/serialization.svg) · [REST vs GraphQL](diagrams/rest-vs-graphql.svg) | API Communication Styles |
+| [REST resources](diagrams/rest-resources.svg) · [Offset vs cursor](diagrams/offset-vs-cursor.svg) | RESTful API Design |
 | [Polling vs push](diagrams/polling-vs-push.svg) · [WebSocket scaling](diagrams/websocket-scaling.svg) | Real-Time Communication |
-| [Works on my machine](diagrams/works-on-my-machine.svg) | Virtualization vs Containerization |
+| [Works on my machine](diagrams/works-on-my-machine.svg) · [VM vs container stacks](diagrams/vm-vs-container-stack.svg) | Virtualization vs Containerization |
 
 Each `.svg` has a matching editable `.drawio` in [`diagrams/`](diagrams/). They're generated from [`tools/diagrams/networking.py`](../tools/diagrams/networking.py) and [`networking_basics.py`](../tools/diagrams/networking_basics.py).
 
