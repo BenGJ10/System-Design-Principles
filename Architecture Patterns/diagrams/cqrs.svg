@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">CQRS: separate models for writing and reading</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Commands change state through the write model. Queries read from views built for them, updated by events.</text>
+<rect x="170" y="105" width="170" height="60" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="255.0" y="130.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">Commands</text>
+<text x="255.0" y="147.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">PlaceOrder, CancelOrder</text>
+<rect x="170" y="285" width="170" height="60" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="255.0" y="310.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Queries</text>
+<text x="255.0" y="327.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">MyOrders, SalesByDay</text>
+<rect x="400" y="95" width="180" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="490.0" y="122.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">Write model</text>
+<text x="490.0" y="139.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">validates rules,</text>
+<text x="490.0" y="156.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">normalized tables</text>
+<rect x="400" y="275" width="180" height="80" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="490.0" y="302.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">Read side</text>
+<text x="490.0" y="319.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">simple lookups on</text>
+<text x="490.0" y="336.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">pre-built views</text>
+<rect x="30" y="405" width="720" height="50" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="40" y="434.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Each side scales and is shaped for its own job. The cost: read views lag the write side by a moment (eventual consistency).</text>
+<polyline points="102.0,211.1 188.6,168.0" fill="none" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="102.0,243.8 184.1,282.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="343.0,135.0 397.0,135.0" fill="none" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="583.0,131.8 634.0,130.0" fill="none" stroke="#DC2626" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="662.9,193.0 662.5,219.0" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="619.3" y="196.0" width="86.8" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="662.6949152542372" y="211.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">outbox / CDC</text>
+<polyline points="690.0,230.7 814.0,158.3" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="690.0,250.9 814.0,268.1" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="690.0,268.8 814.0,365.2" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="343.0,315.0 397.0,315.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="490.0,358.0 490.0,387.0 814.0,387.0" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arrg)"/>
+<rect x="611.8" y="377.0" width="80.4" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="652.0" y="392.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">reads views</text>
+<svg x="40" y="200" width="56" height="56" viewBox="0 0 48 48"><path fill="#242f3e" fill-rule="evenodd" d="M28.639 9.286c0-2.915 2.413-5.286 5.38-5.286s5.378 2.371 5.378 5.286-2.412 5.286-5.378 5.286-5.38-2.371-5.38-5.286m11.524 7.048a11.7 11.7 0 0 0-2.035-1.001c1.97-1.31 3.269-3.531 3.269-6.047 0-4.017-3.31-7.286-7.378-7.286-4.069 0-7.38 3.269-7.38 7.286 0 2.51 1.293 4.728 3.256 6.039a11.9 11.9 0 0 0-3.546 2.1l1.303 1.518A9.77 9.77 0 0 1 34 16.572c1.802 0 3.569.505 5.109 1.461 2.74 1.702 4.538 4.692 4.844 7.967H34v2h11a1 1 0 0 0 1-1c0-4.343-2.236-8.43-5.837-10.666M8.639 9.286C8.639 6.371 11.052 4 14.019 4s5.378 2.371 5.378 5.286-2.412 5.286-5.378 5.286-5.38-2.371-5.38-5.286M14 26H4.046C4.53 20.717 8.81 16.572 14 16.572c1.802 0 3.569.505 5.109 1.461.432.269.849.575 1.24.91l1.303-1.517a11.71 11.71 0 0 0-3.524-2.093c1.97-1.31 3.269-3.531 3.269-6.047 0-4.017-3.31-7.286-7.378-7.286-4.069 0-7.38 3.269-7.38 7.286 0 2.515 1.298 4.737 3.268 6.046C5.302 17.071 2 21.638 2 27a1 1 0 0 0 1 1h11zm.046 18c.484-5.283 4.764-9.428 9.954-9.428 1.802 0 3.569.505 5.109 1.461 2.74 1.702 4.538 4.692 4.844 7.967zm4.593-16.714c0-2.915 2.413-5.286 5.38-5.286s5.378 2.371 5.378 5.286-2.412 5.286-5.378 5.286-5.38-2.371-5.38-5.286m11.524 7.048a11.7 11.7 0 0 0-2.035-1.001c1.97-1.31 3.269-3.531 3.269-6.047 0-4.017-3.31-7.286-7.378-7.286-4.069 0-7.38 3.269-7.38 7.286 0 2.515 1.298 4.737 3.268 6.046C15.302 35.071 12 39.638 12 45a1 1 0 0 0 1 1h22a1 1 0 0 0 1-1c0-4.343-2.236-8.43-5.837-10.666"/></svg>
+<text x="68.0" y="272" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Clients</text>
+<svg x="640" y="105" width="48" height="48" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#C026D3"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g></svg>
+<text x="664.0" y="169" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Postgres</text><text x="664.0" y="184" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">(source of truth)</text>
+<svg x="640" y="225" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#DB2777"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M18 8a3 3 0 0 1 0 6" />
+  <path d="M10 8v11a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-5" />
+  <path d="M12 8h0l4.524 -3.77a.9 .9 0 0 1 1.476 .692v12.156a.9 .9 0 0 1 -1.476 .692l-4.524 -3.77h-8a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h8" /></g></svg>
+<text x="662.0" y="285" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">events</text><text x="662.0" y="300" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">OrderPlaced</text>
+<svg x="820" y="120" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#C026D3"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" /></g></svg>
+<text x="842.0" y="180" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Redis: "my orders"</text><text x="842.0" y="195" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">per user</text>
+<svg x="820" y="250" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0891B2"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M4 19l16 0" />
+  <path d="M4 15l4 -6l4 2l4 -5l4 4" /></g></svg>
+<text x="842.0" y="310" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Warehouse:</text><text x="842.0" y="325" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">sales by day</text>
+<svg x="820" y="365" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0F766E"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M15 15m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M18.5 18.5l2.5 2.5" />
+  <path d="M4 6h16" />
+  <path d="M4 12h4" />
+  <path d="M4 18h4" /></g></svg>
+<text x="842.0" y="425" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Search index</text>
+<text x="988" y="461" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

@@ -56,4 +56,4 @@ The patterns that keep a system working when parts of it fail or get overloaded:
 
 Diagrams are in [`diagrams/`](diagrams/) (`.svg` + editable `.drawio`), generated from [`tools/diagrams/reliability.py`](../tools/diagrams/reliability.py).
 
-[← Chapter 7: Distributed Systems](../Distributed%20Systems/README.md) · [Back to the main guide](../README.md)
+[← Chapter 7: Distributed Systems](../Distributed%20Systems/README.md) · [Back to the main guide](../README.md) · [Chapter 9: Architecture Patterns →](../Architecture%20Patterns/README.md)

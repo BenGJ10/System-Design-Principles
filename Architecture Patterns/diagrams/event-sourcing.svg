@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Event sourcing: store what happened, derive the state</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Instead of overwriting Ben's balance, append every change as an event. Today's balance is the events added up.</text>
+<rect x="30" y="110" width="170" height="60" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="115.0" y="144.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4C1D95" text-anchor="middle" xml:space="preserve">#1  AccountOpened</text>
+<rect x="220" y="110" width="170" height="60" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="305.0" y="144.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4C1D95" text-anchor="middle" xml:space="preserve">#2  Deposited ₹5,000</text>
+<rect x="410" y="110" width="170" height="60" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="495.0" y="144.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4C1D95" text-anchor="middle" xml:space="preserve">#3  Withdrew ₹1,200</text>
+<rect x="600" y="110" width="170" height="60" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="685.0" y="144.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4C1D95" text-anchor="middle" xml:space="preserve">#4  Deposited ₹800</text>
+<rect x="790" y="110" width="170" height="60" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="875.0" y="144.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4C1D95" text-anchor="middle" xml:space="preserve">#5  Withdrew ₹600</text>
+<rect x="30" y="230" width="290" height="90" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="40" y="253.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Current state (rebuilt by replay)</text>
+<text x="40" y="270.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Ben's account: ₹4,000</text>
+<text x="40" y="287.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Or load a snapshot at #4 and</text>
+<text x="40" y="304.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">apply just #5.</text>
+<rect x="355" y="230" width="290" height="90" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="365" y="253.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Projections (read models)</text>
+<text x="365" y="270.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">monthly statement, fraud</text>
+<text x="365" y="287.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">features, balance cache: each</text>
+<text x="365" y="304.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">built by reading the same events</text>
+<rect x="680" y="230" width="290" height="90" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="690" y="253.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="start" xml:space="preserve">Time travel and audit</text>
+<text x="690" y="270.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">"What was the balance on</text>
+<text x="690" y="287.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">3 March?" Replay up to that</text>
+<text x="690" y="304.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E293B" text-anchor="start" xml:space="preserve">event. Nothing is ever lost.</text>
+<rect x="30" y="345" width="940" height="100" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="40" y="373.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">The costs</text>
+<text x="40" y="390.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">• Events are permanent, so changing their shape needs versioning (upcasting old events).</text>
+<text x="40" y="407.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">• Replays get slow without snapshots; queries need projections, which are eventually consistent.</text>
+<text x="40" y="424.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">• Deleting personal data (GDPR) needs care: store personal fields encrypted and throw away the key (crypto-shredding).</text>
+<polyline points="203.0,140.0 217.0,140.0" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="393.0,140.0 407.0,140.0" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="583.0,140.0 597.0,140.0" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="773.0,140.0 787.0,140.0" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<text x="30" y="98" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="start">Event store (append-only, never updated)</text>
+<text x="115" y="192" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">→ balance 0</text>
+<text x="305" y="192" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">→ 5,000</text>
+<text x="495" y="192" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">→ 3,800</text>
+<text x="685" y="192" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">→ 4,600</text>
+<text x="875" y="192" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="middle">→ 4,000</text>
+<text x="988" y="461" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

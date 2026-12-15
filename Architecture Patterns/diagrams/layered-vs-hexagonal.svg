@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="469" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Layered vs hexagonal (ports and adapters)</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Both keep business rules apart from technical details. Hexagonal makes the core depend on nothing outside it.</text>
+<rect x="30" y="75" width="455" height="290" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Layered (n-tier)</text>
+<rect x="515" y="75" width="455" height="290" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="525" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Hexagonal: the core in the middle</text>
+<rect x="60" y="110" width="395" height="48" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="257.5" y="138.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Presentation: controllers, views</text>
+<rect x="60" y="172" width="395" height="48" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="257.5" y="200.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">Business logic: services, rules</text>
+<rect x="60" y="234" width="395" height="48" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="257.5" y="262.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4C1D95" text-anchor="middle" xml:space="preserve">Data access: repositories, ORM</text>
+<rect x="60" y="296" width="395" height="48" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4"/>
+<text x="257.5" y="324.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E293B" text-anchor="middle" xml:space="preserve">Database</text>
+<rect x="650" y="175" width="185" height="90" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="742.5" y="207.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">Domain core</text>
+<text x="742.5" y="224.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">place order, apply discount</text>
+<text x="742.5" y="241.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">(no framework, no SQL)</text>
+<rect x="540" y="105" width="140" height="46" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="610.0" y="132.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">REST controller</text>
+<rect x="540" y="295" width="140" height="46" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="610.0" y="322.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">CLI / tests</text>
+<rect x="815" y="105" width="140" height="46" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="885.0" y="132.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4C1D95" text-anchor="middle" xml:space="preserve">Postgres adapter</text>
+<rect x="815" y="295" width="140" height="46" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="885.0" y="322.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4C1D95" text-anchor="middle" xml:space="preserve">Payment API adapter</text>
+<rect x="30" y="385" width="455" height="65" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="40" y="413.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">Each layer only calls the one below. Easy to learn;</text>
+<text x="40" y="430.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">the risk is business rules leaking into controllers or SQL.</text>
+<rect x="515" y="385" width="455" height="65" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="525" y="413.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">The core defines interfaces (ports); adapters plug in.</text>
+<text x="525" y="430.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">Swap Postgres or test without a database easily.</text>
+<polyline points="257.5,161.0 257.5,169.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="257.5,223.0 257.5,231.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="257.5,285.0 257.5,293.0" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="647.4,154.0 673.4,172.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="642.6" y="153.0" width="35.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="660.4076086956521" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">port</text>
+<polyline points="645.2,292.0 677.6,268.0" fill="none" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="643.6" y="270.0" width="35.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="661.3775510204082" y="285.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">port</text>
+<polyline points="816.8,172.0 844.7,154.0" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="813.0" y="153.0" width="35.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="830.7880434782609" y="168.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">port</text>
+<polyline points="812.3,268.0 847.2,292.0" fill="none" stroke="#7C3AED" stroke-width="1.6" marker-end="url(#arrg)"/>
+<rect x="811.9" y="270.0" width="35.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="829.7448979591836" y="285.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">port</text>
+<text x="988" y="461" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

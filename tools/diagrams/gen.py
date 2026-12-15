@@ -109,6 +109,21 @@ TILES = {
     "stream": ("timeline-event", "#7C3AED"),
     "processor": ("filter-cog", "#0F766E"),
     "undo": ("arrow-back-up", "#DC2626"),
+    "flag": ("flag", "#16A34A"),
+    "config": ("settings", "#475569"),
+    "registry": ("list-search", "#0F766E"),
+    "sidecar": ("puzzle", "#7C3AED"),
+    "function": ("function", "#ED7100"),
+    "tenants": ("building-community", "#B45309"),
+    "metrics": ("chart-bar", "#0891B2"),
+    "trace": ("route", "#7C3AED"),
+    "deploy": ("rocket", "#2563EB"),
+    "git": ("git-branch", "#EA580C"),
+    "bug": ("bug", "#DC2626"),
+    "oncall": ("users-group", "#475569"),
+    "package": ("package", "#B45309"),
+    "eye": ("eye", "#0891B2"),
+    "gauge": ("gauge", "#16A34A"),
 }
 
 
