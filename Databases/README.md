@@ -2,7 +2,7 @@
 
 How data is modelled, kept correct, made fast, copied, split across machines, and matched to the right kind of store.
 
-**Total time:** ~9–10 hours. **Prerequisites:** [Foundations](../Introduction/README.md), at least [Lesson 0: How Web Applications Work](../Introduction/0.%20How%20Web%20Applications%20Work.md).
+**Total time:** ~11 hours. **Prerequisites:** [Foundations](../Introduction/README.md), at least [Lesson 0: How Web Applications Work](../Introduction/0.%20How%20Web%20Applications%20Work.md).
 
 **Never used a database?** Every lesson opens with a **"Start here: the basics"** section: the idea in plain English, an everyday analogy (a register, a book index, a library with branches, a coat check), a diagram and the new words explained. Read that first, then the deeper sections.
 
@@ -25,6 +25,8 @@ How data is modelled, kept correct, made fast, copied, split across machines, an
 | 9 | [Database Federation](9.%20Database%20Federation.md) | Split databases by function; handle cross-database queries | 35 min |
 | 10 | [Block, File and Object Storage](10.%20Block%20File%20and%20Object%20Storage.md) | Tell block, file and object storage apart; store files in object storage with pre-signed URLs and a CDN | 40 min |
 | 11 | [Choosing the Right Database](11.%20Choosing%20the%20Right%20Database.md) | Start from access patterns; pick and justify stores for a design; separate OLTP from OLAP | 50 min |
+| 12 | [Search and Inverted Indexes](12.%20Search%20and%20Inverted%20Indexes.md) | Explain inverted indexes, text analysis and BM25 ranking; feed a search engine from the database with CDC | 55 min |
+| 13 | [Geospatial Indexing](13.%20Geospatial%20Indexing.md) | Answer "what's nearby?" with geohash, quadtrees, S2/H3 or PostGIS; handle moving objects like drivers | 50 min |
 
 ---
 
@@ -42,6 +44,8 @@ How data is modelled, kept correct, made fast, copied, split across machines, an
 - [ ] I can pick a shard key and explain consistent hashing
 - [ ] I can design file uploads with object storage and pre-signed URLs
 - [ ] I can choose databases for a system and justify each one
+- [ ] I can sketch an inverted index and keep a search index in sync with the database
+- [ ] I can design a "nearby places" query with geohash and neighbour cells
 
 ---
 
