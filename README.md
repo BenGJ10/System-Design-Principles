@@ -74,7 +74,7 @@ The full topic-by-topic roadmap, with book chapters to read alongside, is in **[
 | 7 | **[Distributed Systems](Distributed%20Systems/README.md)** | Partial failure, clocks, failure detection, leader election, Raft, quorums, CRDTs, 2PC, distributed locks, unique IDs, consistent hashing, Bloom filters | ✅ |
 | 8 | **[Reliability Patterns](Reliability%20Patterns/README.md)** | Timeouts and retries, circuit breakers, bulkheads, rate limiting, load shedding, failover, disaster recovery, chaos engineering | ✅ |
 | 9 | **[Architecture Patterns](Architecture%20Patterns/README.md)** | Architecture styles, DDD and service boundaries, service discovery, config and feature flags, CQRS, event sourcing, service mesh, migrations, serverless, multi-tenancy | ✅ |
-| 10 | Observability | Logs, metrics, traces, SLO alerting, deployment strategies | 🚧 |
+| 10 | **[Observability](Observability/README.md)** | Logs, metrics, traces, SLOs and burn-rate alerting, incident management, deployment strategies, CI/CD | ✅ |
 | 11 | Security | AuthN/AuthZ, OAuth 2.0, JWT, TLS, API security | 🚧 |
 | 12 | **[Case Studies](High%20Level%20Designs/README.md)** | End-to-end designs from URL shortener to YouTube | 📝 |
 
@@ -105,7 +105,7 @@ All case studies will follow the same template: **requirements → estimation �
 ├── Introduction/            ← chapter 1 (each chapter has a README.md index)
 │   └── diagrams/            ← *.svg (shown on GitHub) + *.drawio (editable source)
 ├── Networking/ · Load Balancing/ · Databases/ · Caching/ · Messaging and Processing/
-├── Distributed Systems/ · Reliability Patterns/ · Architecture Patterns/
+├── Distributed Systems/ · Reliability Patterns/ · Architecture Patterns/ · Observability/
 ├── High Level Designs/      ← case studies
 ├── SOLID Principles/        ← low-level design
 ├── assets/                  ← README graphics

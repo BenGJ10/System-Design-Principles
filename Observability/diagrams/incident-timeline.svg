@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="449" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">The life of an incident</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Payments start failing at 14:02. What happens next, and which numbers teams track.</text>
+<rect x="30" y="95" width="145" height="95" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="102.5" y="138.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="middle" xml:space="preserve">Starts</text>
+<text x="102.5" y="155.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="middle" xml:space="preserve">bad config pushed</text>
+<rect x="190" y="95" width="145" height="95" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="262.5" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="middle" xml:space="preserve">Detected</text>
+<text x="262.5" y="146.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">burn-rate alert pages</text>
+<text x="262.5" y="163.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="middle" xml:space="preserve">the on-call (Jerome)</text>
+<rect x="350" y="95" width="145" height="95" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="422.5" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">Triage</text>
+<text x="422.5" y="146.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">incident declared,</text>
+<text x="422.5" y="163.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="middle" xml:space="preserve">roles assigned</text>
+<rect x="510" y="95" width="145" height="95" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="582.5" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">Mitigated</text>
+<text x="582.5" y="146.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">config rolled back,</text>
+<text x="582.5" y="163.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">errors drop to 0</text>
+<rect x="670" y="95" width="145" height="95" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="742.5" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="middle" xml:space="preserve">Resolved</text>
+<text x="742.5" y="146.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">root cause fixed,</text>
+<text x="742.5" y="163.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="middle" xml:space="preserve">monitoring normal</text>
+<rect x="830" y="95" width="145" height="95" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
+<text x="902.5" y="129.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#4C1D95" text-anchor="middle" xml:space="preserve">Postmortem</text>
+<text x="902.5" y="146.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#4C1D95" text-anchor="middle" xml:space="preserve">blameless review,</text>
+<text x="902.5" y="163.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#4C1D95" text-anchor="middle" xml:space="preserve">action items</text>
+<rect x="102" y="240" width="160" height="26" rx="7" fill="#FEF3C7" stroke="#D97706" stroke-width="1.4"/>
+<text x="182.0" y="257.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">MTTD: time to detect, 4 min</text>
+<rect x="262" y="274" width="160" height="26" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/>
+<text x="342.0" y="291.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">MTTA: to acknowledge</text>
+<rect x="102" y="308" width="480" height="26" rx="7" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.4"/>
+<text x="342.0" y="325.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">MTTM: time to mitigate, 19 min (what users feel)</text>
+<rect x="102" y="342" width="640" height="26" rx="7" fill="#F1F5F9" stroke="#545B64" stroke-width="1.4"/>
+<text x="422.0" y="359.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">MTTR: to fully resolve, 88 min</text>
+<rect x="30" y="385" width="940" height="45" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="40" y="411.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">First priority is mitigation (roll back, fail over, turn off a flag), not finding the root cause. Users care about the green bar.</text>
+<polyline points="178.0,142.5 187.0,142.5" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="338.0,142.5 347.0,142.5" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="498.0,142.5 507.0,142.5" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="658.0,142.5 667.0,142.5" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="818.0,142.5 827.0,142.5" fill="none" stroke="#545B64" stroke-width="1.6" marker-end="url(#arrg)"/>
+<text x="102" y="215" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">14:02</text>
+<text x="262" y="215" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">14:06</text>
+<text x="422" y="215" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">14:09</text>
+<text x="582" y="215" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">14:21</text>
+<text x="742" y="215" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">15:30</text>
+<text x="902" y="215" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle">+3 days</text>
+<text x="988" y="441" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>
