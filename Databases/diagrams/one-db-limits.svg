@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="509" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">When one database server isn't enough</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Replicas help with reads, but every write still lands on one primary. Sharding splits the data so writes are shared too.</text>
+<rect x="30" y="75" width="390" height="330" rx="6" fill="#FFF5F5" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C" text-anchor="start">One database: hitting its limits</text>
+<rect x="450" y="75" width="520" height="330" rx="6" fill="#FAFAFA" stroke="#545B64" stroke-width="1.5"/>
+<text x="460" y="93" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#232F3E" text-anchor="start">Sharded: three databases, each with about a third</text>
+<rect x="55" y="215" width="340" height="42" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="65" y="240.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">CPU: 95% busy at peak</text>
+<rect x="55" y="268" width="340" height="42" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="65" y="293.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Disk: 9.6 of 10 TB used</text>
+<rect x="55" y="321" width="340" height="60" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.4"/>
+<text x="65" y="346.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#991B1B" text-anchor="start" xml:space="preserve">Writes: 25,000/s arriving,</text>
+<text x="65" y="363.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#991B1B" text-anchor="start" xml:space="preserve">it handles about 20,000/s</text>
+<rect x="30" y="425" width="940" height="60" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.4"/>
+<text x="40" y="450.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#78350F" text-anchor="start" xml:space="preserve">The catch</text>
+<text x="40" y="467.8" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#78350F" text-anchor="start" xml:space="preserve">Every query should include the shard key (here user_id), or it has to ask all three shards and merge the answers.</text>
+<polyline points="552.0,220.0 794.0,127.7" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="552.0,232.3 794.0,227.6" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
+<polyline points="552.0,244.6 794.0,327.4" fill="none" stroke="#16A34A" stroke-width="1.6" marker-end="url(#arrg)"/>
+<svg x="197" y="110" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#C026D3"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g></svg>
+<text x="225.0" y="182" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">orders database</text>
+<svg x="490" y="205" width="56" height="56" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0F766E"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M18 4l3 3l-3 3" />
+  <path d="M18 20l3 -3l-3 -3" />
+  <path d="M3 7h3a5 5 0 0 1 5 5a5 5 0 0 0 5 5h5" />
+  <path d="M21 7h-5a4.978 4.978 0 0 0 -3 1m-4 8a4.984 4.984 0 0 1 -3 1h-3" /></g></svg>
+<text x="518.0" y="277" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Router</text><text x="518.0" y="292" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">which shard?</text>
+<svg x="800" y="95" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#C026D3"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g></svg>
+<text x="822.0" y="155" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Shard 1: Ben, Bless, …</text>
+<svg x="800" y="205" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#C026D3"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g></svg>
+<text x="822.0" y="265" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Shard 2: Anna, Allen, …</text>
+<svg x="800" y="315" width="44" height="44" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#C026D3"/><g transform="translate(14 14) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M12 6m-8 0a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g></svg>
+<text x="822.0" y="375" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#232F3E" text-anchor="middle">Shard 3: Jerome, Wilson, …</text>
+<text x="640" y="190" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">shard = hash(user_id) % 3</text>
+<text x="988" y="501" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

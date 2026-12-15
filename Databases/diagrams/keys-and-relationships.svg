@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker><marker id="arrg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#545B64"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="489" rx="10" fill="#FFFFFF" stroke="#D5DBDB"/>
+<text x="24" y="34" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#232F3E" text-anchor="start">Keys link tables together</text>
+<text x="24" y="54" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#545B64" text-anchor="start">Each row has a primary key. Another table refers to it with a foreign key; that's how a relational database links facts.</text>
+<rect x="30" y="100" width="300" height="130" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="40" y="135.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">customers</text>
+<text x="40" y="152.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">id (PK) | name</text>
+<text x="40" y="169.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">1       | Ben</text>
+<text x="40" y="186.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">2       | Anna</text>
+<text x="40" y="203.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">3       | Bless</text>
+<rect x="520" y="100" width="450" height="130" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="530" y="135.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">orders</text>
+<text x="530" y="152.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">id (PK) | customer_id (FK) | total</text>
+<text x="530" y="169.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">901     | 1                | 1200</text>
+<text x="530" y="186.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">902     | 1                | 450</text>
+<text x="530" y="203.3" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="start" xml:space="preserve">903     | 2                | 999</text>
+<rect x="30" y="260" width="455" height="80" rx="7" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.4"/>
+<text x="40" y="287.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#166534" text-anchor="start" xml:space="preserve">Primary key (PK)</text>
+<text x="40" y="304.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">A column whose value is unique for every row in its</text>
+<text x="40" y="321.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#166534" text-anchor="start" xml:space="preserve">own table, like a student's roll number.</text>
+<rect x="515" y="260" width="455" height="80" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.4"/>
+<text x="525" y="287.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E3A8A" text-anchor="start" xml:space="preserve">Foreign key (FK)</text>
+<text x="525" y="304.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">A column that holds another table's primary key.</text>
+<text x="525" y="321.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1E3A8A" text-anchor="start" xml:space="preserve">The database refuses an order for customer 99 if there's none.</text>
+<rect x="30" y="370" width="300" height="90" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="180.0" y="402.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">One-to-many</text>
+<text x="180.0" y="419.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">one customer → many orders</text>
+<text x="180.0" y="436.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">(FK on the "many" side)</text>
+<rect x="350" y="370" width="300" height="90" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="500.0" y="402.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">Many-to-many</text>
+<text x="500.0" y="419.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">orders ↔ products, through a</text>
+<text x="500.0" y="436.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">link table: order_items</text>
+<rect x="670" y="370" width="300" height="90" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="820.0" y="402.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A" text-anchor="middle" xml:space="preserve">One-to-one</text>
+<text x="820.0" y="419.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">one user → one profile</text>
+<text x="820.0" y="436.3" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#0F172A" text-anchor="middle" xml:space="preserve">(often just extra columns)</text>
+<polyline points="517.0,165.0 333.0,165.0" fill="none" stroke="#7C3AED" stroke-width="2" marker-end="url(#arrg)"/>
+<rect x="359.2" y="155.0" width="131.6" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+<text x="425.0" y="170.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#545B64" text-anchor="middle">customer_id 1 → Ben</text>
+<text x="988" y="481" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#AAB7B8" text-anchor="end" letter-spacing="0.5">bengj</text>
+</svg>

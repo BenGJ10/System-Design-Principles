@@ -14,7 +14,7 @@ OKBOX = dict(fill="#F0FDF4", stroke="#86EFAC", color="#166534", header=True, ali
 BADBOX = dict(fill="#FEF2F2", stroke="#FCA5A5", color="#991B1B", header=True, align="left", size=11)
 
 
-def build(OUT):
+def _build(OUT):
     # 1. Data models ----------------------------------------------------------------
     d = Diagram("data-models", "The same idea stored five ways", 1000, 700,
                 "Each database family organises data differently, and that decides which queries are easy.")
@@ -288,3 +288,9 @@ def build(OUT):
         d.note(x + 70, y + 38, use, color="#475569")
         d.edge("app", sid)
     d.write(OUT)
+
+
+def build(OUT):
+    _build(OUT)
+    import databases_basics
+    databases_basics.build(OUT)
