@@ -67,11 +67,11 @@ The full topic-by-topic roadmap, with book chapters to read alongside, is in **[
 |:-:|---|---|:-:|
 | 1 | **[Foundations](Introduction/README.md)** | How web apps work, scalability, availability, reliability, consistency, CAP/PACELC, latency, idempotency, estimation | ✅ |
 | 2 | **[Networking](Networking/README.md)** | IP and NAT, TCP/UDP, HTTP and TLS, DNS, CDN, proxies, API gateway, REST/gRPC/GraphQL, real-time | ✅ |
-| 3 | **[Load Balancing](Load%20Balancing/README.md)** | L4 vs L7, algorithms, health checks and failover, sticky sessions, global load balancing | ✅ |
-| 4 | **[Databases](Databases/README.md)** | SQL vs NoSQL, transactions, indexing, normalization, replication, partitioning, sharding, storage types | ✅ |
+| 3 | **[Load Balancing](Load%20Balancing/README.md)** | L4 vs L7, algorithms, health checks and failover, sticky sessions, global load balancing, auto scaling | ✅ |
+| 4 | **[Databases](Databases/README.md)** | SQL vs NoSQL, transactions, indexing, normalization, replication, partitioning, sharding, storage types, search and geospatial indexes | ✅ |
 | 5 | **[Caching](Caching/README.md)** | Cache layers, read/write strategies, eviction, invalidation, common problems, Redis | ✅ |
 | 6 | **[Messaging](Messaging%20and%20Processing/README.md)** | Queues, pub/sub, delivery guarantees, Kafka, event-driven design, outbox, sagas, stream processing | ✅ |
-| 7 | **[Distributed Systems](Distributed%20Systems/README.md)** | Partial failure, clocks, failure detection, leader election, Raft, quorums, CRDTs, 2PC, distributed locks, unique IDs | ✅ |
+| 7 | **[Distributed Systems](Distributed%20Systems/README.md)** | Partial failure, clocks, failure detection, leader election, Raft, quorums, CRDTs, 2PC, distributed locks, unique IDs, consistent hashing, Bloom filters | ✅ |
 | 8 | **[Reliability Patterns](Reliability%20Patterns/README.md)** | Timeouts and retries, circuit breakers, bulkheads, rate limiting, load shedding, failover, disaster recovery, chaos engineering | ✅ |
 | 9 | Architecture Patterns | CQRS, event sourcing, service discovery, sidecar, serverless | 🚧 |
 | 10 | Observability | Logs, metrics, traces, SLO alerting, deployment strategies | 🚧 |

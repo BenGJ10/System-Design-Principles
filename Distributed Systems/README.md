@@ -2,7 +2,7 @@
 
 What changes when your system runs on many machines that talk over an unreliable network: partial failures, clocks that disagree, detecting dead nodes, electing leaders, reaching consensus, quorums, merging conflicting writes, committing across databases, distributed locks and unique IDs.
 
-**Total time:** ~9 hours. **Prerequisites:** [Foundations](../Introduction/README.md) (especially Consistency and CAP), [Databases](../Databases/README.md) (Replication and Sharding), [Messaging](../Messaging%20and%20Processing/README.md) (helpful for lesson 8).
+**Total time:** ~10.5 hours. **Prerequisites:** [Foundations](../Introduction/README.md) (especially Consistency and CAP), [Databases](../Databases/README.md) (Replication and Sharding), [Messaging](../Messaging%20and%20Processing/README.md) (helpful for lesson 8).
 
 **New to this?** Every lesson opens with a **"Start here: the basics"** section: the idea in plain English, an everyday analogy (friends planning a trip by text, a wedding "I do", a meeting-room booking, cinema tickets), a diagram and the new words explained. Read that first, then the deeper sections.
 
@@ -24,6 +24,8 @@ What changes when your system runs on many machines that talk over an unreliable
 | 8 | [Two-Phase Commit](8.%20Two-Phase%20Commit.md) | Walk through 2PC; explain blocking and why distributed databases replicate the coordinator; compare with sagas | 45 min |
 | 9 | [Distributed Locks and Leases](9.%20Distributed%20Locks%20and%20Leases.md) | Build an efficiency lock with Redis; use fencing tokens for correctness; avoid locks with constraints | 50 min |
 | 10 | [Unique ID Generation](10.%20Unique%20ID%20Generation.md) | Compare auto-increment, UUIDv4, UUIDv7/ULID, Snowflake and range allocation | 45 min |
+| 11 | [Consistent Hashing](11.%20Consistent%20Hashing.md) | Explain why `hash % N` breaks; place keys on a ring with virtual nodes and replicas; compare hash slots and rendezvous hashing | 45 min |
+| 12 | [Probabilistic Data Structures](12.%20Probabilistic%20Data%20Structures.md) | Use Bloom filters, HyperLogLog, Count-Min sketches and Top-K; state their error and memory | 50 min |
 
 ---
 
@@ -40,6 +42,8 @@ What changes when your system runs on many machines that talk over an unreliable
 - [ ] I can explain why 2PC blocks and when sagas are the better choice
 - [ ] I can explain fencing tokens using the GC-pause scenario
 - [ ] I can choose an ID scheme for a high-volume, sharded system
+- [ ] I can explain why consistent hashing moves only about 1/N of keys, and what virtual nodes add
+- [ ] I can size a Bloom filter and explain why it never gives a false "no"
 
 ---
 
@@ -50,12 +54,14 @@ What changes when your system runs on many machines that talk over an unreliable
 | [Four reasons for no reply](diagrams/no-reply-ambiguity.svg) | What Makes Distributed Systems Hard |
 | [Clock skew and last-write-wins](diagrams/clock-skew-lww.svg) · [Lamport clocks](diagrams/lamport-clocks.svg) | Time and Clocks |
 | [Heartbeat timeline](diagrams/heartbeat-timeline.svg) · [Gossip rounds](diagrams/gossip-rounds.svg) | Failure Detection and Gossip |
-| [Split brain](diagrams/split-brain.svg) | Leader Election |
+| [Split brain](diagrams/split-brain.svg) · [ZooKeeper election](diagrams/zk-election.svg) | Leader Election |
 | [Raft log replication](diagrams/raft-log-replication.svg) | Consensus and Raft |
-| [Quorum overlap](diagrams/quorum-overlap.svg) | Quorums and Replication Protocols |
+| [Quorum overlap](diagrams/quorum-overlap.svg) · [Merkle trees](diagrams/merkle-tree.svg) | Quorums and Replication Protocols |
 | [CRDT counter](diagrams/g-counter.svg) | Conflict Resolution and CRDTs |
 | [2PC blocking](diagrams/2pc-blocking.svg) | Two-Phase Commit |
 | [Snowflake ID layout](diagrams/snowflake-bits.svg) | Unique ID Generation |
+| [Hash ring](diagrams/hash-ring.svg) | Consistent Hashing |
+| [Bloom filter](diagrams/bloom-filter.svg) | Probabilistic Data Structures |
 
 Diagrams are in [`diagrams/`](diagrams/) (`.svg` + editable `.drawio`), generated from [`tools/diagrams/distributed.py`](../tools/diagrams/distributed.py).
 
